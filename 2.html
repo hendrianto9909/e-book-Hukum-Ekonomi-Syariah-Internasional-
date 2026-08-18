@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bab 2 — Sejarah dan Sumber Hukum Ekonomi Syariah | Hukum Ekonomi Syariah Internasional</title>
+<meta name="description" content="Bab 2: Perjalanan fiqh muamalah dari masa pra-Islam hingga kodifikasi modern, kebangkitan keuangan Islam kontemporer, dan sumber-sumber hukum ekonomi syariah.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Manrope:wght@400;500;600;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#081310; --bg2:#0B1B16; --panel:#0E211B; --panel2:#122A22;
+  --ivory:#F1EADA; --muted:#93A99C; --gold:#C9A24B; --gold2:#E7CE8C;
+  --hair:rgba(201,162,75,.26); --hair-soft:rgba(201,162,75,.14);
+  --ok:#7CC49A; --bad:#D98B7E; --ease:cubic-bezier(.22,.75,.25,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{background:var(--bg);color:var(--ivory);font-family:'Manrope',sans-serif;line-height:1.8;overflow-x:hidden}
+::selection{background:var(--gold);color:#0a1512}
+::-webkit-scrollbar{width:10px}
+::-webkit-scrollbar-track{background:#08120f}
+::-webkit-scrollbar-thumb{background:#1d3a30;border-radius:8px}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{width:min(880px,92vw);margin-inline:auto}
+.g{color:var(--gold)}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));z-index:90}
+.noise{position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E")}
+
+header{position:sticky;top:0;z-index:80;background:rgba(8,19,16,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--hair-soft)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0}
+.brand{display:flex;align-items:center;gap:.7rem;font-family:'Marcellus',serif;letter-spacing:.2em;font-size:.78rem;color:var(--gold2);white-space:nowrap}
+.brand svg{width:24px;height:24px;flex:none}
+nav{display:flex;gap:1.6rem;font-size:.68rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+nav a:hover{color:var(--gold2)}
+@media (max-width:720px){nav{display:none}}
+
+.hero-bab{position:relative;padding:4.5rem 0 3.5rem;background:linear-gradient(180deg,var(--bg2),var(--bg));border-bottom:1px solid var(--hair-soft);overflow:hidden}
+.hero-bab .pattern{position:absolute;inset:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cg fill='none' stroke='%23C9A24B' stroke-opacity='0.14'%3E%3Crect x='40' y='40' width='60' height='60'/%3E%3Crect x='40' y='40' width='60' height='60' transform='rotate(45 70 70)'/%3E%3Ccircle cx='70' cy='70' r='14'/%3E%3C/g%3E%3C/svg%3E");mask-image:radial-gradient(ellipse at 50% 0%,#000,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 50% 0%,#000,transparent 75%)}
+.crumb{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-bottom:1.6rem;display:flex;flex-wrap:wrap;gap:.6rem}
+.crumb a:hover{color:var(--gold2)}
+.crumb .sep{color:var(--gold)}
+.bab-label{display:inline-flex;align-items:center;gap:.9rem;font-size:.72rem;font-weight:800;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-bottom:1.1rem}
+.bab-label::before,.bab-label::after{content:'';width:38px;height:1px;background:var(--gold)}
+.hero-bab h1{font-family:'Marcellus',serif;font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.18;margin-bottom:1rem}
+.hero-bab .desc{color:var(--muted);max-width:64ch;font-size:1.02rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2.2rem}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.85rem 1.5rem;font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;transition:transform .35s var(--ease),background .3s,color .3s,border-color .3s;cursor:pointer;border:none}
+.btn svg{width:14px;height:14px;transition:transform .35s var(--ease)}
+.btn:hover svg{transform:translateX(4px)}
+.btn-gold{background:var(--gold);color:#0a1512}
+.btn-gold:hover{background:var(--gold2);transform:translateY(-3px)}
+.btn-line{border:1px solid var(--hair);color:var(--gold2);background:transparent}
+.btn-line:hover{border-color:var(--gold);background:rgba(201,162,75,.08);transform:translateY(-3px)}
+
+.content{padding:4rem 0 2rem}
+.bab-meta{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:3rem}
+.meta-chip{border:1px solid var(--hair-soft);padding:.45rem .95rem;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.meta-chip b{color:var(--gold2)}
+section.blok{margin-bottom:3.6rem;opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+section.blok.in{opacity:1;transform:none}
+h2.judul-blok{font-family:'Marcellus',serif;font-size:clamp(1.3rem,2.6vw,1.7rem);display:flex;gap:1rem;align-items:baseline;margin-bottom:1.3rem;line-height:1.35}
+h2.judul-blok .huruf{color:var(--gold);font-size:1.9rem;flex:none}
+h3.sub{font-family:'Marcellus',serif;font-size:1.12rem;color:var(--gold2);margin:1.8rem 0 .7rem;font-weight:400}
+.content p{color:#c9d4cd;margin-bottom:1rem;font-size:1rem}
+.content p strong,.content li strong{color:var(--ivory)}
+.content ul,.content ol{margin:0 0 1.2rem 1.3rem;color:#c9d4cd}
+.content li{margin-bottom:.55rem}
+.content li::marker{color:var(--gold)}
+.kotak-def{border-left:2px solid var(--gold);background:var(--panel);padding:1.2rem 1.5rem;margin:1.4rem 0;font-size:.97rem}
+.kotak-def .label{font-size:.64rem;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:.5rem}
+.kotak-def p{margin:0;color:var(--ivory)}
+table{width:100%;border-collapse:collapse;margin:1.4rem 0;font-size:.92rem}
+th{font-family:'Marcellus',serif;font-weight:400;text-align:left;color:var(--gold2);padding:.8rem .9rem;border-bottom:1px solid var(--gold);letter-spacing:.06em}
+td{padding:.8rem .9rem;border-bottom:1px solid var(--hair-soft);color:#c9d4cd;vertical-align:top}
+tr:hover td{background:rgba(201,162,75,.04)}
+.tabel-wrap{overflow-x:auto}
+.timeline{list-style:none;margin:1.4rem 0;border-left:1px solid var(--hair);padding-left:1.8rem}
+.timeline li{position:relative;margin-bottom:1.3rem}
+.timeline li::before{content:'✦';position:absolute;left:-2.35rem;top:.1rem;color:var(--gold);font-size:.8rem;background:var(--bg);padding:.2rem 0}
+.timeline b{color:var(--gold2)}
+.poin-ujian{border:1px solid var(--hair);background:linear-gradient(135deg,var(--panel),var(--panel2));padding:1.8rem 1.9rem;margin:3.4rem 0}
+.poin-ujian .p-title{display:flex;align-items:center;gap:.8rem;font-family:'Marcellus',serif;font-size:1.2rem;color:var(--gold2);margin-bottom:1.1rem}
+.poin-ujian svg{width:20px;height:20px;color:var(--gold)}
+.poin-ujian ol{margin-left:1.3rem;color:#c9d4cd}
+.poin-ujian li{margin-bottom:.5rem}
+.bab-nav{display:flex;flex-wrap:wrap;gap:.9rem;justify-content:space-between;padding:2rem 0 3.5rem;border-top:1px solid var(--hair-soft);margin-top:1rem}
+.nav-chip{display:flex;align-items:center;gap:.7rem;border:1px solid var(--hair);padding:.9rem 1.4rem;font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold2);transition:background .3s,transform .3s}
+.nav-chip:hover{background:rgba(201,162,75,.09);transform:translateY(-3px)}
+
+footer{background:#060f0c;border-top:1px solid var(--hair-soft);padding:3.4rem 0 2rem}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:2.4rem;margin-bottom:2.4rem}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:540px){.foot-grid{grid-template-columns:1fr}}
+.f-brand{display:flex;align-items:center;gap:.7rem;font-family:'Marcellus',serif;letter-spacing:.2em;font-size:.78rem;color:var(--gold2);margin-bottom:1rem}
+.foot-grid h4{font-size:.68rem;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem}
+.foot-grid p,.foot-grid li{font-size:.88rem;color:var(--muted)}
+.foot-grid ul{list-style:none}
+.foot-grid li{margin-bottom:.55rem}
+.foot-grid a:hover{color:var(--gold2)}
+.foot-bottom{border-top:1px solid var(--hair-soft);padding-top:1.4rem;text-align:center;font-size:.75rem;color:var(--muted);letter-spacing:.08em}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  section.blok{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<div id="progress" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 40 40" fill="none" stroke="#C9A24B" stroke-width="1.4"><rect x="11" y="11" width="18" height="18"/><rect x="11" y="11" width="18" height="18" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="4.5"/></svg>
+      HES INTERNASIONAL
+    </a>
+    <nav aria-label="Navigasi buku">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#daftarisi">Daftar Bab</a>
+      <a href="index.html#penulis">Penulis</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero-bab">
+  <div class="pattern" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="crumb"><a href="index.html">Beranda</a><span class="sep">✦</span><a href="index.html#daftarisi">Daftar Bab</a><span class="sep">✦</span><span>Bab 2</span></p>
+    <p class="bab-label">Bab 2</p>
+    <h1>Sejarah &amp; Sumber Hukum Ekonomi Syariah</h1>
+    <p class="desc">Perjalanan fiqh muamalah dari praktik perdagangan pra-Islam, peletakan dasar di masa kenabian, keemasan mazhab, kodifikasi modern, hingga kebangkitan keuangan Islam kontemporer — beserta sumber-sumber hukum yang menopangnya.</p>
+    <div class="btn-row">
+      <a class="btn btn-line" href="1.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Bab Sebelumnya</a>
+      <a class="btn btn-gold" href="uji-formatif-2.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg> Uji Formatif Bab 2</a>
+      <a class="btn btn-line" href="3.html">Bab Selanjutnya <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<main class="content">
+  <div class="wrap">
+    <div class="bab-meta">
+      <span class="meta-chip">Pertemuan <b>Ke-2</b></span>
+      <span class="meta-chip">Capaian: <b>Menelusuri genealogi &amp; sumber hukum ekonomi syariah</b></span>
+      <span class="meta-chip">Evaluasi: <b>Uji Formatif Bab 2</b></span>
+    </div>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">A.</span> Muamalah Pra-Islam dan Reformasi yang Dibawa Islam</h2>
+      <p>Jazirah Arab, khususnya Makkah, terletak di persimpangan rute perdagangan dunia antara Yaman dan Syam. Masyarakat Quraisy hidup dari kafilah dagang musim dingin dan musim panas — sebuah realitas yang diabadikan Al-Qur'an dalam <strong>Surah Quraisy</strong>. Perdagangan adalah napas peradaban mereka.</p>
+      <p>Namun praktik ekonomi masa itu bercampur dengan berbagai kezaliman: <strong>riba nasi'ah</strong> (utang yang dilipatgandakan saat jatuh tempo), <strong>gharar</strong> (ketidakpastian dalam jual beli), <strong>maysir</strong> (perjudian), penimbunan barang (<strong>ihtikar</strong>), hingga penipuan takaran. Nabi Muhammad ﷺ sendiri adalah seorang pedagang yang digelari <strong>al-Amin</strong> (yang terpercaya) sebelum diangkat menjadi rasul, dan mengelola perniagaan Khadijah dengan kejujuran yang menjadi teladan etika bisnis Islam.</p>
+      <div class="kotak-def">
+        <span class="label">Prinsip Reformasi</span>
+        <p>Islam datang bukan untuk menghapus perdagangan, melainkan untuk membersihkannya: <em>“Allah telah menghalalkan jual beli dan mengharamkan riba”</em> (QS. Al-Baqarah: 275). Prinsipnya: pertahankan pasar yang bebas, hapuskan kezaliman di dalamnya.</p>
+      </div>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">B.</span> Era Kenabian: Peletakan Dasar Ekonomi Islam</h2>
+      <p>Sesudah hijrah ke Madinah, Nabi ﷺ meletakkan fondasi ekonomi Islam melalui langkah-langkah monumental:</p>
+      <ul>
+        <li><strong>Membangun pasar Madinah</strong> — pasar bebas tanpa pungutan pajak, terbuka bagi semua pelaku usaha, dengan larangan menimbun (ihtikar), larangan najasy (penawaran semu), dan larangan menjual di atas penjualan orang lain.</li>
+        <li><strong>Melarang riba secara bertahap</strong> hingga pengharaman total, serta melarang segala bentuk penipuan dan ketidakpastian yang merugikan.</li>
+        <li><strong>Menetapkan zakat</strong> sebagai instrumen fiskal dan distribusi kekayaan, berdampingan dengan infak, sedekah, dan wakaf.</li>
+        <li><strong>Mempertahankan dinar dan dirham</strong> sebagai alat tukar, serta mendorong pencatatan utang-piutang sebagaimana diperintahkan QS. Al-Baqarah: 282 — ayat terpanjang dalam Al-Qur'an, yang berbicara justru tentang transaksi ekonomi.</li>
+      </ul>
+      <p>Pada masa inilah lahir benih lembaga <strong>hisbah</strong>: pengawasan pasar agar harga terbentuk secara wajar dan pelaku usaha berlaku jujur — tradisi yang kelak menjadi ciri khas tata kelola ekonomi Islam.</p>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">C.</span> Era Sahabat: Ekspansi dan Kelembagaan</h2>
+      <p>Wilayah Islam yang meluas pada masa Khulafaur Rasyidin menuntut kelembagaan ekonomi yang lebih tertata:</p>
+      <ul>
+        <li><strong>Baitul Mal</strong> — kas negara yang dikelola secara sistematis sejak masa Umar bin Khattab, menghimpun zakat, kharaj (pajak tanah), jizyah, dan ghanimah, lalu mendistribusikannya untuk kemaslahatan umum.</li>
+        <li><strong>Diwan</strong> — lembaga pencatatan keuangan dan administrasi negara.</li>
+        <li><strong>Hisbah yang melembaga</strong> — Umar sendiri turun mengawasi pasar; praktik ini menjadi prototipe jabatan <em>muhtasib</em> (pengawas pasar) dalam sejarah Islam.</li>
+        <li><strong>Ijtihad ekonomi para sahabat</strong> — kebijakan moneter, pengelolaan tanah taklukan, dan perdagangan lintas wilayah (Syam, Irak, Mesir) memperlihatkan dinamika hukum yang responsif terhadap kebutuhan baru.</li>
+      </ul>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">D.</span> Era Mazhab: Keemasan Fiqh Muamalah</h2>
+      <p>Antara abad ke-2 hingga ke-4 Hijriah, fiqh muamalah mencapai keemasannya melalui empat mazhab besar Sunni:</p>
+      <div class="tabel-wrap">
+      <table>
+        <thead><tr><th>Mazhab</th><th>Pendiri</th><th>Karakteristik Metodologis</th></tr></thead>
+        <tbody>
+          <tr><td>Hanafi</td><td>Abu Hanifah (w. 150 H)</td><td>Rasional (ra'y); mengakui akad istishna' dan teknik kontrak yang luwes.</td></tr>
+          <tr><td>Maliki</td><td>Malik bin Anas (w. 179 H)</td><td>Berpijak pada amalan penduduk Madinah; kaya pembahasan praktik pasar.</td></tr>
+          <tr><td>Syafi'i</td><td>Muhammad bin Idris asy-Syafi'i (w. 204 H)</td><td>Sintesis hadis dan qiyas; perumus pertama ushul fiqh yang sistematis.</td></tr>
+          <tr><td>Hanbali</td><td>Ahmad bin Hanbal (w. 241 H)</td><td>Berpegang kuat pada hadis; tetap membuka ruang kebebasan berkontrak.</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Warisan intelektual era ini luar biasa kaya: <strong>Kitab al-Kharaj</strong> karya Abu Yusuf, <strong>Kitab al-Amwal</strong> karya Abu Ubaid, serta pembahasan mendalam atas akad-akad seperti salam, mudarabah, musyarakah, muzara'ah, dan musaqah. Seiring meluasnya jaringan dagang Muslim dari Samudra Hindia hingga jalur sutra, berkembang pula <strong>'urf pedagang internasional</strong> serta instrumen keuangan lintas wilayah seperti <strong>suftajah</strong> (cikal bakal wesel) dan <strong>hawalah</strong> (pengalihan utang) — benih paling awal dari hukum ekonomi syariah <em>internasional</em>.</p>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">E.</span> Masa Taqlid dan Kodifikasi Modern</h2>
+      <p>Berabad-abad kemudian, pintu ijtihad dirasakan menyempit dan berkembang sikap taqlid. Titik balik datang pada abad ke-19 ketika Kesultanan Utsmaniyah melakukan kodifikasi fiqh muamalah mazhab Hanafi ke dalam <strong>Majallah al-Ahkam al-Adliyyah</strong> (1869–1876) — 1.851 pasal yang menjadi undang-undang perdata pertama dalam dunia Islam. Majallah membuktikan bahwa fiqh muamalah dapat dikodifikasi dan diberlakukan sebagai hukum positif modern, dan pengaruhnya terasa di banyak negara Muslim hingga hari ini.</p>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">F.</span> Kebangkitan Keuangan Islam Kontemporer</h2>
+      <p>Abad ke-20 menyaksikan kebangkitan kembali ekonomi Islam, bergerak dari gagasan menuju institusi:</p>
+      <ul class="timeline">
+        <li><b>1961–1963</b> — Gagasan sistem ekonomi Islam (antara lain melalui karya Muhammad Baqir as-Sadr) dan eksperimen <b>lembaga simpan pinjam Mit Ghamr</b> di Mesir yang dirintis Ahmad El-Najjar — sering disebut benih perbankan syariah modern.</li>
+        <li><b>1975</b> — Berdirinya <b>Islamic Development Bank (IsDB)</b> di Jeddah dan <b>Dubai Islamic Bank</b>, menandai era institusi keuangan Islam modern.</li>
+        <li><b>1981</b> — Pembentukan <b>Islamic Fiqh Academy</b> (OIC) sebagai forum fatwa internasional untuk isu-isu muamalah kontemporer.</li>
+        <li><b>1991–2002</b> — Lahirnya infrastruktur standar global: <b>AAOIFI</b> (1991, Bahrain) dan <b>IFSB</b> (2002, Kuala Lumpur).</li>
+        <li><b>1991–2008 (Indonesia)</b> — Berdirinya <b>Bank Muamalat</b>, pembentukan <b>DSN-MUI</b>, hingga <b>UU No. 21 Tahun 2008</b> tentang Perbankan Syariah.</li>
+        <li><b>2000-an–kini</b> — Ledakan sukuk global, pasar modal syariah, fintech syariah, dan harmonisasi standar lintas negara.</li>
+      </ul>
+      <p>Rangkaian sejarah ini menunjukkan satu pola: hukum ekonomi syariah tumbuh sebagai <strong>tradisi yang hidup</strong> — ijtihad terus menjawab kebutuhan zaman tanpa meninggalkan sumber-sumber aslinya.</p>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">G.</span> Sumber Hukum Ekonomi Syariah</h2>
+      <h3 class="sub">1. Sumber yang Disepakati (Muttafaq)</h3>
+      <ul>
+        <li><strong>Al-Qur'an</strong> — ayat-ayat muamalah tentang jual beli, larangan riba, pencatatan utang, dan keadilan timbangan.</li>
+        <li><strong>Sunnah/Hadis</strong> — praktik dan ketetapan Nabi ﷺ tentang pasar, akad, dan etika bisnis.</li>
+        <li><strong>Ijmak</strong> — kesepakatan ulama mujtahid pada suatu masa atas suatu hukum.</li>
+        <li><strong>Qiyas</strong> — menyamakan hukum kasus baru dengan kasus bernash karena kesamaan 'illat (sebab hukum).</li>
+      </ul>
+      <h3 class="sub">2. Sumber yang Diperselisihkan (Mukhtalaf) — Jalan Ijtihad</h3>
+      <ul>
+        <li><strong>Istihsan</strong> — beralih dari qiyas yang kaku kepada hukum yang lebih mewujudkan keadilan.</li>
+        <li><strong>Maslahah mursalah</strong> — menetapkan hukum demi kemaslahatan yang tidak ditentang nash; banyak dipakai dalam regulasi keuangan.</li>
+        <li><strong>Sadd adz-dzari'ah</strong> — menutup jalan menuju yang haram (misalnya rekayasa akad untuk menghalalkan riba).</li>
+        <li><strong>'Urf</strong> — kebiasaan bisnis yang tidak bertentangan dengan syariah; sangat penting dalam kontrak internasional.</li>
+        <li><strong>Istishab</strong> — mempertahankan hukum asal sampai ada dalil yang mengubahnya.</li>
+      </ul>
+      <h3 class="sub">3. Sumber Hukum Positif dan Standar Internasional</h3>
+      <p>Dalam praktiknya hari ini, hukum ekonomi syariah juga bersumber dari peraturan perundang-undangan nasional, fatwa DSN-MUI, KHES, serta standar internasional AAOIFI dan IFSB — sebagaimana telah diuraikan pada Bab 1.</p>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">H.</span> Pelajaran Sejarah bagi Praktisi Masa Kini</h2>
+      <p>Menelusuri sejarah ini memberi tiga pelajaran penting: <strong>pertama</strong>, hukum ekonomi syariah lahir dari pasar nyata, bukan ruang hampa — ia selalu bergulat dengan praktik dagang konkret; <strong>kedua</strong>, perbedaan mazhab adalah kekayaan metodologis yang membuat hukum ini lentur menghadapi transaksi modern; <strong>ketiga</strong>, kodifikasi dan standardisasi (dari Majallah hingga AAOIFI) membuktikan kemampuan fiqh muamalah bertransformasi menjadi hukum positif dan standar global.</p>
+      <div class="poin-ujian">
+        <p class="p-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg> Poin Penting untuk Ujian</p>
+        <ol>
+          <li>Kenali praktik muamalah jahiliah yang dihapus Islam (riba, gharar, maysir, ihtikar).</li>
+          <li>Kuasai peran pasar Madinah, hisbah, dan Baitul Mal pada masa kenabian dan sahabat.</li>
+          <li>Hafalkan empat mazhab beserta karakteristik metodologis dan karya utamanya.</li>
+          <li>Pahami kedudukan Majallah al-Ahkam al-Adliyyah dalam kodifikasi fiqh muamalah.</li>
+          <li>Urutkan tonggak kebangkitan keuangan Islam modern: Mit Ghamr, IsDB, AAOIFI, IFSB.</li>
+          <li>Bedakan sumber hukum muttafaq dan mukhtalaf, serta peran 'urf dalam transaksi internasional.</li>
+        </ol>
+      </div>
+    </section>
+
+    <div class="bab-nav">
+      <a class="nav-chip" href="1.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Bab 1</a>
+      <a class="nav-chip" href="uji-formatif-2.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg> Uji Formatif Bab 2</a>
+      <a class="nav-chip" href="3.html">Bab Selanjutnya <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="f-brand"><svg width="22" height="22" viewBox="0 0 40 40" fill="none" stroke="#C9A24B" stroke-width="1.4"><rect x="11" y="11" width="18" height="18"/><rect x="11" y="11" width="18" height="18" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="4.5"/></svg> HES INTERNASIONAL</div>
+        <p>Hukum Ekonomi Syariah Internasional — buku daras untuk mahasiswa dan praktisi: teori, praktik, dan aplikasi muamalah di tingkat global.</p>
+      </div>
+      <div>
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="index.html#tentang">Tentang Buku</a></li>
+          <li><a href="index.html#daftarisi">Daftar Bab</a></li>
+          <li><a href="index.html#penulis">Penulis</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Buku</h4>
+        <ul>
+          <li><a href="#">Cetak — Rp 149.000</a></li>
+          <li><a href="#">E-Book — Rp 89.000</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontak</h4>
+        <ul>
+          <li><a href="mailto:hendrianto@iaincurup.ac.id">hendrianto@iaincurup.ac.id</a></li>
+          <li>Prodi Hukum Ekonomi Syariah</li>
+          <li>IAIN Curup</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">© <span id="tahun">2026</span> Dr. Hendrianto, M.A. Hak cipta dilindungi.</div>
+  </div>
+</footer>
+
+<script>
+const io = new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }
+}),{threshold:.08});
+document.querySelectorAll("section.blok").forEach(el=>io.observe(el));
+addEventListener("scroll", ()=>requestAnimationFrame(()=>{
+  const h = document.documentElement.scrollHeight - innerHeight;
+  document.getElementById("progress").style.width = (h>0 ? scrollY/h*100 : 0) + "%";
+}), {passive:true});
+document.getElementById("tahun").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

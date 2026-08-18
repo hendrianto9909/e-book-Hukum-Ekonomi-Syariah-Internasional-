@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bab 5 — Arsitektur Keuangan Syariah Global | Hukum Ekonomi Syariah Internasional</title>
+<meta name="description" content="Bab 5: Arsitektur Keuangan Syariah Global — perbankan Islam, pasar modal syariah dan sukuk, takaful, lembaga keuangan Islam multilateral, infrastruktur standar internasional, serta posisi Indonesia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Manrope:wght@400;500;600;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#081310; --bg2:#0B1B16; --panel:#0E211B; --panel2:#122A22;
+  --ivory:#F1EADA; --muted:#93A99C; --gold:#C9A24B; --gold2:#E7CE8C;
+  --hair:rgba(201,162,75,.26); --hair-soft:rgba(201,162,75,.14);
+  --ease:cubic-bezier(.22,.75,.25,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{background:var(--bg);color:var(--ivory);font-family:'Manrope',sans-serif;line-height:1.8;overflow-x:hidden}
+::selection{background:var(--gold);color:#0a1512}
+::-webkit-scrollbar{width:10px}
+::-webkit-scrollbar-track{background:#08120f}
+::-webkit-scrollbar-thumb{background:#1d3a30;border-radius:8px}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{width:min(880px,92vw);margin-inline:auto}
+.g{color:var(--gold)}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));z-index:90}
+.noise{position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E")}
+
+header{position:sticky;top:0;z-index:80;background:rgba(8,19,16,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--hair-soft)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0}
+.brand{display:flex;align-items:center;gap:.7rem;font-family:'Marcellus',serif;letter-spacing:.2em;font-size:.78rem;color:var(--gold2);white-space:nowrap}
+.brand svg{width:24px;height:24px;flex:none}
+nav{display:flex;gap:1.6rem;font-size:.68rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+nav a:hover{color:var(--gold2)}
+@media (max-width:720px){nav{display:none}}
+
+.hero-bab{position:relative;padding:4.5rem 0 3.5rem;background:linear-gradient(180deg,var(--bg2),var(--bg));border-bottom:1px solid var(--hair-soft);overflow:hidden}
+.hero-bab .pattern{position:absolute;inset:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cg fill='none' stroke='%23C9A24B' stroke-opacity='0.14'%3E%3Crect x='40' y='40' width='60' height='60'/%3E%3Crect x='40' y='40' width='60' height='60' transform='rotate(45 70 70)'/%3E%3Ccircle cx='70' cy='70' r='14'/%3E%3C/g%3E%3C/svg%3E");mask-image:radial-gradient(ellipse at 50% 0%,#000,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 50% 0%,#000,transparent 75%)}
+.crumb{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-bottom:1.6rem;display:flex;flex-wrap:wrap;gap:.6rem}
+.crumb a:hover{color:var(--gold2)}
+.crumb .sep{color:var(--gold)}
+.bab-label{display:inline-flex;align-items:center;gap:.9rem;font-size:.72rem;font-weight:800;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-bottom:1.1rem}
+.bab-label::before,.bab-label::after{content:'';width:38px;height:1px;background:var(--gold)}
+.hero-bab h1{font-family:'Marcellus',serif;font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.18;margin-bottom:1rem}
+.hero-bab .desc{color:var(--muted);max-width:64ch;font-size:1.02rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2.2rem}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.85rem 1.5rem;font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;transition:transform .35s var(--ease),background .3s,color .3s,border-color .3s;cursor:pointer;border:none}
+.btn svg{width:14px;height:14px;transition:transform .35s var(--ease)}
+.btn:hover svg{transform:translateX(4px)}
+.btn-gold{background:var(--gold);color:#0a1512}
+.btn-gold:hover{background:var(--gold2);transform:translateY(-3px)}
+.btn-line{border:1px solid var(--hair);color:var(--gold2);background:transparent}
+.btn-line:hover{border-color:var(--gold);background:rgba(201,162,75,.08);transform:translateY(-3px)}
+
+.content{padding:4rem 0 2rem}
+.bab-meta{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:3rem}
+.meta-chip{border:1px solid var(--hair-soft);padding:.45rem .95rem;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.meta-chip b{color:var(--gold2)}
+section.blok{margin-bottom:3.6rem;opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+section.blok.in{opacity:1;transform:none}
+h2.judul-blok{font-family:'Marcellus',serif;font-size:clamp(1.3rem,2.6vw,1.7rem);display:flex;gap:1rem;align-items:baseline;margin-bottom:1.3rem;line-height:1.35}
+h2.judul-blok .huruf{color:var(--gold);font-size:1.9rem;flex:none}
+h3.sub{font-family:'Marcellus',serif;font-size:1.12rem;color:var(--gold2);margin:1.8rem 0 .7rem;font-weight:400}
+.content p{color:#c9d4cd;margin-bottom:1rem;font-size:1rem}
+.content p strong,.content li strong{color:var(--ivory)}
+.content ul,.content ol{margin:0 0 1.2rem 1.3rem;color:#c9d4cd}
+.content li{margin-bottom:.55rem}
+.content li::marker{color:var(--gold)}
+.kotak-def{border-left:2px solid var(--gold);background:var(--panel);padding:1.2rem 1.5rem;margin:1.4rem 0;font-size:.97rem}
+.kotak-def .label{font-size:.64rem;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:.5rem}
+.kotak-def p{margin:0;color:var(--ivory)}
+table{width:100%;border-collapse:collapse;margin:1.4rem 0;font-size:.92rem}
+th{font-family:'Marcellus',serif;font-weight:400;text-align:left;color:var(--gold2);padding:.8rem .9rem;border-bottom:1px solid var(--gold);letter-spacing:.06em}
+td{padding:.8rem .9rem;border-bottom:1px solid var(--hair-soft);color:#c9d4cd;vertical-align:top}
+tr:hover td{background:rgba(201,162,75,.04)}
+.tabel-wrap{overflow-x:auto}
+.timeline{list-style:none;margin:1.4rem 0;border-left:1px solid var(--hair);padding-left:1.8rem}
+.timeline li{position:relative;margin-bottom:1.3rem}
+.timeline li::before{content:'✦';position:absolute;left:-2.35rem;top:.1rem;color:var(--gold);font-size:.8rem;background:var(--bg);padding:.2rem 0}
+.timeline b{color:var(--gold2)}
+.poin-ujian{border:1px solid var(--hair);background:linear-gradient(135deg,var(--panel),var(--panel2));padding:1.8rem 1.9rem;margin:3.4rem 0}
+.poin-ujian .p-title{display:flex;align-items:center;gap:.8rem;font-family:'Marcellus',serif;font-size:1.2rem;color:var(--gold2);margin-bottom:1.1rem}
+.poin-ujian svg{width:20px;height:20px;color:var(--gold)}
+.poin-ujian ol{margin-left:1.3rem;color:#c9d4cd}
+.poin-ujian li{margin-bottom:.5rem}
+.bab-nav{display:flex;flex-wrap:wrap;gap:.9rem;justify-content:space-between;padding:2rem 0 3.5rem;border-top:1px solid var(--hair-soft);margin-top:1rem}
+.nav-chip{display:flex;align-items:center;gap:.7rem;border:1px solid var(--hair);padding:.9rem 1.4rem;font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold2);transition:background .3s,transform .3s}
+.nav-chip:hover{background:rgba(201,162,75,.09);transform:translateY(-3px)}
+
+footer{background:#060f0c;border-top:1px solid var(--hair-soft);padding:3.4rem 0 2rem}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:2.4rem;margin-bottom:2.4rem}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:540px){.foot-grid{grid-template-columns:1fr}}
+.f-brand{display:flex;align-items:center;gap:.7rem;font-family:'Marcellus',serif;letter-spacing:.2em;font-size:.78rem;color:var(--gold2);margin-bottom:1rem}
+.foot-grid h4{font-size:.68rem;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem}
+.foot-grid p,.foot-grid li{font-size:.88rem;color:var(--muted)}
+.foot-grid ul{list-style:none}
+.foot-grid li{margin-bottom:.55rem}
+.foot-grid a:hover{color:var(--gold2)}
+.foot-bottom{border-top:1px solid var(--hair-soft);padding-top:1.4rem;text-align:center;font-size:.75rem;color:var(--muted);letter-spacing:.08em}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  section.blok{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<div id="progress" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 40 40" fill="none" stroke="#C9A24B" stroke-width="1.4"><rect x="11" y="11" width="18" height="18"/><rect x="11" y="11" width="18" height="18" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="4.5"/></svg>
+      HES INTERNASIONAL
+    </a>
+    <nav aria-label="Navigasi buku">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#daftarisi">Daftar Bab</a>
+      <a href="index.html#penulis">Penulis</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero-bab">
+  <div class="pattern" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="crumb"><a href="index.html">Beranda</a><span class="sep">✦</span><a href="index.html#daftarisi">Daftar Bab</a><span class="sep">✦</span><span>Bab 5</span></p>
+    <p class="bab-label">Bab 5</p>
+    <h1>Arsitektur Keuangan Syariah Global</h1>
+    <p class="desc">Peta utuh industri keuangan Islam dunia: perbankan syariah, pasar modal dan sukuk, takaful, lembaga keuangan multilateral, infrastruktur standar internasional, serta kedudukan Indonesia di dalamnya.</p>
+    <div class="btn-row">
+      <a class="btn btn-line" href="4.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Bab Sebelumnya</a>
+      <a class="btn btn-gold" href="uji-formatif-5.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg> Uji Formatif Bab 5</a>
+      <a class="btn btn-line" href="6.html">Bab Selanjutnya <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<main class="content">
+  <div class="wrap">
+    <div class="bab-meta">
+      <span class="meta-chip">Pertemuan <b>Ke-5</b></span>
+      <span class="meta-chip">Capaian: <b>Memetakan ekosistem keuangan Islam global</b></span>
+      <span class="meta-chip">Evaluasi: <b>Uji Formatif Bab 5</b></span>
+    </div>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">A.</span> Ekosistem Keuangan Syariah Global</h2>
+      <p>Keuangan syariah hari ini bukan lagi fenomena lokal, melainkan <strong>industri lintas negara bernilai triliunan dolar</strong> yang beroperasi di lebih dari delapan puluh negara. Arsitekturnya dapat dipetakan ke dalam tiga lapis:</p>
+      <ul>
+        <li><strong>Lapis lembaga</strong> — perbankan syariah, pasar modal syariah (sukuk, saham syariah, reksa dana syariah), takaful, lembaga keuangan mikro syariah, dan lembaga multilateral seperti IsDB.</li>
+        <li><strong>Lapis infrastruktur</strong> — regulator nasional, lembaga standar internasional (AAOIFI, IFSB), lembaga fatwa (IIFA, DSN-MUI), lembaga penyelesaian sengketa, serta pusat-pusat keuangan Islam dunia.</li>
+        <li><strong>Lapis tata kelola syariah</strong> — dewan pengawas syariah, audit syariah, dan kepatuhan syariah (sharia compliance) yang memastikan seluruh produk berjalan di atas akad-akad Bab 4.</li>
+      </ul>
+      <div class="kotak-def">
+        <span class="label">Prinsip Pemersatu</span>
+        <p>Apapun bentuk lembaganya, seluruh arsitektur keuangan syariah berdiri di atas prinsip yang sama: bebas riba, gharar, dan maysir; ditopang sektor riil; berbagi risiko; dan diawasi kepatuhan syariahnya.</p>
+      </div>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">B.</span> Perbankan Syariah</h2>
+      <h3 class="sub">1. Jejak Sejarah Internasional</h3>
+      <ul class="timeline">
+        <li><b>1963</b> — Eksperimen simpan pinjam <b>Mit Ghamr</b> di Mesir (Ahmad El-Najjar), benih perbankan syariah modern.</li>
+        <li><b>1975</b> — Berdirinya <b>Dubai Islamic Bank</b>, bank syariah modern pertama di kawasan Teluk, dan <b>Islamic Development Bank (IsDB)</b> di Jeddah.</li>
+        <li><b>1980-an</b> — Islamisasi sistem perbankan di sejumlah negara dan berkembangnya <em>islamic windows</em> pada bank konvensional.</li>
+        <li><b>1990-an–kini</b> — Ekspansi global: Malaysia menjadi hub regulasi dan pasar sukuk; Bahrain menjadi pusat standar dan regulasi; London menjadi gerbang keuangan Islam di Barat.</li>
+      </ul>
+      <h3 class="sub">2. Model Operasional</h3>
+      <p>Bank syariah beroperasi melalui tiga kelompok fungsi yang seluruhnya berbasis akad Bab 4: <strong>penghimpunan dana</strong> (wadi'ah pada giro, mudharabah pada tabungan dan deposito), <strong>penyaluran dana</strong> (murabahah, ijarah/IMBT, musyarakah, mudharabah, salam, istishna'), dan <strong>jasa</strong> (wakalah, kafalah, hawalah, L/C, rahn).</p>
+      <h3 class="sub">3. Perkembangan di Indonesia</h3>
+      <p>Indonesia mencatat tonggak penting: berdirinya <strong>Bank Muamalat Indonesia (1991)</strong>, legalisasi bank syariah melalui UU No. 7/1992 jo. UU No. 10/1998, penguatan melalui <strong>UU No. 21 Tahun 2008 tentang Perbankan Syariah</strong>, hingga konsolidasi besar dengan merger tiga bank syariah BUMN menjadi <strong>Bank Syariah Indonesia (BSI) pada 2021</strong>.</p>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">C.</span> Pasar Modal Syariah dan Sukuk</h2>
+      <h3 class="sub">1. Saham Syariah</h3>
+      <p>Saham suatu perusahaan menjadi <strong>saham syariah</strong> apabila lolos <em>sharia screening</em>: bidang usahanya halal (bukan perjudian, riba, barang haram) dan rasio keuangannya memenuhi ambang tertentu (utang berbasis bunga dan pendapatan non-halal dalam batas yang ditetapkan). Di Indonesia, seluruh saham syariah terhimpun dalam <strong>Indeks Saham Syariah Indonesia (ISSI)</strong>, dengan <strong>Jakarta Islamic Index (JII)</strong> beranggotakan saham syariah paling likuid.</p>
+      <h3 class="sub">2. Sukuk</h3>
+      <div class="kotak-def">
+        <span class="label">Definisi Sukuk</span>
+        <p>Sukuk adalah sertifikat bernilai sama yang mewakili kepemilikan atas aset, manfaat, atau arus kas suatu proyek atau aktivitas tertentu — bukan surat pengakuan utang seperti obligasi konvensional.</p>
+      </div>
+      <p>Perbedaan mendasar sukuk dan obligasi konvensional:</p>
+      <div class="tabel-wrap">
+      <table>
+        <thead><tr><th>Aspek</th><th>Sukuk</th><th>Obligasi Konvensional</th></tr></thead>
+        <tbody>
+          <tr><td>Hak pemegang</td><td>Kepemilikan atas aset/manfaat/arus kas</td><td>Piutang (kreditur) kepada penerbit</td></tr>
+          <tr><td>Imbal hasil</td><td>Bagi hasil, margin, atau ujrah sesuai akad</td><td>Bunga (kupon) tetap</td></tr>
+          <tr><td>Aset dasar</td><td>Wajib ada underlying asset halal</td><td>Tidak memerlukan aset dasar</td></tr>
+          <tr><td>Struktur</td><td>Berbasis akad syariah</td><td>Berbasis utang berbunga</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Struktur sukuk yang paling umum di pasar internasional meliputi <strong>sukuk ijarah</strong> (sewa aset), <strong>sukuk mudharabah/musyarakah</strong> (bagi hasil), <strong>sukuk murabahah</strong>, <strong>sukuk salam</strong>, dan <strong>sukuk istishna'</strong>. Pemerintah Indonesia menerbitkan sukuk negara (<strong>SBSN</strong>) baik untuk investor global maupun ritel — salah satu penerbitan sukuk negara terbesar di dunia.</p>
+      <h3 class="sub">3. Reksa Dana dan Instrumen Lainnya</h3>
+      <p>Pasar modal syariah juga mencakup <strong>reksa dana syariah</strong> (portofolio efek syariah), instrumen pasar uang syariah, serta efek beragun aset syariah.</p>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">D.</span> Takaful dan Retakaful</h2>
+      <div class="kotak-def">
+        <span class="label">Definisi Takaful</span>
+        <p>Takaful berasal dari kata <em>at-takaful</em> (saling menanggung): skema perlindungan berbasis tolong-menolong antarpeserta, di mana kontribusi dikumpulkan dalam dana tabarru' untuk saling membantu ketika terjadi risiko.</p>
+      </div>
+      <p>Perbedaan utama takaful dan asuransi konvensional:</p>
+      <div class="tabel-wrap">
+      <table>
+        <thead><tr><th>Aspek</th><th>Takaful</th><th>Asuransi Konvensional</th></tr></thead>
+        <tbody>
+          <tr><td>Akad dasar</td><td>Tabarru' (tolong-menolong) antarpeserta</td><td>Jual beli risiko (transfer risiko)</td></tr>
+          <tr><td>Dana</td><td>Dana tabarru' milik peserta; surplus dapat dibagikan</td><td>Premi menjadi milik perusahaan</td></tr>
+          <tr><td>Pengelolaan</td><td>Operator menerima ujrah (wakalah) atau bagi hasil (mudharabah)</td><td>Perusahaan menanggung dan mengelola sendiri</td></tr>
+          <tr><td>Investasi</td><td>Wajib pada instrumen halal</td><td>Tidak dibatasi prinsip syariah</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Takaful terbagi menjadi <strong>takaful keluarga</strong> (jiwa) dan <strong>takaful umum</strong> (kerugian). Untuk menanggung risiko besar antarnegara, industri mengenal <strong>retakaful</strong> — reasuransi berbasis syariah — yang dibahas lebih mendalam pada Bab 11.</p>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">E.</span> Lembaga Keuangan Islam Lainnya</h2>
+      <ul>
+        <li><strong>Islamic Development Bank (IsDB)</strong> — lembaga multilateral yang membiayai pembangunan negara anggota dengan skema syariah, didukung kelompok lembaga seperti lembaga pembiayaan ekspor dan penjaminan investasi.</li>
+        <li><strong>Keuangan mikro syariah</strong> — Baitul Maal wat Tamwil (BMT), koperasi syariah, dan lembaga pembiayaan mikro yang melayani usaha kecil tanpa riba.</li>
+        <li><strong>Pegadaian syariah (rahn)</strong> — pembiayaan berbasis gadai emas dan barang bergerak.</li>
+        <li><strong>Fintech syariah</strong> — penyelenggara teknologi finansial berbasis akad, yang dibahas khusus pada Bab 13.</li>
+      </ul>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">F.</span> Infrastruktur Internasional dan Pusat Keuangan Islam</h2>
+      <div class="tabel-wrap">
+      <table>
+        <thead><tr><th>Lembaga</th><th>Berdiri</th><th>Kedudukan</th><th>Peran Utama</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Islamic Fiqh Academy (IIFA)</strong></td><td>1981</td><td>Jeddah</td><td>Keputusan fikih internasional untuk isu muamalah kontemporer.</td></tr>
+          <tr><td><strong>IsDB</strong></td><td>1975</td><td>Jeddah</td><td>Pembiayaan pembangunan multilateral berbasis syariah.</td></tr>
+          <tr><td><strong>AAOIFI</strong></td><td>1991</td><td>Bahrain</td><td>Standar syariah, akuntansi, dan tata kelola lembaga keuangan Islam.</td></tr>
+          <tr><td><strong>IFSB</strong></td><td>2002</td><td>Kuala Lumpur</td><td>Standar kehati-hatian (prudensial) jasa keuangan Islam.</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Pusat-pusat keuangan Islam dunia tumbuh dengan spesialisasi berbeda: <strong>Malaysia</strong> unggul dalam regulasi dan pasar sukuk; <strong>negara-negara Teluk</strong> (Arab Saudi, UEA, Qatar, Kuwait) menjadi pasar terbesar perbankan syariah dengan Dubai mengembangkan konsep pusat ekonomi Islam; <strong>Bahrain</strong> menjadi rumah regulator dan standar; sedangkan <strong>London</strong> menjadi simpul keuangan Islam di dunia Barat.</p>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">G.</span> Arsitektur Keuangan Syariah di Indonesia</h2>
+      <p>Indonesia membangun arsitektur keuangan syariahnya secara terintegrasi dalam sistem keuangan nasional:</p>
+      <ul>
+        <li><strong>Otoritas Jasa Keuangan (OJK)</strong> — mengatur dan mengawasi perbankan syariah serta industri keuangan non-bank syariah.</li>
+        <li><strong>Bank Indonesia</strong> — kebijakan makroprudensial, pasar uang syariah, dan stabilitas sistem.</li>
+        <li><strong>Kementerian Keuangan</strong> — penerbitan Surat Berharga Syariah Negara (SBSN).</li>
+        <li><strong>DSN-MUI</strong> — fatwa yang menjadi substansi kepatuhan syariah produk.</li>
+        <li><strong>Basyarnas</strong> (Badan Arbitrase Syariah Nasional) — penyelesaian sengketa secara arbitrase.</li>
+        <li><strong>Peradilan Agama</strong> — kewenangan litigasi sengketa ekonomi syariah (UU No. 3/2006).</li>
+        <li><strong>KNEKS</strong> (Komite Nasional Ekonomi dan Keuangan Syariah) — akselerasi pengembangan ekonomi syariah nasional.</li>
+      </ul>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">H.</span> Tren, Tantangan, dan Penutup</h2>
+      <p>Arsitektur keuangan syariah global menghadapi beberapa tantangan utama: <strong>harmonisasi standar</strong> (perbedaan adopsi standar AAOIFI antarnegara), <strong>pengelolaan likuiditas</strong> lintas negara, keterbatasan <strong>SDM</strong> yang menguasai fiqh sekaligus keuangan, serta kebutuhan <strong>digitalisasi</strong>. Namun arah perkembangannya jelas: industri ini bergerak menuju integrasi global dengan standar yang semakin seragam — topik regulasi dan standarnya dibahas tuntas pada Bab 6.</p>
+      <div class="poin-ujian">
+        <p class="p-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg> Poin Penting untuk Ujian</p>
+        <ol>
+          <li>Hafalkan tonggak sejarah: Mit Ghamr 1963, IsDB &amp; Dubai Islamic Bank 1975, Bank Muamalat 1991, AAOIFI 1991, IFSB 2002, UU No. 21/2008, BSI 2021.</li>
+          <li>Bedakan peran AAOIFI, IFSB, IIFA, dan IsDB secara tepat.</li>
+          <li>Kuasai perbedaan sukuk dan obligasi konvensional beserta struktur sukuk utama.</li>
+          <li>Pahami konsep takaful: dana tabarru', model wakalah/mudharabah, dan bedanya dengan asuransi konvensional.</li>
+          <li>Kenali arsitektur Indonesia: OJK, BI, Kemenkeu, DSN-MUI, Basyarnas, Peradilan Agama, KNEKS.</li>
+          <li>Identifikasi pusat-pusat keuangan Islam dunia beserta spesialisasinya.</li>
+        </ol>
+      </div>
+    </section>
+
+    <div class="bab-nav">
+      <a class="nav-chip" href="4.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Bab 4</a>
+      <a class="nav-chip" href="uji-formatif-5.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg> Uji Formatif Bab 5</a>
+      <a class="nav-chip" href="6.html">Bab Selanjutnya <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="f-brand"><svg width="22" height="22" viewBox="0 0 40 40" fill="none" stroke="#C9A24B" stroke-width="1.4"><rect x="11" y="11" width="18" height="18"/><rect x="11" y="11" width="18" height="18" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="4.5"/></svg> HES INTERNASIONAL</div>
+        <p>Hukum Ekonomi Syariah Internasional — buku daras untuk mahasiswa dan praktisi: teori, praktik, dan aplikasi muamalah di tingkat global.</p>
+      </div>
+      <div>
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="index.html#tentang">Tentang Buku</a></li>
+          <li><a href="index.html#daftarisi">Daftar Bab</a></li>
+          <li><a href="index.html#penulis">Penulis</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Buku</h4>
+        <ul>
+          <li><a href="#">Cetak — Rp 149.000</a></li>
+          <li><a href="#">E-Book — Rp 89.000</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontak</h4>
+        <ul>
+          <li><a href="mailto:hendrianto@iaincurup.ac.id">hendrianto@iaincurup.ac.id</a></li>
+          <li>Prodi Hukum Ekonomi Syariah</li>
+          <li>IAIN Curup</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">© <span id="tahun">2026</span> Dr. Hendrianto, M.A. Hak cipta dilindungi.</div>
+  </div>
+</footer>
+
+<script>
+const io = new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }
+}),{threshold:.08});
+document.querySelectorAll("section.blok").forEach(el=>io.observe(el));
+addEventListener("scroll", ()=>requestAnimationFrame(()=>{
+  const h = document.documentElement.scrollHeight - innerHeight;
+  document.getElementById("progress").style.width = (h>0 ? scrollY/h*100 : 0) + "%";
+}), {passive:true});
+document.getElementById("tahun").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

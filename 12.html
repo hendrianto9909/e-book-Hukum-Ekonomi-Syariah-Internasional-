@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bab 12 — Industri Halal dan Perdagangan Internasional | Hukum Ekonomi Syariah Internasional</title>
+<meta name="description" content="Bab 12: Industri Halal dan Perdagangan Internasional — konsep halalan thayyiban, sertifikasi halal nasional dan internasional, rantai nilai halal global, halal dalam kerangka perdagangan dunia, harmonisasi standar, dan posisi Indonesia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Manrope:wght@400;500;600;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#081310; --bg2:#0B1B16; --panel:#0E211B; --panel2:#122A22;
+  --ivory:#F1EADA; --muted:#93A99C; --gold:#C9A24B; --gold2:#E7CE8C;
+  --hair:rgba(201,162,75,.26); --hair-soft:rgba(201,162,75,.14);
+  --ease:cubic-bezier(.22,.75,.25,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{background:var(--bg);color:var(--ivory);font-family:'Manrope',sans-serif;line-height:1.8;overflow-x:hidden}
+::selection{background:var(--gold);color:#0a1512}
+::-webkit-scrollbar{width:10px}
+::-webkit-scrollbar-track{background:#08120f}
+::-webkit-scrollbar-thumb{background:#1d3a30;border-radius:8px}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{width:min(880px,92vw);margin-inline:auto}
+.g{color:var(--gold)}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));z-index:90}
+.noise{position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E")}
+
+header{position:sticky;top:0;z-index:80;background:rgba(8,19,16,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--hair-soft)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0}
+.brand{display:flex;align-items:center;gap:.7rem;font-family:'Marcellus',serif;letter-spacing:.2em;font-size:.78rem;color:var(--gold2);white-space:nowrap}
+.brand svg{width:24px;height:24px;flex:none}
+nav{display:flex;gap:1.6rem;font-size:.68rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+nav a:hover{color:var(--gold2)}
+@media (max-width:720px){nav{display:none}}
+
+.hero-bab{position:relative;padding:4.5rem 0 3.5rem;background:linear-gradient(180deg,var(--bg2),var(--bg));border-bottom:1px solid var(--hair-soft);overflow:hidden}
+.hero-bab .pattern{position:absolute;inset:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cg fill='none' stroke='%23C9A24B' stroke-opacity='0.14'%3E%3Crect x='40' y='40' width='60' height='60'/%3E%3Crect x='40' y='40' width='60' height='60' transform='rotate(45 70 70)'/%3E%3Ccircle cx='70' cy='70' r='14'/%3E%3C/g%3E%3C/svg%3E");mask-image:radial-gradient(ellipse at 50% 0%,#000,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 50% 0%,#000,transparent 75%)}
+.crumb{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-bottom:1.6rem;display:flex;flex-wrap:wrap;gap:.6rem}
+.crumb a:hover{color:var(--gold2)}
+.crumb .sep{color:var(--gold)}
+.bab-label{display:inline-flex;align-items:center;gap:.9rem;font-size:.72rem;font-weight:800;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-bottom:1.1rem}
+.bab-label::before,.bab-label::after{content:'';width:38px;height:1px;background:var(--gold)}
+.hero-bab h1{font-family:'Marcellus',serif;font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.18;margin-bottom:1rem}
+.hero-bab .desc{color:var(--muted);max-width:64ch;font-size:1.02rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2.2rem}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.85rem 1.5rem;font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;transition:transform .35s var(--ease),background .3s,color .3s,border-color .3s;cursor:pointer;border:none}
+.btn svg{width:14px;height:14px;transition:transform .35s var(--ease)}
+.btn:hover svg{transform:translateX(4px)}
+.btn-gold{background:var(--gold);color:#0a1512}
+.btn-gold:hover{background:var(--gold2);transform:translateY(-3px)}
+.btn-line{border:1px solid var(--hair);color:var(--gold2);background:transparent}
+.btn-line:hover{border-color:var(--gold);background:rgba(201,162,75,.08);transform:translateY(-3px)}
+
+.content{padding:4rem 0 2rem}
+.bab-meta{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:3rem}
+.meta-chip{border:1px solid var(--hair-soft);padding:.45rem .95rem;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.meta-chip b{color:var(--gold2)}
+section.blok{margin-bottom:3.6rem;opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+section.blok.in{opacity:1;transform:none}
+h2.judul-blok{font-family:'Marcellus',serif;font-size:clamp(1.3rem,2.6vw,1.7rem);display:flex;gap:1rem;align-items:baseline;margin-bottom:1.3rem;line-height:1.35}
+h2.judul-blok .huruf{color:var(--gold);font-size:1.9rem;flex:none}
+h3.sub{font-family:'Marcellus',serif;font-size:1.12rem;color:var(--gold2);margin:1.8rem 0 .7rem;font-weight:400}
+.content p{color:#c9d4cd;margin-bottom:1rem;font-size:1rem}
+.content p strong,.content li strong{color:var(--ivory)}
+.content ul,.content ol{margin:0 0 1.2rem 1.3rem;color:#c9d4cd}
+.content li{margin-bottom:.55rem}
+.content li::marker{color:var(--gold)}
+.kotak-def{border-left:2px solid var(--gold);background:var(--panel);padding:1.2rem 1.5rem;margin:1.4rem 0;font-size:.97rem}
+.kotak-def .label{font-size:.64rem;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:.5rem}
+.kotak-def p{margin:0;color:var(--ivory)}
+.ayat{font-family:'Amiri',serif;font-size:1.5rem;color:var(--gold2);text-align:center;line-height:2;margin:1.4rem 0 .4rem}
+.ayat-tr{font-family:'Cormorant Garamond',serif;font-style:italic;color:#c9d4cd;text-align:center;font-size:1.05rem;margin-bottom:1.2rem}
+table{width:100%;border-collapse:collapse;margin:1.4rem 0;font-size:.92rem}
+th{font-family:'Marcellus',serif;font-weight:400;text-align:left;color:var(--gold2);padding:.8rem .9rem;border-bottom:1px solid var(--gold);letter-spacing:.06em}
+td{padding:.8rem .9rem;border-bottom:1px solid var(--hair-soft);color:#c9d4cd;vertical-align:top}
+tr:hover td{background:rgba(201,162,75,.04)}
+.tabel-wrap{overflow-x:auto}
+.poin-ujian{border:1px solid var(--hair);background:linear-gradient(135deg,var(--panel),var(--panel2));padding:1.8rem 1.9rem;margin:3.4rem 0}
+.poin-ujian .p-title{display:flex;align-items:center;gap:.8rem;font-family:'Marcellus',serif;font-size:1.2rem;color:var(--gold2);margin-bottom:1.1rem}
+.poin-ujian svg{width:20px;height:20px;color:var(--gold)}
+.poin-ujian ol{margin-left:1.3rem;color:#c9d4cd}
+.poin-ujian li{margin-bottom:.5rem}
+.bab-nav{display:flex;flex-wrap:wrap;gap:.9rem;justify-content:space-between;padding:2rem 0 3.5rem;border-top:1px solid var(--hair-soft);margin-top:1rem}
+.nav-chip{display:flex;align-items:center;gap:.7rem;border:1px solid var(--hair);padding:.9rem 1.4rem;font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold2);transition:background .3s,transform .3s}
+.nav-chip:hover{background:rgba(201,162,75,.09);transform:translateY(-3px)}
+
+footer{background:#060f0c;border-top:1px solid var(--hair-soft);padding:3.4rem 0 2rem}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:2.4rem;margin-bottom:2.4rem}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:540px){.foot-grid{grid-template-columns:1fr}}
+.f-brand{display:flex;align-items:center;gap:.7rem;font-family:'Marcellus',serif;letter-spacing:.2em;font-size:.78rem;color:var(--gold2);margin-bottom:1rem}
+.foot-grid h4{font-size:.68rem;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem}
+.foot-grid p,.foot-grid li{font-size:.88rem;color:var(--muted)}
+.foot-grid ul{list-style:none}
+.foot-grid li{margin-bottom:.55rem}
+.foot-grid a:hover{color:var(--gold2)}
+.foot-bottom{border-top:1px solid var(--hair-soft);padding-top:1.4rem;text-align:center;font-size:.75rem;color:var(--muted);letter-spacing:.08em}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  section.blok{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<div id="progress" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 40 40" fill="none" stroke="#C9A24B" stroke-width="1.4"><rect x="11" y="11" width="18" height="18"/><rect x="11" y="11" width="18" height="18" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="4.5"/></svg>
+      HES INTERNASIONAL
+    </a>
+    <nav aria-label="Navigasi buku">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#daftarisi">Daftar Bab</a>
+      <a href="index.html#penulis">Penulis</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero-bab">
+  <div class="pattern" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="crumb"><a href="index.html">Beranda</a><span class="sep">✦</span><a href="index.html#daftarisi">Daftar Bab</a><span class="sep">✦</span><span>Bab 12</span></p>
+    <p class="bab-label">Bab 12</p>
+    <h1>Industri Halal &amp; Perdagangan Internasional</h1>
+    <p class="desc">Dari filosofi halalan thayyiban hingga rantai pasok global: sertifikasi halal nasional dan internasional, rantai nilai halal, halal dalam kerangka perdagangan dunia, harmonisasi standar, dan posisi strategis Indonesia.</p>
+    <div class="btn-row">
+      <a class="btn btn-line" href="11.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Bab Sebelumnya</a>
+      <a class="btn btn-gold" href="uji-formatif-12.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg> Uji Formatif Bab 12</a>
+      <a class="btn btn-line" href="13.html">Bab Selanjutnya <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<main class="content">
+  <div class="wrap">
+    <div class="bab-meta">
+      <span class="meta-chip">Pertemuan <b>Ke-12</b></span>
+      <span class="meta-chip">Capaian: <b>Menguasai hukum industri halal global</b></span>
+      <span class="meta-chip">Evaluasi: <b>Uji Formatif Bab 12</b></span>
+    </div>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">A.</span> Konsep dan Ruang Lingkup Industri Halal</h2>
+      <div class="kotak-def">
+        <span class="label">Definisi</span>
+        <p>Industri halal adalah keseluruhan aktivitas ekonomi — produksi, pengolahan, distribusi, dan jasa — yang memastikan produk dan layanan memenuhi ketentuan syariah: <strong>halal</strong> (diperbolehkan secara hukum Islam) sekaligus <strong>thayyib</strong> (baik, aman, bermutu, dan tidak membahayakan).</p>
+      </div>
+      <div class="ayat">يَا أَيُّهَا النَّاسُ كُلُوا مِمَّا فِي الْأَرْضِ حَلَالًا طَيِّبًا</div>
+      <p class="ayat-tr">“Wahai manusia, makanlah dari (makanan) yang halal dan baik yang terdapat di bumi…” (QS. Al-Baqarah: 168)</p>
+      <p>Halal hari ini telah berkembang dari sekadar label makanan menjadi <strong>gaya hidup global</strong> dengan cakupan luas:</p>
+      <ul>
+        <li><strong>Pangan dan minuman</strong> — inti industri halal: bahan baku, pengolahan, hingga penyajian.</li>
+        <li><strong>Kosmetik dan farmasi</strong> — bebas unsur najis dan bahan haram.</li>
+        <li><strong>Fashion Muslim</strong> — busana modest yang tumbuh menjadi segmen mode dunia.</li>
+        <li><strong>Pariwisata ramah Muslim</strong> — destinasi dengan makanan halal, fasilitas ibadah, dan layanan sesuai kebutuhan wisatawan Muslim.</li>
+        <li><strong>Media, rekreasi, dan keuangan syariah</strong> — ekosistem pendukung gaya hidup halal.</li>
+      </ul>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">B.</span> Dasar Hukum dan Prinsip Produk Halal</h2>
+      <p>Ketentuan halal-haram produk bertumpu pada Al-Qur'an, hadis, dan fatwa ulama. Garis besarnya: segala sesuatu pada dasarnya halal sampai ada dalil yang mengharamkan (Bab 3), sementara yang diharamkan antara lain — sebagaimana QS. Al-Maidah: 3 — bangkai, darah, babi, sembelihan tanpa nama Allah, serta yang diperoleh dengan cara batil.</p>
+      <p>Prinsip hukum produk halal modern:</p>
+      <ul>
+        <li><strong>Halal menyeluruh (end-to-end)</strong> — kehalalan harus terjaga sejak bahan baku, proses produksi, penyimpanan, hingga distribusi; satu titik najis dapat membatalkan status halal seluruh rantai.</li>
+        <li><strong>Terbebas dari syubhat</strong> — menjauhi bahan dan proses yang meragukan.</li>
+        <li><strong>Terbukti, bukan sekadar klaim</strong> — kehalalan harus dapat dibuktikan melalui dokumentasi, audit, dan sertifikasi (traceability).</li>
+        <li><strong>Berlaku untuk semua produk yang beredar</strong> — termasuk bahan tambahan, kemasan yang bersentuhan dengan produk, dan jasa logistiknya.</li>
+      </ul>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">C.</span> Sertifikasi Halal: Nasional dan Internasional</h2>
+      <h3 class="sub">1. Sistem Indonesia: Jaminan Produk Halal</h3>
+      <p>Indonesia mengatur sertifikasi halal melalui <strong>UU No. 33 Tahun 2014 tentang Jaminan Produk Halal (JPH)</strong>. Sistem ini melibatkan tiga pilar:</p>
+      <div class="tabel-wrap">
+      <table>
+        <thead><tr><th>Lembaga</th><th>Peran</th></tr></thead>
+        <tbody>
+          <tr><td><strong>BPJPH</strong> (Badan Penyelenggara JPH)</td><td>Melaksanakan penyelenggaraan jaminan produk halal: menerima permohonan, menerbitkan sertifikat halal.</td></tr>
+          <tr><td><strong>LPH</strong> (Lembaga Pemeriksa Halal)</td><td>Melakukan pemeriksaan dan/atau pengujian kehalalan produk oleh auditor halal.</td></tr>
+          <tr><td><strong>MUI</strong></td><td>Melalui sidang fatwa menetapkan kehalalan produk yang menjadi dasar penerbitan sertifikat.</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Sertifikasi halal Indonesia bergerak dari sistem sukarela menuju <strong>wajib (mandatory)</strong> secara bertahap bagi produk yang masuk, beredar, dan diperdagangkan di wilayah Indonesia.</p>
+      <h3 class="sub">2. Lembaga Sertifikasi Internasional</h3>
+      <p>Setiap negara memiliki otoritasnya sendiri — misalnya <strong>JAKIM</strong> di Malaysia, <strong>MUIS</strong> di Singapura, serta berbagai lembaga sertifikasi di negara-negara Teluk, Eropa, dan Amerika. Keragaman ini menimbulkan persoalan <strong>saling pengakuan (mutual recognition)</strong>: sertifikat halal suatu negara belum tentu diterima negara lain tanpa perjanjian pengakuan — inilah salah satu isu hukum terpenting dalam perdagangan produk halal lintas negara.</p>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">D.</span> Rantai Nilai Halal Global</h2>
+      <p>Kehalalan produk internasional ditentukan oleh seluruh mata rantai nilai:</p>
+      <ol>
+        <li><strong>Hulu</strong> — bahan baku halal: sumber nabati/hewani, proses penyembelihan sesuai syariah untuk daging.</li>
+        <li><strong>Produksi</strong> — fasilitas bebas kontaminasi najis; lini produksi terpisah bila perlu.</li>
+        <li><strong>Logistik halal</strong> — gudang, kontainer, dan transportasi yang tidak bercampur dengan produk non-halal (halal supply chain, halal warehousing).</li>
+        <li><strong>Distribusi dan ritel</strong> — penataan dan penanganan yang menjaga integritas halal hingga ke konsumen.</li>
+        <li><strong>Keterlacakan (traceability)</strong> — dokumentasi menyeluruh yang memungkinkan setiap titik rantai diverifikasi.</li>
+      </ol>
+      <p>Bagi pelaku usaha ekspor-impor, rantai nilai halal berarti <strong>investasi sistemik</strong>: satu celah pada logistik dapat menggugurkan sertifikasi dan menutup akses pasar tujuan.</p>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">E.</span> Halal dalam Perdagangan Internasional</h2>
+      <p>Halal kini menjadi variabel penting perdagangan dunia:</p>
+      <ul>
+        <li><strong>Standar halal sebagai syarat masuk pasar</strong> — negara tujuan ekspor mensyaratkan sertifikasi halal yang diakui untuk produk tertentu.</li>
+        <li><strong>Halal dan kerangka WTO</strong> — persyaratan halal bersinggungan dengan perjanjian <strong>SPS</strong> (Sanitary and Phytosanitary) dan <strong>TBT</strong> (Technical Barriers to Trade): sah sebagai perlindungan konsumen dan kesehatan, namun tidak boleh menjadi hambatan perdagangan terselubung.</li>
+        <li><strong>Halal sebagai keunggulan kompetitif</strong> — bagi eksportir, sertifikasi halal membuka pasar lebih dari dua miliar konsumen Muslim dunia dan sekaligus pasar non-Muslim yang peduli mutu dan keamanan.</li>
+      </ul>
+      <div class="kotak-def">
+        <span class="label">Catatan Hukum</span>
+        <p>Penyusun kontrak ekspor-impor halal perlu memastikan: lembaga sertifikasi yang diakui negara tujuan, klausul tanggung jawab bila sertifikat ditolak, dan mekanisme inspeksi — bagian dari praktik kontrak Bab 7.</p>
+      </div>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">F.</span> Harmonisasi Standar Halal Internasional</h2>
+      <p>Perbedaan kriteria dan prosedur sertifikasi antarnegara mendorong upaya harmonisasi:</p>
+      <ul>
+        <li><strong>SMIIC</strong> (Standards and Metrology Institute for Islamic Countries) di bawah <strong>OIC</strong> menyusun standar halal internasional sebagai acuan bersama negara-negara Muslim.</li>
+        <li><strong>Codex Alimentarius</strong> (FAO/WHO) memiliki pedoman umum penggunaan istilah “halal” pada pangan, menjadi rujukan teknis dalam perdagangan global.</li>
+        <li><strong>Perjanjian saling pengakuan</strong> antarlembaga sertifikasi mempercepat arus perdagangan tanpa mengorbankan integritas halal.</li>
+      </ul>
+      <p>Tantangannya: perbedaan pandangan mazhab tentang bahan tertentu (misalnya hasil sembelihan dan bahan turunan), kapasitas lembaga sertifikasi yang tidak merata, serta kepentingan ekonomi-politik masing-masing negara.</p>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">G.</span> Posisi Indonesia dalam Industri Halal Global</h2>
+      <p>Indonesia adalah <strong>konsumen produk halal terbesar di dunia</strong> dengan populasi Muslim terbesar. Namun posisi sebagai konsumen belum sepenuhnya diimbangi peran sebagai produsen dan eksportir global. Arah kebijakan nasional — melalui Komite Nasional Ekonomi dan Keuangan Syariah (<strong>KNEKS</strong>) dan masterplan ekonomi syariah — mendorong transformasi Indonesia menjadi <strong>pusat industri halal dunia (global halal hub)</strong> melalui:</p>
+      <ul>
+        <li>Penguatan regulasi dan percepatan layanan sertifikasi halal.</li>
+        <li>Pengembangan <strong>kawasan industri halal</strong> dengan infrastruktur dan layanan sertifikasi terpadu.</li>
+        <li>Peningkatan ekspor produk halal: pangan, fashion Muslim, kosmetik, dan farmasi.</li>
+        <li>Pengembangan <strong>pariwisata ramah Muslim</strong> dan keuangan sosial Islam yang menopang ekosistem halal.</li>
+      </ul>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">H.</span> Tantangan dan Penutup</h2>
+      <p>Industri halal global menghadapi tantangan: fragmentasi standar dan sertifikasi, biaya kepatuhan bagi UMKM, kebutuhan auditor dan tenaga ahli halal, serta literasi pelaku usaha. Namun peluangnya jauh lebih besar — permintaan yang terus tumbuh, kesadaran konsumen global atas mutu dan etika produksi, serta dukungan kebijakan negara-negara Muslim. Bab 13 akan melengkapi lanskap ini dengan dimensi digitalnya: fintech syariah.</p>
+      <div class="poin-ujian">
+        <p class="p-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg> Poin Penting untuk Ujian</p>
+        <ol>
+          <li>Kuasai konsep halalan thayyiban beserta dasar hukumnya (QS. Al-Baqarah: 168, QS. Al-Maidah: 3).</li>
+          <li>Pahami ruang lingkup industri halal: pangan, kosmetik, farmasi, fashion, pariwisata, keuangan.</li>
+          <li>Hafalkan sistem JPH Indonesia: UU No. 33/2014, peran BPJPH, LPH, dan MUI.</li>
+          <li>Kenali lembaga sertifikasi internasional (JAKIM, MUIS) dan isu mutual recognition.</li>
+          <li>Uraikan rantai nilai halal global dan pentingnya integritas logistik halal.</li>
+          <li>Jelaskan hubungan standar halal dengan WTO (SPS, TBT) serta harmonisasi melalui SMIIC dan Codex.</li>
+          <li>Analisis posisi Indonesia: konsumen terbesar dan aspirasi global halal hub melalui KNEKS.</li>
+        </ol>
+      </div>
+    </section>
+
+    <div class="bab-nav">
+      <a class="nav-chip" href="11.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Bab 11</a>
+      <a class="nav-chip" href="uji-formatif-12.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg> Uji Formatif Bab 12</a>
+      <a class="nav-chip" href="13.html">Bab Selanjutnya <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="f-brand"><svg width="22" height="22" viewBox="0 0 40 40" fill="none" stroke="#C9A24B" stroke-width="1.4"><rect x="11" y="11" width="18" height="18"/><rect x="11" y="11" width="18" height="18" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="4.5"/></svg> HES INTERNASIONAL</div>
+        <p>Hukum Ekonomi Syariah Internasional — buku daras untuk mahasiswa dan praktisi: teori, praktik, dan aplikasi muamalah di tingkat global.</p>
+      </div>
+      <div>
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="index.html#tentang">Tentang Buku</a></li>
+          <li><a href="index.html#daftarisi">Daftar Bab</a></li>
+          <li><a href="index.html#penulis">Penulis</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Buku</h4>
+        <ul>
+          <li><a href="#">Cetak — Rp 149.000</a></li>
+          <li><a href="#">E-Book — Rp 89.000</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontak</h4>
+        <ul>
+          <li><a href="mailto:hendrianto@iaincurup.ac.id">hendrianto@iaincurup.ac.id</a></li>
+          <li>Prodi Hukum Ekonomi Syariah</li>
+          <li>IAIN Curup</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">© <span id="tahun">2026</span> Dr. Hendrianto, M.A. Hak cipta dilindungi.</div>
+  </div>
+</footer>
+
+<script>
+const io = new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }
+}),{threshold:.08});
+document.querySelectorAll("section.blok").forEach(el=>io.observe(el));
+addEventListener("scroll", ()=>requestAnimationFrame(()=>{
+  const h = document.documentElement.scrollHeight - innerHeight;
+  document.getElementById("progress").style.width = (h>0 ? scrollY/h*100 : 0) + "%";
+}), {passive:true});
+document.getElementById("tahun").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

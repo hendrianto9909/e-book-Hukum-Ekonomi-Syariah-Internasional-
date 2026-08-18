@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UTS — Ujian Tengah Semester Bab 1–7 | Hukum Ekonomi Syariah Internasional</title>
+<meta name="description" content="Ujian Tengah Semester Hukum Ekonomi Syariah Internasional. 20 soal pilihan ganda HOTS (narasi kasus/teori, 5 opsi) + 5 essay HOTS. Materi Bab 1–7. Waktu 120 menit.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#081310; --bg2:#0B1B16; --panel:#0E211B; --panel2:#122A22;
+  --ivory:#F1EADA; --muted:#93A99C; --gold:#C9A24B; --gold2:#E7CE8C;
+  --hair:rgba(201,162,75,.26); --hair-soft:rgba(201,162,75,.14);
+  --ok:#7CC49A; --bad:#D98B7E; --ease:cubic-bezier(.22,.75,.25,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{background:var(--bg);color:var(--ivory);font-family:'Manrope',sans-serif;line-height:1.75;overflow-x:hidden}
+::selection{background:var(--gold);color:#0a1512}
+::-webkit-scrollbar{width:10px}
+::-webkit-scrollbar-track{background:#08120f}
+::-webkit-scrollbar-thumb{background:#1d3a30;border-radius:8px}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{width:min(960px,92vw);margin-inline:auto}
+.noise{position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E")}
+
+header{position:sticky;top:0;z-index:80;background:rgba(8,19,16,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--hair-soft)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0}
+.brand{display:flex;align-items:center;gap:.7rem;font-family:'Marcellus',serif;letter-spacing:.2em;font-size:.78rem;color:var(--gold2);white-space:nowrap}
+.brand svg{width:24px;height:24px;flex:none}
+nav{display:flex;gap:1.6rem;font-size:.68rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+nav a:hover{color:var(--gold2)}
+@media (max-width:760px){nav{display:none}}
+
+.hero-uts{position:relative;padding:5rem 0 3.5rem;background:radial-gradient(900px 500px at 50% -10%,rgba(201,162,75,.14),transparent),linear-gradient(180deg,var(--bg2),var(--bg));border-bottom:1px solid var(--hair-soft);overflow:hidden;text-align:center}
+.hero-uts .pattern{position:absolute;inset:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cg fill='none' stroke='%23C9A24B' stroke-opacity='0.14'%3E%3Crect x='40' y='40' width='60' height='60'/%3E%3Crect x='40' y='40' width='60' height='60' transform='rotate(45 70 70)'/%3E%3Ccircle cx='70' cy='70' r='14'/%3E%3C/g%3E%3C/svg%3E");mask-image:radial-gradient(ellipse at 50% 0%,#000,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 50% 0%,#000,transparent 75%)}
+.crumb{font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-bottom:1.4rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center}
+.crumb a:hover{color:var(--gold2)}
+.crumb .sep{color:var(--gold)}
+.uts-badge{display:inline-flex;align-items:center;gap:.8rem;font-size:.7rem;font-weight:800;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin-bottom:1.2rem;padding:.5rem 1.3rem;border:1px solid var(--hair);background:rgba(201,162,75,.06)}
+.uts-badge::before,.uts-badge::after{content:'';width:20px;height:1px;background:var(--gold)}
+.hero-uts h1{font-family:'Marcellus',serif;font-size:clamp(2.1rem,5.6vw,3.6rem);line-height:1.1;margin-bottom:.5rem}
+.hero-uts h2.sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:clamp(1.15rem,2.6vw,1.6rem);color:var(--gold2);margin-bottom:1.8rem}
+.hero-uts .rangkuman{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem;margin-bottom:1.3rem}
+.hero-uts .rangkuman span{border:1px solid var(--hair);padding:.5rem 1.1rem;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2);background:rgba(201,162,75,.06)}
+.hero-uts .materi{color:var(--muted);max-width:68ch;margin:0 auto .6rem;font-size:.96rem}
+.hero-uts .catatan-uts{display:inline-block;border-left:2px solid var(--gold);background:rgba(201,162,75,.08);padding:.8rem 1.2rem;font-size:.88rem;color:var(--ivory);text-align:left;margin-top:1.2rem}
+
+.uji-panel{border:1px solid var(--hair);background:rgba(14,33,27,.85);backdrop-filter:blur(8px);padding:.9rem 1.3rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.8rem;margin:2rem 0;position:sticky;top:64px;z-index:30}
+.uji-stat{display:flex;gap:1.6rem;flex-wrap:wrap;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.uji-stat b{color:var(--gold2);font-weight:800}
+.timer{font-family:'Marcellus',serif;font-size:1.1rem;color:var(--gold2);letter-spacing:.1em}
+.timer.peringatan{color:var(--bad);animation:denyut 1s ease-in-out infinite}
+@keyframes denyut{50%{opacity:.5}}
+
+fieldset{border:1px solid var(--hair-soft);background:var(--panel);padding:1.6rem;margin-bottom:1.4rem}
+legend{display:none}
+.form-title{display:flex;align-items:center;gap:.8rem;font-family:'Marcellus',serif;font-size:1.25rem;color:var(--gold2);margin-bottom:.5rem}
+.form-title svg{width:20px;height:20px;color:var(--gold)}
+.warn{border-left:2px solid var(--gold);background:rgba(201,162,75,.07);color:var(--ivory);font-size:.9rem;padding:.8rem 1.1rem;margin:1rem 0 1.4rem}
+.grid-siswa{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media (max-width:640px){.grid-siswa{grid-template-columns:1fr}}
+.field label{display:block;font-size:.66rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:.45rem}
+.field label i{color:var(--bad);font-style:normal}
+.field input,.field select,.field textarea{width:100%;background:#0a1a15;border:1px solid var(--hair-soft);color:var(--ivory);font-family:'Manrope',sans-serif;font-size:.95rem;padding:.75rem .9rem;transition:border-color .3s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--gold)}
+.field textarea{resize:vertical;line-height:1.7}
+.char-count{font-size:.72rem;color:var(--muted);margin-top:.35rem;text-align:right}
+
+.bab-tag{display:inline-block;font-size:.62rem;font-weight:800;letter-spacing:.22em;padding:.28rem .7rem;border:1px solid var(--hair-soft);color:var(--gold);margin-right:.6rem;text-transform:uppercase;vertical-align:middle}
+.soal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:.8rem;gap:1rem;flex-wrap:wrap}
+.soal-no{font-family:'Marcellus',serif;font-size:.85rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.badge-poin{font-size:.64rem;font-weight:800;letter-spacing:.16em;padding:.3rem .8rem;border:1px solid var(--hair);color:var(--gold2);white-space:nowrap}
+.soal-mark{font-size:.68rem;font-weight:800;letter-spacing:.14em;padding:.3rem .8rem;border-radius:99px;display:none;white-space:nowrap}
+fieldset.benar{border-color:rgba(124,196,154,.55)}
+fieldset.salah{border-color:rgba(217,139,126,.55)}
+fieldset.benar .soal-mark{display:inline-block;background:rgba(124,196,154,.14);color:var(--ok)}
+fieldset.salah .soal-mark{display:inline-block;background:rgba(217,139,126,.14);color:var(--bad)}
+.narasi{border-left:2px solid var(--hair);padding:.8rem 1.1rem;background:rgba(201,162,75,.03);color:#c9d4cd;margin-bottom:1rem;font-size:.95rem;line-height:1.7}
+.narasi b{color:var(--ivory)}
+.narasi em{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--gold2)}
+.soal-q{font-weight:600;color:var(--ivory);margin-bottom:1.05rem;font-size:1rem}
+.opts{display:grid;gap:.6rem}
+.opt{display:flex;gap:.9rem;align-items:flex-start;border:1px solid var(--hair-soft);padding:.8rem 1rem;cursor:pointer;transition:border-color .25s,background .25s;position:relative}
+.opt:hover{border-color:var(--gold);background:rgba(201,162,75,.05)}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt-letter{flex:none;width:28px;height:28px;border:1px solid var(--hair);display:grid;place-items:center;font-family:'Marcellus',serif;font-size:.85rem;color:var(--gold2);transition:background .25s,color .25s}
+.opt-text{color:#c9d4cd;font-size:.94rem;padding-top:.1rem}
+.opt.terpilih{border-color:var(--gold);background:rgba(201,162,75,.09)}
+.opt.terpilih .opt-letter{background:var(--gold);color:#0a1512}
+.opt.kunci{border-color:var(--ok);background:rgba(124,196,154,.10)}
+.opt.keliru{border-color:var(--bad);background:rgba(217,139,126,.08)}
+.feedback{margin-top:1rem;display:none;border-top:1px dashed var(--hair-soft);padding-top:.9rem;font-size:.92rem;color:#c9d4cd}
+.feedback.tampil{display:block}
+.feedback b.ok{color:var(--ok)}
+.feedback b.bad{color:var(--bad)}
+.feedback .bahas{margin-top:.5rem;color:#a8b8ae;border-left:2px solid var(--gold);padding-left:.9rem;line-height:1.6}
+
+.hasil{display:none;border:1px solid var(--gold);background:radial-gradient(600px 300px at 50% 0%,rgba(201,162,75,.12),transparent),var(--panel2);padding:2.4rem 2rem;margin:2.4rem 0;text-align:center}
+.hasil.tampil{display:block;animation:muncul .7s var(--ease)}
+@keyframes muncul{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hasil h3{font-family:'Marcellus',serif;font-size:1.6rem;color:var(--gold2);margin-bottom:.3rem}
+.hasil .h-sub{color:var(--muted);font-size:.9rem;margin-bottom:1.8rem}
+.skor-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-bottom:1.6rem}
+@media (max-width:720px){.skor-grid{grid-template-columns:repeat(2,1fr)}}
+.skor-card{border:1px solid var(--hair);padding:1.2rem .8rem;background:rgba(8,19,16,.5)}
+.skor-card .lab{font-size:.62rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:.5rem}
+.skor-card .val{font-family:'Marcellus',serif;font-size:2.1rem;color:var(--gold2);line-height:1.1}
+.skor-card .val small{font-size:.95rem;color:var(--muted)}
+.status{display:inline-block;margin-top:.4rem;padding:.55rem 1.6rem;font-size:.74rem;font-weight:800;letter-spacing:.28em;text-transform:uppercase;border:1px solid}
+.status.lulus{color:var(--ok);border-color:rgba(124,196,154,.5);background:rgba(124,196,154,.08)}
+.status.gagal{color:var(--bad);border-color:rgba(217,139,126,.5);background:rgba(217,139,126,.08)}
+.hasil .catatan{color:var(--muted);font-size:.85rem;margin-top:1.2rem}
+
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;margin:1.8rem 0 .6rem}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.95rem 1.6rem;font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;border:1px solid transparent;transition:transform .35s var(--ease),background .3s,border-color .3s;font-family:'Manrope',sans-serif}
+.btn:hover{transform:translateY(-3px)}
+.btn-gold{background:var(--gold);color:#0a1512}
+.btn-gold:hover{background:var(--gold2)}
+.btn-line{border-color:var(--hair);color:var(--gold2);background:transparent}
+.btn-line:hover{border-color:var(--gold);background:rgba(201,162,75,.08)}
+.btn:disabled{opacity:.4;cursor:not-allowed;transform:none}
+
+.sec-title{display:flex;align-items:center;gap:.9rem;font-family:'Marcellus',serif;font-size:clamp(1.3rem,2.8vw,1.7rem);color:var(--ivory);margin:3rem 0 1.2rem}
+.sec-title::after{content:'';flex:1;height:1px;background:var(--hair-soft)}
+
+.bab-nav{display:flex;flex-wrap:wrap;gap:.9rem;justify-content:space-between;padding:2.2rem 0 3.4rem;border-top:1px solid var(--hair-soft);margin-top:2.5rem}
+.nav-chip{display:flex;align-items:center;gap:.7rem;border:1px solid var(--hair);padding:.9rem 1.4rem;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2);transition:background .3s,transform .3s}
+.nav-chip:hover{background:rgba(201,162,75,.09);transform:translateY(-3px)}
+
+footer{background:#060f0c;border-top:1px solid var(--hair-soft);padding:3.4rem 0 2rem}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:2.4rem;margin-bottom:2.4rem}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:540px){.foot-grid{grid-template-columns:1fr}}
+.f-brand{display:flex;align-items:center;gap:.7rem;font-family:'Marcellus',serif;letter-spacing:.2em;font-size:.78rem;color:var(--gold2);margin-bottom:1rem}
+.foot-grid h4{font-size:.68rem;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem}
+.foot-grid p,.foot-grid li{font-size:.88rem;color:var(--muted)}
+.foot-grid ul{list-style:none}
+.foot-grid li{margin-bottom:.55rem}
+.foot-grid a:hover{color:var(--gold2)}
+.foot-bottom{border-top:1px solid var(--hair-soft);padding-top:1.4rem;text-align:center;font-size:.75rem;color:var(--muted);letter-spacing:.08em}
+
+.print-only{display:none}
+@media print{
+  body{background:#fff;color:#000}
+  header,footer,.noise,.uji-panel,.btn-row,.bab-nav,.warn{display:none!important}
+  .hero-uts{background:#fff;padding:0 0 1rem}
+  .hero-uts .pattern,.crumb{display:none}
+  .hero-uts h1,.hero-uts h2.sub{color:#000}
+  fieldset,.hasil{border:1px solid #999;background:#fff;break-inside:avoid}
+  .soal-q,.opt-text,.feedback,.field input,.field select,.field textarea,.narasi{color:#000}
+  .opt{border:1px solid #bbb}
+  .soal-no,.form-title,.sec-title,.field label,.bab-tag{color:#7a5c14}
+  .hasil{border:2px solid #7a5c14;background:#fff}
+  .hasil h3,.skor-card .val{color:#000}
+  .print-only{display:block;border:2px solid #000;padding:1rem 1.4rem;margin-bottom:1.4rem;font-size:.9rem}
+  .print-only h3{margin-bottom:.5rem}
+  .print-only table{border-collapse:collapse;width:100%}
+  .print-only td{border:1px solid #999;padding:.4rem .7rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .timer.peringatan{animation:none!important}
+}
+</style>
+</head>
+<body>
+
+<div class="noise" aria-hidden="true"></div>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 40 40" fill="none" stroke="#C9A24B" stroke-width="1.4"><rect x="11" y="11" width="18" height="18"/><rect x="11" y="11" width="18" height="18" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="4.5"/></svg>
+      HES INTERNASIONAL
+    </a>
+    <nav aria-label="Navigasi">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#daftarisi">Daftar Bab</a>
+      <a href="7.html">Bab 7</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero-uts">
+  <div class="pattern" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="crumb"><a href="index.html">Beranda</a><span class="sep">✦</span><a href="index.html#daftarisi">Daftar Bab</a><span class="sep">✦</span><span>UTS</span></p>
+    <div class="uts-badge">Bab 8 · Ujian Tengah Semester</div>
+    <h1>Ujian Tengah Semester</h1>
+    <h2 class="sub">Hukum Ekonomi Syariah Internasional · Bab 1–7</h2>
+    <div class="rangkuman">
+      <span>📋 20 Soal Pilihan Ganda HOTS</span>
+      <span>✍️ 5 Soal Essay HOTS</span>
+      <span>⏱️ Waktu 120 Menit</span>
+      <span>🎯 KKM 70</span>
+    </div>
+    <p class="materi"><strong>Cakupan:</strong> konsep dasar &amp; kedudukan HES (Bab 1), sejarah &amp; sumber hukum (Bab 2), asas &amp; larangan muamalah (Bab 3), akad-akad syariah (Bab 4), arsitektur keuangan syariah global (Bab 5), regulasi &amp; standar internasional (Bab 6), kontrak bisnis internasional berbasis syariah (Bab 7).</p>
+    <p class="catatan-uts">✦ Soal dirancang dengan tingkat berpikir tinggi (HOTS): analisis kasus, evaluasi struktur, dan penciptaan solusi lintas bab. Pastikan membaca setiap narasi dengan teliti.</p>
+  </div>
+</section>
+
+<main class="wrap" style="padding-top:1rem">
+
+  <div class="uji-panel" aria-live="polite">
+    <div class="uji-stat">
+      <span>PG Terjawab <b id="statPG">0/20</b></span>
+      <span>Essay Terisi <b id="statEsai">0/5</b></span>
+      <span>KKM <b>70</b></span>
+    </div>
+    <div class="timer" id="timer">⏱ 02:00:00</div>
+  </div>
+
+  <form id="formUji" novalidate>
+
+    <fieldset id="dataSiswa">
+      <legend>Data Mahasiswa</legend>
+      <p class="form-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a7 7 0 0 1 14 0v1"/></svg> 📋 Data Mahasiswa</p>
+      <div class="grid-siswa">
+        <div class="field"><label for="nama">Nama Lengkap <i>*</i></label><input type="text" id="nama" required placeholder="Tulis nama lengkap Anda"></div>
+        <div class="field"><label for="nim">NIM <i>*</i></label><input type="text" id="nim" required placeholder="Tulis NIM Anda"></div>
+        <div class="field"><label for="tanggal">📅 Tanggal Ujian</label><input type="date" id="tanggal"></div>
+        <div class="field"><label for="fakultas">Fakultas</label><input type="text" id="fakultas" placeholder="Contoh: Fakultas Syariah"></div>
+        <div class="field"><label for="prodi">Jurusan / Prodi</label><input type="text" id="prodi" placeholder="Contoh: Hukum Ekonomi Syariah"></div>
+        <div class="field"><label for="semester">Semester</label>
+          <select id="semester">
+            <option value="">Pilih Semester</option>
+            <option>Semester 1</option><option>Semester 2</option>
+            <option>Semester 3</option><option>Semester 4</option>
+            <option>Semester 5</option><option>Semester 6</option>
+            <option>Semester 7</option><option>Semester 8</option>
+          </select>
+        </div>
+        <div class="field" style="grid-column:1/-1"><label for="kelas">Kelas / Mata Kuliah</label><input type="text" id="kelas" placeholder="Contoh: HES A — Hukum Ekonomi Syariah Internasional"></div>
+      </div>
+    </fieldset>
+
+    <p class="sec-title" id="bagian-a">📋 Bagian A — Pilihan Ganda HOTS (20 soal × 5 poin)</p>
+    <div class="warn">⚠️ Bacalah setiap narasi kasus dengan teliti. Pilihlah satu jawaban paling tepat dari lima pilihan (A–E). Jawaban kosong bernilai 0.</div>
+
+    <!-- SOAL 1: Bab 1 - kedudukan HES -->
+    <fieldset class="soal" id="card-pg1"><div class="soal-head"><span class="soal-no"><span class="bab-tag">Bab 1</span>Soal 1</span><span class="badge-poin">5 Poin</span><span class="soal-mark" id="mark-pg1"></span></div>
+      <div class="narasi">Seorang konsultan hukum dari Dubai diminta menyusun skema pembiayaan lintas negara antara investor Timur Tengah dan perusahaan di Indonesia yang berbasis di Jakarta. Dalam penyusunan kontrak, ia menghadapi pertanyaan mendasar dari kliennya: apakah prinsip syariah yang dirujuk dalam kontrak hanya berlaku sebagai moralitas internal, atau memiliki kedudukan sebagai hukum yang dapat dituntut secara yuridis?</div>
+      <p class="soal-q">Berdasarkan kedudukan hukum ekonomi syariah dalam tata hukum nasional dan internasional, jawaban yang paling tepat adalah …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg1-a"><input type="radio" name="pg1" value="a"><span class="opt-letter">A</span><span class="opt-text">Prinsip syariah hanya berfungsi sebagai norma moral tanpa kekuatan mengikat</span></label>
+        <label class="opt" id="opt-pg1-b"><input type="radio" name="pg1" value="b"><span class="opt-letter">B</span><span class="opt-text">Prinsip syariah tidak dapat diterapkan dalam transaksi internasional karena tidak ada pengakuan hukum</span></label>
+        <label class="opt" id="opt-pg1-c"><input type="radio" name="pg1" value="c"><span class="opt-letter">C</span><span class="opt-text">Prinsip syariah memiliki kedudukan hukum formal melalui UU Perbankan Syariah, KHES, fatwa DSN-MUI, dan standar internasional yang dapat diadopsi ke dalam kontrak</span></label>
+        <label class="opt" id="opt-pg1-d"><input type="radio" name="pg1" value="d"><span class="opt-letter">D</span><span class="opt-text">Prinsip syariah hanya berlaku dalam transaksi domestik, bukan lintas negara</span></label>
+        <label class="opt" id="opt-pg1-e"><input type="radio" name="pg1" value="e"><span class="opt-letter">E</span><span class="opt-text">Prinsip syariah harus selalu disahkan oleh PBB agar dapat diterapkan</span></label>
+      </div>
+      <div class="feedback" id="fb-pg1"><span id="fbl-pg1"></span><p class="bahas">Pembahasan: Hukum ekonomi syariah memiliki kedudukan formal di Indonesia melalui UU No. 21/2008, KHES (PERMA No. 2/2008), fatwa DSN-MUI, serta standar AAOIFI dan IFSB yang dapat diadopsi ke dalam kontrak lintas negara. Dalam praktik internasional, standar ini menjadi mengikat ketika diadopsi regulasi nasional atau diinkorporasikan ke dalam kontrak para pihak.</p></div>
+    </fieldset>
+
+    <!-- SOAL 2: Bab 1 - definisi HES -->
+    <fieldset class="soal" id="card-pg2"><div class="soal-head"><span class="soal-no"><span class="bab-tag">Bab 1</span>Soal 2</span><span class="badge-poin">5 Poin</span><span class="soal-mark" id="mark-pg2"></span></div>
+      <div class="narasi">Dalam sebuah seminar internasional, dua pembicara berdebat mengenai definisi “ekonomi syariah” dan “hukum ekonomi syariah”. Pembicara pertama menyatakan keduanya identik; pembicara kedua membedakan keduanya secara tegas dengan menekankan pada perbedaan objek kajian dan pendekatan metodologis.</div>
+      <p class="soal-q">Pendapat yang paling tepat secara akademis adalah …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg2-a"><input type="radio" name="pg2" value="a"><span class="opt-letter">A</span><span class="opt-text">Keduanya identik dan tidak dapat dibedakan dalam praktiknya</span></label>
+        <label class="opt" id="opt-pg2-b"><input type="radio" name="pg2" value="b"><span class="opt-letter">B</span><span class="opt-text">Ekonomi syariah mengkaji perilaku dan sistem ekonomi; hukum ekonomi syariah mengkaji norma yang mengikat perilaku tersebut</span></label>
+        <label class="opt" id="opt-pg2-c"><input type="radio" name="pg2" value="c"><span class="opt-letter">C</span><span class="opt-text">Ekonomi syariah bersifat lokal, hukum ekonomi syariah bersifat internasional</span></label>
+        <label class="opt" id="opt-pg2-d"><input type="radio" name="pg2" value="d"><span class="opt-letter">D</span><span class="opt-text">Hukum ekonomi syariah hanya mengatur lembaga keuangan, tidak mengatur perilaku ekonomi</span></label>
+        <label class="opt" id="opt-pg2-e"><input type="radio" name="pg2" value="e"><span class="opt-letter">E</span><span class="opt-text">Ekonomi syariah berdasar Al-Qur'an, hukum ekonomi syariah berdasar UU nasional</span></label>
+      </div>
+      <div class="feedback" id="fb-pg2"><span id="fbl-pg2"></span><p class="bahas">Pembahasan: Ekonomi syariah adalah ilmu tentang perilaku dan sistem ekonomi Islam; hukum ekonomi syariah adalah himpunan norma yang bersumber dari syariah untuk mengatur perilaku ekonomi tersebut. Pendekatan ekonomi bersifat deskriptif-positif, pendekatan hukum bersifat normatif-preskriptif.</p></div>
+    </fieldset>
+
+    <!-- SOAL 3: Bab 2 - Baitul Mal analogi modern -->
+    <fieldset class="soal" id="card-pg3"><div class="soal-head"><span class="soal-no"><span class="bab-tag">Bab 2</span>Soal 3</span><span class="badge-poin">5 Poin</span><span class="soal-mark" id="mark-pg3"></span></div>
+      <div class="narasi">Sejarawan ekonomi Islam mencatat bahwa pada masa Umar bin Khattab, Baitul Mal berfungsi sebagai kas negara yang menghimpun zakat, kharaj, jizyah, dan ghanimah untuk didistribusikan ke masyarakat. Sebuah lembaga keuangan multilateral modern didirikan tahun 1975 dengan tujuan serupa — memobilisasi dana umat lintas negara untuk membiayai pembangunan negara-negara Muslim.</div>
+      <p class="soal-q">Lembaga multilateral yang dimaksud merupakan "transformasi modern" Baitul Mal dalam konteks internasional, yaitu …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg3-a"><input type="radio" name="pg3" value="a"><span class="opt-letter">A</span><span class="opt-text">AAOIFI</span></label>
+        <label class="opt" id="opt-pg3-b"><input type="radio" name="pg3" value="b"><span class="opt-letter">B</span><span class="opt-text">IFSB</span></label>
+        <label class="opt" id="opt-pg3-c"><input type="radio" name="pg3" value="c"><span class="opt-letter">C</span><span class="opt-text">Islamic Development Bank (IsDB)</span></label>
+        <label class="opt" id="opt-pg3-d"><input type="radio" name="pg3" value="d"><span class="opt-letter">D</span><span class="opt-text">Islamic Fiqh Academy</span></label>
+        <label class="opt" id="opt-pg3-e"><input type="radio" name="pg3" value="e"><span class="opt-letter">E</span><span class="opt-text">DSN-MUI</span></label>
+      </div>
+      <div class="feedback" id="fb-pg3"><span id="fbl-pg3"></span><p class="bahas">Pembahasan: IsDB berdiri 1975 di Jeddah sebagai lembaga multilateral yang membiayai pembangunan negara-negara Muslim dengan skema syariah — transformasi modern fungsi Baitul Mal di tingkat internasional. AAOIFI dan IFSB adalah lembaga standar; IIFA lembaga fatwa; DSN-MUI lembaga fatwa nasional Indonesia.</p></div>
+    </fieldset>
+
+    <!-- SOAL 4: Bab 2 - Majallah -->
+    <fieldset class="soal" id="card-pg4"><div class="soal-head"><span class="soal-no"><span class="bab-tag">Bab 2</span>Soal 4</span><span class="badge-poin">5 Poin</span><span class="soal-mark" id="mark-pg4"></span></div>
+      <div class="narasi">Pada periode 1869–1876, Kesultanan Utsmaniyah melakukan kodifikasi fiqh muamalah mazhab Hanafi ke dalam satu dokumen yang berisi 1.851 pasal. Dokumen ini membuktikan bahwa fiqh muamalah dapat dikodifikasi dan diberlakukan sebagai hukum positif modern, sekaligus menjadi cikal bakal kodifikasi hukum perdata Islam di berbagai negara Muslim.</div>
+      <p class="soal-q">Signifikansi historis dokumen tersebut bagi hukum ekonomi syariah internasional terletak pada …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg4-a"><input type="radio" name="pg4" value="a"><span class="opt-letter">A</span><span class="opt-text">Menghapuskan seluruh perbedaan mazhab dalam fiqh muamalah</span></label>
+        <label class="opt" id="opt-pg4-b"><input type="radio" name="pg4" value="b"><span class="opt-letter">B</span><span class="opt-text">Menjadi standar internasional yang wajib diikuti seluruh negara Muslim</span></label>
+        <label class="opt" id="opt-pg4-c"><input type="radio" name="pg4" value="c"><span class="opt-letter">C</span><span class="opt-text">Menjadi preseden bahwa fiqh muamalah dapat dikodifikasi menjadi hukum positif modern yang berlaku lintas wilayah</span></label>
+        <label class="opt" id="opt-pg4-d"><input type="radio" name="pg4" value="d"><span class="opt-letter">D</span><span class="opt-text">Menggantikan peran Al-Qur'an dan Hadis sebagai sumber hukum</span></label>
+        <label class="opt" id="opt-pg4-e"><input type="radio" name="pg4" value="e"><span class="opt-letter">E</span><span class="opt-text">Membatasi praktik muamalah hanya pada wilayah Kesultanan Utsmaniyah</span></label>
+      </div>
+      <div class="feedback" id="fb-pg4"><span id="fbl-pg4"></span><p class="bahas">Pembahasan: Majallah al-Ahkam al-Adliyyah membuktikan bahwa fiqh muamalah — yang sebelumnya tersebar di kitab-kitab para ulama — dapat dikodifikasi menjadi undang-undang positif. Preseden ini menjadi fondasi kodifikasi modern, termasuk KHES di Indonesia dan standar internasional seperti AAOIFI.</p></div>
+    </fieldset>
+
+    <!-- SOAL 5: Bab 3 - binary option = maysir -->
+    <fieldset class="soal" id="card-pg5"><div class="soal-head"><span class="soal-no"><span class="bab-tag">Bab 3</span>Soal 5</span><span class="badge-poin">5 Poin</span><span class="soal-mark" id="mark-pg5"></span></div>
+      <div class="narasi">Seorang investor ritel ditawarkan produk investasi daring bernama "binary option" yang menjanjikan imbal hasil tetap 80% jika ia berhasil menebak arah harga suatu aset dalam 60 detik. Jika tebakannya salah, ia kehilangan seluruh modal yang dipertaruhkan. Platform mengklaim produk ini sebagai "trading modern".</div>
+      <p class="soal-q">Berdasarkan prinsip muamalah, produk ini paling tepat dikategorikan sebagai praktik …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg5-a"><input type="radio" name="pg5" value="a"><span class="opt-letter">A</span><span class="opt-text">Riba fadl karena adanya pertukaran tidak setara</span></label>
+        <label class="opt" id="opt-pg5-b"><input type="radio" name="pg5" value="b"><span class="opt-letter">B</span><span class="opt-text">Gharar yasir yang masih dapat dimaafkan</span></label>
+        <label class="opt" id="opt-pg5-c"><input type="radio" name="pg5" value="c"><span class="opt-letter">C</span><span class="opt-text">Ihtikar karena menimbun keuntungan dari ketidaktahuan orang lain</span></label>
+        <label class="opt" id="opt-pg5-d"><input type="radio" name="pg5" value="d"><span class="opt-letter">D</span><span class="opt-text">Maysir karena mengandung taruhan zero-sum yang bergantung pada untung-untungan</span></label>
+        <label class="opt" id="opt-pg5-e"><input type="radio" name="pg5" value="e"><span class="opt-letter">E</span><span class="opt-text">Tadlis karena menyembunyikan risiko dari investor</span></label>
+      </div>
+      <div class="feedback" id="fb-pg5"><span id="fbl-pg5"></span><p class="bahas">Pembahasan: Binary option memenuhi tiga unsur maysir: (1) taruhan (modal dipertaruhkan), (2) ketidakpastian hasil (menebak arah dalam 60 detik = untung-untungan), (3) zero-sum (keuntungan satu pihak berasal dari kerugian pihak lain). Ini bukan sekadar gharar atau tadlis, melainkan spekulasi murni yang dilarang QS. Al-Maidah: 90.</p></div>
+    </fieldset>
+
+    <!-- SOAL 6: Bab 3 - kartu kredit -->
+    <fieldset class="soal" id="card-pg6"><div class="soal-head"><span class="soal-no"><span class="bab-tag">Bab 3</span>Soal 6</span><span class="badge-poin">5 Poin</span><span class="soal-mark" id="mark-pg6"></span></div>
+      <div class="narasi">Seorang nasabah memiliki kartu kredit konvensional dengan ketentuan: bila saldo tidak dilunasi penuh pada akhir bulan, sisa saldo dikenakan bunga 2,5% per bulan yang berbunga majemuk (compounding). Bank menyebut ini sebagai "biaya administrasi keterlambatan".</div>
+      <p class="soal-q">Ditinjau dari larangan riba, praktik tersebut paling tepat dikategorikan sebagai …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg6-a"><input type="radio" name="pg6" value="a"><span class="opt-letter">A</span><span class="opt-text">Riba fadl karena pertukaran barang tidak sejenis</span></label>
+        <label class="opt" id="opt-pg6-b"><input type="radio" name="pg6" value="b"><span class="opt-letter">B</span><span class="opt-text">Riba nasi'ah karena tambahan atas utang yang berlipat seiring waktu</span></label>
+        <label class="opt" id="opt-pg6-c"><input type="radio" name="pg6" value="c"><span class="opt-letter">C</span><span class="opt-text">Gharar fahisy karena ketidakpastian jumlah akhir</span></label>
+        <label class="opt" id="opt-pg6-d"><input type="radio" name="pg6" value="d"><span class="opt-letter">D</span><span class="opt-text">Biaya administrasi yang sah karena ada layanan nyata</span></label>
+        <label class="opt" id="opt-pg6-e"><input type="radio" name="pg6" value="e"><span class="opt-letter">E</span><span class="opt-text">Ta'widh yang diperbolehkan dalam fatwa DSN-MUI</span></label>
+      </div>
+      <div class="feedback" id="fb-pg6"><span id="fbl-pg6"></span><p class="bahas">Pembahasan: Bunga yang bertambah seiring waktu atas utang adalah definisi klasik riba nasi'ah. Istilah "biaya administrasi" tidak mengubah hakikatnya sebagai riba. Dalam sistem syariah, keterlambatan hanya dikenai ta'widh (ganti rugi nyata) yang disalurkan ke dana sosial, bukan menjadi pendapatan bank.</p></div>
+    </fieldset>
+
+    <!-- SOAL 7: Bab 3 - kripto -->
+    <fieldset class="soal" id="card-pg7"><div class="soal-head"><span class="soal-no"><span class="bab-tag">Bab 3</span>Soal 7</span><span class="badge-poin">5 Poin</span><span class="soal-mark" id="mark-pg7"></span></div>
+      <div class="narasi">Sebuah platform kripto menawarkan perdagangan aset digital yang nilainya sangat fluktuatif, tanpa underlying asset yang jelas, dengan mekanisme leverage hingga 100×. Beberapa ulama menolak kripto spekulatif karena tidak memenuhi syarat mal (harta) yang sah dalam akad syariah, sementara ulama lain menerima kripto yang digunakan sebagai alat tukar untuk komoditas halal.</div>
+      <p class="soal-q">Alasan fiqh paling fundamental yang mendasari penolakan terhadap kripto spekulatif adalah …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg7-a"><input type="radio" name="pg7" value="a"><span class="opt-letter">A</span><span class="opt-text">Kripto tidak memiliki nilai intrinsik sama sekali</span></label>
+        <label class="opt" id="opt-pg7-b"><input type="radio" name="pg7" value="b"><span class="opt-letter">B</span><span class="opt-text">Kripto hanya dimiliki oleh negara-negara Muslim</span></label>
+        <label class="opt" id="opt-pg7-c"><input type="radio" name="pg7" value="c"><span class="opt-letter">C</span><span class="opt-text">Kripto spekulatif mengandung gharar fahisy (ketidakpastian ekstrem) dan maysir, sehingga tidak memenuhi syarat objek akad yang halal dan jelas</span></label>
+        <label class="opt" id="opt-pg7-d"><input type="radio" name="pg7" value="d"><span class="opt-letter">D</span><span class="opt-text">Kripto hanya digunakan untuk transaksi ilegal</span></label>
+        <label class="opt" id="opt-pg7-e"><input type="radio" name="pg7" value="e"><span class="opt-letter">E</span><span class="opt-text">Kripto melanggar hak cipta teknologi blockchain</span></label>
+      </div>
+      <div class="feedback" id="fb-pg7"><span id="fbl-pg7"></span><p class="bahas">Pembahasan: Kripto spekulatif dengan leverage tinggi dan tanpa underlying asset mengandung gharar fahisy (ketidakpastian ekstrem atas nilai) dan unsur maysir (spekulasi zero-sum). Objek akad syariah harus halal, jelas, dan dapat diserahterimakan — syarat yang tidak terpenuhi oleh kripto spekulatif.</p></div>
+    </fieldset>
+
+    <!-- SOAL 8: Bab 4 - multi-akad -->
+    <fieldset class="soal" id="card-pg8"><div class="soal-head"><span class="soal-no"><span class="bab-tag">Bab 4</span>Soal 8</span><span class="badge-poin">5 Poin</span><span class="soal-mark" id="mark-pg8"></span></div>
+      <div class="narasi">Sebuah lembaga keuangan menawarkan produk pembiayaan dengan struktur: nasabah pertama-tama ditunjuk sebagai wakil bank (wakalah) untuk membeli barang atas nama bank, kemudian bank menjual barang tersebut kepada nasabah dengan margin (murabahah). Dalam praktiknya, bank tidak pernah benar-benar memiliki barang — akad wakalah hanya formalitas untuk menghasilkan transaksi murabahah yang menyerupai pinjaman berbunga.</div>
+      <p class="soal-q">Evaluasi syariah yang paling tepat terhadap struktur multi-akad ini adalah …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg8-a"><input type="radio" name="pg8" value="a"><span class="opt-letter">A</span><span class="opt-text">Sah secara syariah karena kedua akad (wakalah dan murabahah) adalah akad yang dikenal</span></label>
+        <label class="opt" id="opt-pg8-b"><input type="radio" name="pg8" value="b"><span class="opt-letter">B</span><span class="opt-text">Tidak sah karena mengandung hilah (rekayasa) untuk menghalalkan substansi pinjaman berbunga, melanggar larangan riba</span></label>
+        <label class="opt" id="opt-pg8-c"><input type="radio" name="pg8" value="c"><span class="opt-letter">C</span><span class="opt-text">Sah karena nasabah dan bank sama-sama menandatangani kontrak secara sukarela</span></label>
+        <label class="opt" id="opt-pg8-d"><input type="radio" name="pg8" value="d"><span class="opt-letter">D</span><span class="opt-text">Tidak sah karena akad wakalah tidak boleh digabung dengan murabahah</span></label>
+        <label class="opt" id="opt-pg8-e"><input type="radio" name="pg8" value="e"><span class="opt-letter">E</span><span class="opt-text">Sah dengan syarat margin murabahah lebih rendah dari bunga pasar</span></label>
+      </div>
+      <div class="feedback" id="fb-pg8"><span id="fbl-pg8"></span><p class="bahas">Pembahasan: Multi-akad diperbolehkan asalkan tidak menjadi hilah (rekayasa) untuk menghalalkan yang haram. Dalam kasus ini, bank tidak benar-benar memiliki barang (hanya formalitas), sehingga substansinya adalah pinjaman berbunga — melanggar larangan riba. Standar AAOIFI menegaskan kepemilikan hakiki wajib ada pada murabahah.</p></div>
+    </fieldset>
+
+    <!-- SOAL 9: Bab 4 - mudharabah -->
+    <fieldset class="soal" id="card-pg9"><div class="soal-head"><span class="soal-no"><span class="bab-tag">Bab 4</span>Soal 9</span><span class="badge-poin">5 Poin</span><span class="soal-mark" id="mark-pg9"></span></div>
+      <div class="narasi">Seorang investor (shahibul mal) menyerahkan modal Rp 5 miliar kepada seorang pengusaha (mudharib) untuk mengelola usaha kuliner dengan nisbah bagi hasil 60:40. Setelah satu tahun, usaha mengalami kerugian Rp 2 miliar akibat pandemi — bukan karena kelalaian pengusaha, melainkan faktor eksternal (force majeure). Pengusaha menuntut investor menanggung seluruh kerugian, sementara investor ingin pengusaha juga turut menanggung kerugian finansial.</div>
+      <p class="soal-q">Berdasarkan hukum akad mudharabah, solusi yang paling tepat adalah …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg9-a"><input type="radio" name="pg9" value="a"><span class="opt-letter">A</span><span class="opt-text">Kerugian finansial dibagi rata antara investor dan pengusaha</span></label>
+        <label class="opt" id="opt-pg9-b"><input type="radio" name="pg9" value="b"><span class="opt-letter">B</span><span class="opt-text">Pengusaha wajib mengganti seluruh kerugian finansial karena ia yang mengelola usaha</span></label>
+        <label class="opt" id="opt-pg9-c"><input type="radio" name="pg9" value="c"><span class="opt-letter">C</span><span class="opt-text">Investor dan pengusaha menanggung kerugian sesuai nisbah bagi hasil 60:40</span></label>
+        <label class="opt" id="opt-pg9-d"><input type="radio" name="pg9" value="d"><span class="opt-letter">D</span><span class="opt-text">Kerugian finansial Rp 2 miliar ditanggung penuh oleh investor; pengusaha hanya menanggung kerugian tenaga dan pikirannya</span></label>
+        <label class="opt" id="opt-pg9-e"><input type="radio" name="pg9" value="e"><span class="opt-letter">E</span><span class="opt-text">Kerugian ditanggung oleh lembaga asuransi syariah karena force majeure</span></label>
+      </div>
+      <div class="feedback" id="fb-pg9"><span id="fbl-pg9"></span><p class="bahas">Pembahasan: Prinsip mudharabah menetapkan: kerugian finansial ditanggung penuh oleh pemilik modal (shahibul mal) selama bukan akibat kelalaian mudharib; mudharib menanggung kerugian tenaga dan pikirannya. Ini berbeda dengan musyarakah di mana kerugian dibagi proporsional modal.</p></div>
+    </fieldset>
+
+    <!-- SOAL 10: Bab 4 - IMBT -->
+    <fieldset class="soal" id="card-pg10"><div class="soal-head"><span class="soal-no"><span class="bab-tag">Bab 4</span>Soal 10</span><span class="badge-poin">5 Poin</span><span class="soal-mark" id="mark-pg10"></span></div>
+      <div class="narasi">Sebuah maskapai penerbangan Indonesia membutuhkan dana untuk membeli pesawat baru senilai USD 50 juta dari pabrikan di Prancis. Bank syariah menawarkan struktur: bank membeli pesawat dari pabrikan, kemudian menyewakannya kepada maskapai selama 10 tahun. Di akhir masa sewa, pesawat akan dialihkan kepemilikannya kepada maskapai melalui akad jual beli terpisah yang telah dijanjikan sejak awal (wa'ad).</div>
+      <p class="soal-q">Struktur transaksi ini dikenal dalam fikih muamalah sebagai …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg10-a"><input type="radio" name="pg10" value="a"><span class="opt-letter">A</span><span class="opt-text">Ijarah murni tanpa perpindahan kepemilikan</span></label>
+        <label class="opt" id="opt-pg10-b"><input type="radio" name="pg10" value="b"><span class="opt-letter">B</span><span class="opt-text">Ijarah Muntahiya Bittamlik (IMBT) — sewa yang diakhiri dengan pemindahan kepemilikan</span></label>
+        <label class="opt" id="opt-pg10-c"><input type="radio" name="pg10" value="c"><span class="opt-letter">C</span><span class="opt-text">Musyarakah mutanaqisah antara bank dan maskapai</span></label>
+        <label class="opt" id="opt-pg10-d"><input type="radio" name="pg10" value="d"><span class="opt-letter">D</span><span class="opt-text">Istishna' paralel antara bank, pabrikan, dan maskapai</span></label>
+        <label class="opt" id="opt-pg10-e"><input type="radio" name="pg10" value="e"><span class="opt-letter">E</span><span class="opt-text">Salam internasional karena pembayaran dilakukan di muka</span></label>
+      </div>
+      <div class="feedback" id="fb-pg10"><span id="fbl-pg10"></span><p class="bahas">Pembahasan: IMBT adalah gabungan ijarah (sewa) dengan janji pemindahan kepemilikan di akhir masa sewa melalui akad jual beli terpisah atau hibah. Struktur ini lazim untuk pembiayaan aset besar lintas negara seperti pesawat, kapal, dan mesin industri.</p></div>
+    </fieldset>
+
+    <!-- SOAL 11: Bab 4 - ta'widh -->
+    <fieldset class="soal" id="card-pg11"><div class="soal-head"><span class="soal-no"><span class="bab-tag">Bab 4</span>Soal 11</span><span class="badge-poin">5 Poin</span><span class="soal-mark" id="mark-pg11"></span></div>
+      <div class="narasi">Nasabah pembiayaan murabahah suatu bank syariah terlambat membayar angsuran. Bank syariah membebankan denda keterlambatan sebesar 0,5% per hari atas saldo tunggakan. Denda tersebut kemudian dicatat sebagai pendapatan bank dan dilaporkan dalam laporan laba-rugi.</div>
+      <p class="soal-q">Evaluasi syariah yang paling tepat terhadap praktik ini adalah …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg11-a"><input type="radio" name="pg11" value="a"><span class="opt-letter">A</span><span class="opt-text">Sah karena denda merupakan kompensasi atas keterlambatan nasabah</span></label>
+        <label class="opt" id="opt-pg11-b"><input type="radio" name="pg11" value="b"><span class="opt-letter">B</span><span class="opt-text">Sah selama persentasenya lebih rendah dari bunga pasar</span></label>
+        <label class="opt" id="opt-pg11-c"><input type="radio" name="pg11" value="c"><span class="opt-letter">C</span><span class="opt-text">Tidak sah sebagai pendapatan bank; denda keterlambatan (ta'widh) hanya boleh sebesar kerugian nyata dan disalurkan ke dana sosial, bukan menjadi pendapatan bank</span></label>
+        <label class="opt" id="opt-pg11-d"><input type="radio" name="pg11" value="d"><span class="opt-letter">D</span><span class="opt-text">Sah selama disetujui dalam akad awal</span></label>
+        <label class="opt" id="opt-pg11-e"><input type="radio" name="pg11" value="e"><span class="opt-letter">E</span><span class="opt-text">Tidak sah sama sekali, bank tidak boleh membebankan apa pun atas keterlambatan</span></label>
+      </div>
+      <div class="feedback" id="fb-pg11"><span id="fbl-pg11"></span><p class="bahas">Pembahasan: Menurut fatwa DSN-MUI dan standar AAOIFI, denda keterlambatan (ta'widh) boleh dikenakan tetapi: (1) sebesar kerugian nyata yang dapat dibuktikan, (2) tidak boleh menjadi pendapatan bank, (3) harus disalurkan ke dana sosial/kebajikan. Jika dijadikan pendapatan, menyerupai riba.</p></div>
+    </fieldset>
+
+    <!-- SOAL 12: Bab 5 - sukuk vs obligasi -->
+    <fieldset class="soal" id="card-pg12"><div class="soal-head"><span class="soal-no"><span class="bab-tag">Bab 5</span>Soal 12</span><span class="badge-poin">5 Poin</span><span class="soal-mark" id="mark-pg12"></span></div>
+      <div class="narasi">Pemerintah Indonesia menerbitkan Surat Berharga Syariah Negara (SBSN) berdenominasi USD senilai USD 3 miliar untuk ditingkatkan kepada investor global. Seorang analis keuangan asing bertanya: apa yang membedakan SBSN ini dengan obligasi negara konvensional (Government Bond) yang juga diterbitkan pemerintah?</div>
+      <p class="soal-q">Perbedaan fundamental yang paling tepat adalah …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg12-a"><input type="radio" name="pg12" value="a"><span class="opt-letter">A</span><span class="opt-text">SBSN berjangka waktu lebih pendek daripada obligasi konvensional</span></label>
+        <label class="opt" id="opt-pg12-b"><input type="radio" name="pg12" value="b"><span class="opt-letter">B</span><span class="opt-text">SBSN mewakili kepemilikan hakiki atas aset/manfaat/arus kas yang halal, sedangkan obligasi konvensional adalah surat pengakuan utang dengan bunga</span></label>
+        <label class="opt" id="opt-pg12-c"><input type="radio" name="pg12" value="c"><span class="opt-letter">C</span><span class="opt-text">SBSN hanya boleh dibeli oleh investor Muslim, obligasi boleh dibeli siapa saja</span></label>
+        <label class="opt" id="opt-pg12-d"><input type="radio" name="pg12" value="d"><span class="opt-letter">D</span><span class="opt-text">SBSN tidak memiliki risiko gagal bayar, obligasi berisiko gagal bayar</span></label>
+        <label class="opt" id="opt-pg12-e"><input type="radio" name="pg12" value="e"><span class="opt-letter">E</span><span class="opt-text">SBSN diterbitkan oleh bank syariah, obligasi oleh bank sentral</span></label>
+      </div>
+      <div class="feedback" id="fb-pg12"><span id="fbl-pg12"></span><p class="bahas">Pembahasan: Sukuk adalah bukti kepemilikan atas underlying asset/manfaat/arus kas halal (ownership-based), bukan surat utang (debt-based) seperti obligasi. Pemegang sukuk berhak atas imbal hasil dari arus kas aset (ijarah, bagi hasil, margin) sesuai akad, bukan bunga tetap.</p></div>
+    </fieldset>
+
+    <!-- SOAL 13: Bab 5 - retakaful -->
+    <fieldset class="soal" id="card-pg13"><div class="soal-head"><span class="soal-no"><span class="bab-tag">Bab 5</span>Soal 13</span><span class="badge-poin">5 Poin</span><span class="soal-mark" id="mark-pg13"></span></div>
+      <div class="narasi">Sebuah operator takaful di Malaysia menanggung proyek infrastruktur senilai USD 2 miliar di Indonesia. Karena nilai proyek terlalu besar untuk ditanggung sendiri, operator takaful tersebut mengalihkan sebagian risiko kepada perusahaan asuransi lain yang berbasis di Bahrain dengan akad tabarru'.</div>
+      <p class="soal-q">Mekanisme pengalihan risiko berbasis syariah antar-operator takaful lintas negara ini disebut …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg13-a"><input type="radio" name="pg13" value="a"><span class="opt-letter">A</span><span class="opt-text">Retakaful — reasuransi berbasis syariah</span></label>
+        <label class="opt" id="opt-pg13-b"><input type="radio" name="pg13" value="b"><span class="opt-letter">B</span><span class="opt-text">Koasuransi syariah biasa</span></label>
+        <label class="opt" id="opt-pg13-c"><input type="radio" name="pg13" value="c"><span class="opt-letter">C</span><span class="opt-text">Kafalah lintas negara</span></label>
+        <label class="opt" id="opt-pg13-d"><input type="radio" name="pg13" value="d"><span class="opt-letter">D</span><span class="opt-text">Mudharabah asuransi</span></label>
+        <label class="opt" id="opt-pg13-e"><input type="radio" name="pg13" value="e"><span class="opt-letter">E</span><span class="opt-text">Wakalah bil ujrah antar-operator</span></label>
+      </div>
+      <div class="feedback" id="fb-pg13"><span id="fbl-pg13"></span><p class="bahas">Pembahasan: Retakaful adalah reasuransi berbasis syariah — mekanisme pengalihan risiko dari satu operator takaful ke operator takaful lain menggunakan akad tabarru'. Berbeda dengan reasuransi konvensional yang berbasis transfer risiko berbunga.</p></div>
+    </fieldset>
+
+    <!-- SOAL 14: Bab 5 - BSI -->
+    <fieldset class="soal" id="card-pg14"><div class="soal-head"><span class="soal-no"><span class="bab-tag">Bab 5</span>Soal 14</span><span class="badge-poin">5 Poin</span><span class="soal-mark" id="mark-pg14"></span></div>
+      <div class="narasi">Pada tahun 2021, tiga bank syariah BUMN di Indonesia — Bank Syariah Mandiri, BNI Syariah, dan BRI Syariah — resmi bergabung menjadi satu entitas dengan total aset lebih dari Rp 240 triliun. Langkah ini menjadikan Indonesia memiliki salah satu bank syariah terbesar di Asia Tenggara.</div>
+      <p class="soal-q">Proses penggabungan tersebut dikenal sebagai … dan dampaknya bagi arsitektur keuangan syariah Indonesia adalah …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg14-a"><input type="radio" name="pg14" value="a"><span class="opt-letter">A</span><span class="opt-text">Akuisisi oleh bank konvensional; melemahkan posisi syariah</span></label>
+        <label class="opt" id="opt-pg14-b"><input type="radio" name="pg14" value="b"><span class="opt-letter">B</span><span class="opt-text">Spin-off dari bank induk; memperluas pasar syariah domestik</span></label>
+        <label class="opt" id="opt-pg14-c"><input type="radio" name="pg14" value="c"><span class="opt-letter">C</span><span class="opt-text">Likuidasi dan rekapitalisasi; mengurangi kompetisi</span></label>
+        <label class="opt" id="opt-pg14-d"><input type="radio" name="pg14" value="d"><span class="opt-letter">D</span><span class="opt-text">Merger menjadi Bank Syariah Indonesia (BSI); memperkuat posisi dan skala ekonomi perbankan syariah nasional di kawasan</span></label>
+        <label class="opt" id="opt-pg14-e"><input type="radio" name="pg14" value="e"><span class="opt-letter">E</span><span class="opt-text">Konversi dari bank konvensional; menambah aset syariah</span></label>
+      </div>
+      <div class="feedback" id="fb-pg14"><span id="fbl-pg14"></span><p class="bahas">Pembahasan: Pada Februari 2021, Bank Syariah Mandiri, BNI Syariah, dan BRI Syariah merger menjadi Bank Syariah Indonesia (BSI) dengan total aset terbesar di Indonesia. Ini adalah tonggak konsolidasi yang memperkuat arsitektur keuangan syariah nasional dan regional.</p></div>
+    </fieldset>
+
+    <!-- SOAL 15: Bab 6 - soft law AAOIFI -->
+    <fieldset class="soal" id="card-pg15"><div class="soal-head"><span class="soal-no"><span class="bab-tag">Bab 6</span>Soal 15</span><span class="badge-poin">5 Poin</span><span class="soal-mark" id="mark-pg15"></span></div>
+      <div class="narasi">Sebuah bank syariah yang berkedudukan di negara non-Muslim sedang menyusun akad murabahah internasional dengan nasabah korporasi. Bank tersebut menyatakan bahwa akadnya mengacu pada Standar Syariah AAOIFI No. 8 tentang Murabahah. Nasabah mempertanyakan: apakah standar AAOIFI memiliki kekuatan mengikat secara hukum di hadapan pengadilan negara tempat nasabah berdomisili?</div>
+      <p class="soal-q">Jawaban paling tepat dari sudut pandang hukum internasional adalah …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg15-a"><input type="radio" name="pg15" value="a"><span class="opt-letter">A</span><span class="opt-text">Standar AAOIFI otomatis mengikat di semua negara Muslim dan non-Muslim</span></label>
+        <label class="opt" id="opt-pg15-b"><input type="radio" name="pg15" value="b"><span class="opt-letter">B</span><span class="opt-text">Standar AAOIFI bersifat soft law; menjadi mengikat bila diadopsi ke dalam regulasi nasional atau diinkorporasikan ke dalam kontrak para pihak</span></label>
+        <label class="opt" id="opt-pg15-c"><input type="radio" name="pg15" value="c"><span class="opt-letter">C</span><span class="opt-text">Standar AAOIFI hanya berlaku di Bahrain sebagai negara kedudukannya</span></label>
+        <label class="opt" id="opt-pg15-d"><input type="radio" name="pg15" value="d"><span class="opt-letter">D</span><span class="opt-text">Standar AAOIFI tidak memiliki kekuatan hukum sama sekali</span></label>
+        <label class="opt" id="opt-pg15-e"><input type="radio" name="pg15" value="e"><span class="opt-letter">E</span><span class="opt-text">Standar AAOIFI digantikan oleh hukum nasional tempat akad dilaksanakan</span></label>
+      </div>
+      <div class="feedback" id="fb-pg15"><span id="fbl-pg15"></span><p class="bahas">Pembahasan: Standar AAOIFI bersifat soft law — tidak otomatis mengikat secara hukum. Ia menjadi mengikat melalui dua jalur: (1) adopsi oleh regulator nasional menjadi peraturan wajib (mis. Bahrain), atau (2) inkorporasi ke dalam kontrak ketika para pihak menulis "akad tunduk pada standar AAOIFI".</p></div>
+    </fieldset>
+
+    <!-- SOAL 16: Bab 6 - AAOIFI vs IFSB -->
+    <fieldset class="soal" id="card-pg16"><div class="soal-head"><span class="soal-no"><span class="bab-tag">Bab 6</span>Soal 16</span><span class="badge-poin">5 Poin</span><span class="soal-mark" id="mark-pg16"></span></div>
+      <div class="narasi">Seorang pengawas lembaga keuangan syariah diminta menyusun laporan tahunan yang memenuhi dua jenis standar internasional: standar yang mengatur keabsahan akad dari sudut pandang syariah, dan standar yang mengatur kecukupan modal serta manajemen risiko dari sudut pandang prudensial.</div>
+      <p class="soal-q">Kedua jenis standar tersebut masing-masing diterbitkan oleh …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg16-a"><input type="radio" name="pg16" value="a"><span class="opt-letter">A</span><span class="opt-text">IFSB untuk syariah, AAOIFI untuk prudensial</span></label>
+        <label class="opt" id="opt-pg16-b"><input type="radio" name="pg16" value="b"><span class="opt-letter">B</span><span class="opt-text">Islamic Fiqh Academy untuk syariah, IFSB untuk prudensial</span></label>
+        <label class="opt" id="opt-pg16-c"><input type="radio" name="pg16" value="c"><span class="opt-letter">C</span><span class="opt-text">AAOIFI untuk standar syariah, akuntansi, dan tata kelola; IFSB untuk standar prudensial dan stabilitas sistem</span></label>
+        <label class="opt" id="opt-pg16-d"><input type="radio" name="pg16" value="d"><span class="opt-letter">D</span><span class="opt-text">DSN-MUI untuk syariah, OJK untuk prudensial</span></label>
+        <label class="opt" id="opt-pg16-e"><input type="radio" name="pg16" value="e"><span class="opt-letter">E</span><span class="opt-text">Bank Dunia untuk syariah, IMF untuk prudensial</span></label>
+      </div>
+      <div class="feedback" id="fb-pg16"><span id="fbl-pg16"></span><p class="bahas">Pembahasan: AAOIFI (Bahrain, 1991) menerbitkan standar syariah, akuntansi keuangan, audit, tata kelola, dan kode etik. IFSB (Kuala Lumpur, 2002) menerbitkan standar prudensial (kecukupan modal, manajemen risiko, stabilitas sistem). Keduanya saling melengkapi.</p></div>
+    </fieldset>
+
+    <!-- SOAL 17: Bab 6 - DSN-MUI dan IIFA -->
+    <fieldset class="soal" id="card-pg17"><div class="soal-head"><span class="soal-no"><span class="bab-tag">Bab 6</span>Soal 17</span><span class="badge-poin">5 Poin</span><span class="soal-mark" id="mark-pg17"></span></div>
+      <div class="narasi">DSN-MUI sedang menyusun fatwa baru tentang produk keuangan syariah yang belum memiliki preseden di Indonesia. Tim kajian DSN-MUI menelaah keputusan Islamic Fiqh Academy (IIFA) dan standar AAOIFI terkait produk serupa yang telah dikeluarkan sebelumnya, kemudian menyesuaikannya dengan sistem hukum positif dan kebutuhan pasar Indonesia.</div>
+      <p class="soal-q">Proses yang dilakukan DSN-MUI tersebut menunjukkan …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg17-a"><input type="radio" name="pg17" value="a"><span class="opt-letter">A</span><span class="opt-text">Harmonisasi antara standar internasional dan hukum nasional melalui proses adaptasi kontekstual</span></label>
+        <label class="opt" id="opt-pg17-b"><input type="radio" name="pg17" value="b"><span class="opt-letter">B</span><span class="opt-text">Ketergantungan total DSN-MUI pada lembaga internasional</span></label>
+        <label class="opt" id="opt-pg17-c"><input type="radio" name="pg17" value="c"><span class="opt-letter">C</span><span class="opt-text">Penolakan terhadap standar internasional karena tidak sesuai syariah</span></label>
+        <label class="opt" id="opt-pg17-d"><input type="radio" name="pg17" value="d"><span class="opt-letter">D</span><span class="opt-text">Plagiarisme keputusan lembaga internasional</span></label>
+        <label class="opt" id="opt-pg17-e"><input type="radio" name="pg17" value="e"><span class="opt-letter">E</span><span class="opt-text">Pengabaian hukum positif Indonesia</span></label>
+      </div>
+      <div class="feedback" id="fb-pg17"><span id="fbl-pg17"></span><p class="bahas">Pembahasan: DSN-MUI melakukan harmonisasi: mengambil substansi keputusan IIFA dan standar AAOIFI, lalu mengadaptasinya dengan konteks hukum positif Indonesia, mazhab dominan, dan kebutuhan pasar. Ini adalah praktik yang sehat dalam tata kelola keuangan syariah global.</p></div>
+    </fieldset>
+
+    <!-- SOAL 18: Bab 7 - sindikasi -->
+    <fieldset class="soal" id="card-pg18"><div class="soal-head"><span class="soal-no"><span class="bab-tag">Bab 7</span>Soal 18</span><span class="badge-poin">5 Poin</span><span class="soal-mark" id="mark-pg18"></span></div>
+      <div class="narasi">Pemerintah sebuah negara Afrika ingin membangun pembangkit listrik tenaga surya senilai USD 1 miliar. Karena nilai proyek terlalu besar untuk ditanggung satu bank, lima bank syariah dari Malaysia, UEA, Arab Saudi, Bahrain, dan Indonesia sepakat membiayai bersama dengan mekanisme: setiap bank menyetor porsi modal sesuai kesepakatan, keuntungan dibagi sesuai nisbah, kerugian dibagi proporsional modal.</div>
+      <p class="soal-q">Struktur pembiayaan lintas negara ini paling tepat disebut sebagai …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg18-a"><input type="radio" name="pg18" value="a"><span class="opt-letter">A</span><span class="opt-text">Sindikasi murabahah</span></label>
+        <label class="opt" id="opt-pg18-b"><input type="radio" name="pg18" value="b"><span class="opt-letter">B</span><span class="opt-text">Sindikasi musyarakah — kongsi modal lintas negara dengan pembagian risiko proporsional</span></label>
+        <label class="opt" id="opt-pg18-c"><input type="radio" name="pg18" value="c"><span class="opt-letter">C</span><span class="opt-text">Sindikasi ijarah</span></label>
+        <label class="opt" id="opt-pg18-d"><input type="radio" name="pg18" value="d"><span class="opt-letter">D</span><span class="opt-text">Sindikasi mudharabah</span></label>
+        <label class="opt" id="opt-pg18-e"><input type="radio" name="pg18" value="e"><span class="opt-letter">E</span><span class="opt-text">Sindikasi istishna'</span></label>
+      </div>
+      <div class="feedback" id="fb-pg18"><span id="fbl-pg18"></span><p class="bahas">Pembahasan: Ciri khasnya: setiap bank menyetor modal, keuntungan dibagi nisbah kesepakatan, kerugian dibagi proporsional modal — ini adalah struktur musyarakah. Karena melibatkan banyak bank lintas negara, disebut sindikasi musyarakah — lazim untuk proyek infrastruktur besar.</p></div>
+    </fieldset>
+
+    <!-- SOAL 19: Bab 7 - L/C syariah -->
+    <fieldset class="soal" id="card-pg19"><div class="soal-head"><span class="soal-no"><span class="bab-tag">Bab 7</span>Soal 19</span><span class="badge-poin">5 Poin</span><span class="soal-mark" id="mark-pg19"></span></div>
+      <div class="narasi">Seorang importir Indonesia ingin mengimpor gandum dari Ukraina senilai USD 5 juta. Eksportir meminta Letter of Credit (L/C) untuk menjamin pembayaran. Importir tersebut ingin menggunakan fasilitas L/C dari bank syariah Indonesia.</div>
+      <p class="soal-q">Struktur L/C syariah yang paling tepat, sesuai fatwa DSN-MUI dan standar AAOIFI, adalah …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg19-a"><input type="radio" name="pg19" value="a"><span class="opt-letter">A</span><span class="opt-text">L/C konvensional dengan bunga rendah</span></label>
+        <label class="opt" id="opt-pg19-b"><input type="radio" name="pg19" value="b"><span class="opt-letter">B</span><span class="opt-text">L/C berbasis kafalah murni tanpa biaya apa pun</span></label>
+        <label class="opt" id="opt-pg19-c"><input type="radio" name="pg19" value="c"><span class="opt-letter">C</span><span class="opt-text">L/C berbasis ijarah dengan sewa dokumen</span></label>
+        <label class="opt" id="opt-pg19-d"><input type="radio" name="pg19" value="d"><span class="opt-letter">D</span><span class="opt-text">L/C berbasis wakalah bil ujrah (perwakilan dengan fee) untuk pengurusan dokumen, atau murabahah untuk pembiayaan pembelian barang</span></label>
+        <label class="opt" id="opt-pg19-e"><input type="radio" name="pg19" value="e"><span class="opt-letter">E</span><span class="opt-text">L/C berbasis mudharabah antara importir dan bank</span></label>
+      </div>
+      <div class="feedback" id="fb-pg19"><span id="fbl-pg19"></span><p class="bahas">Pembahasan: L/C syariah lazim menggunakan kombinasi: wakalah bil ujrah untuk jasa pengurusan dokumen dan komunikasi dengan bank koresponden, serta murabahah atau salam untuk pembiayaan pembelian barang. Struktur ini memenuhi kebutuhan dagang internasional tanpa melanggar larangan riba.</p></div>
+    </fieldset>
+
+    <!-- SOAL 20: Bab 7 - sharia compliance clause -->
+    <fieldset class="soal" id="card-pg20"><div class="soal-head"><span class="soal-no"><span class="bab-tag">Bab 7</span>Soal 20</span><span class="badge-poin">5 Poin</span><span class="soal-mark" id="mark-pg20"></span></div>
+      <div class="narasi">Sebuah korporasi multinasional menandatangani kontrak pembiayaan infrastruktur senilai USD 500 juta dengan konsorsium bank syariah dari lima negara. Dalam kontrak terdapat klausul khusus yang menyatakan bahwa pelaksanaan kontrak harus konsisten dengan prinsip syariah, dan bila timbul keraguan kepatuhan, para pihak wajib merujuk pendapat dewan pengawas syariah yang disepakati atau standar AAOIFI.</div>
+      <p class="soal-q">Klausul khusus tersebut dalam terminologi kontrak syariah internasional disebut …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg20-a"><input type="radio" name="pg20" value="a"><span class="opt-letter">A</span><span class="opt-text">Force majeure clause</span></label>
+        <label class="opt" id="opt-pg20-b"><input type="radio" name="pg20" value="b"><span class="opt-letter">B</span><span class="opt-text">Choice of law clause</span></label>
+        <label class="opt" id="opt-pg20-c"><input type="radio" name="pg20" value="c"><span class="opt-letter">C</span><span class="opt-text">Sharia compliance clause — klausul yang menjamin kepatuhan syariah dan menyediakan mekanisme rujukan bila timbul persoalan kepatuhan</span></label>
+        <label class="opt" id="opt-pg20-d"><input type="radio" name="pg20" value="d"><span class="opt-letter">D</span><span class="opt-text">Arbitration clause</span></label>
+        <label class="opt" id="opt-pg20-e"><input type="radio" name="pg20" value="e"><span class="opt-letter">E</span><span class="opt-text">Confidentiality clause</span></label>
+      </div>
+      <div class="feedback" id="fb-pg20"><span id="fbl-pg20"></span><p class="bahas">Pembahasan: Sharia compliance clause adalah pembeda utama kontrak syariah internasional. Klausul ini: (1) mengikat para pihak pada prinsip syariah, (2) menyediakan mekanisme rujukan (dewan syariah atau standar AAOIFI) bila muncul keraguan kepatuhan, (3) menjamin pelaksanaan kontrak tetap konsisten dengan syariah sepanjang masa kontrak.</p></div>
+    </fieldset>
+
+    <p class="sec-title" id="bagian-b">✍️ Bagian B — Essay HOTS (5 soal × 20 poin)</p>
+    <div class="warn">⚠️ Jawablah setiap soal essay dengan analisis mendalam, menggunakan teori dari Bab 1–7. Panjang jawaban bebas, minimal 100 karakter per soal.</div>
+
+    <fieldset class="soal"><div class="soal-head"><span class="soal-no"><span class="bab-tag">Bab 1–3</span>Essay 1</span><span class="badge-poin">20 Poin</span></div>
+      <div class="narasi">Seorang investor asing non-Muslim ingin menanamkan modal di Indonesia melalui instrumen keuangan syariah. Ia bertanya kepada Anda: mengapa ia harus memilih instrumen syariah, padahal instrumen konvensional menawarkan imbal hasil yang lebih pasti? Ia juga menanyakan apakah larangan riba, gharar, dan maysir relevan untuknya sebagai investor non-Muslim.</div>
+      <p class="soal-q">Susunlah jawaban yang menjelaskan: (1) kedudukan hukum ekonomi syariah dalam tata hukum Indonesia, (2) asas-asas muamalah yang mendasari instrumen syariah, (3) alasan ekonomis dan etis mengapa larangan riba-gharar-maysir relevan untuk semua investor, Muslim maupun non-Muslim!</p>
+      <div class="field"><textarea id="esai1" rows="7" placeholder="Tulis jawaban Anda di sini…"></textarea><p class="char-count" id="cc-esai1">0 karakter</p></div>
+    </fieldset>
+
+    <fieldset class="soal"><div class="soal-head"><span class="soal-no"><span class="bab-tag">Bab 2, 4, 5</span>Essay 2</span><span class="badge-poin">20 Poin</span></div>
+      <div class="narasi">Pemerintah sebuah negara Muslim berencana menerbitkan sukuk global senilai USD 2 miliar untuk membiayai proyek infrastruktur hijau. Menteri Keuangan meminta Anda menyusun rekomendasi: struktur sukuk apa yang paling tepat (ijarah, musyarakah, murabahah, atau lainnya), apa perbedaannya dengan obligasi konvensional, dan bagaimana peran standar AAOIFI dalam penerbitan tersebut.</div>
+      <p class="soal-q">Susunlah rekomendasi yang mencakup: (1) pilihan struktur sukuk dengan justifikasi, (2) perbedaan fundamental sukuk dan obligasi konvensional, (3) peran standar AAOIFI dalam menjamin keabsahan dan kepercayaan investor internasional, serta (4) contoh penerbitan sukuk negara Indonesia (SBSN) sebagai referensi!</p>
+      <div class="field"><textarea id="esai2" rows="7" placeholder="Tulis jawaban Anda di sini…"></textarea><p class="char-count" id="cc-esai2">0 karakter</p></div>
+    </fieldset>
+
+    <fieldset class="soal"><div class="soal-head"><span class="soal-no"><span class="bab-tag">Bab 4, 7</span>Essay 3</span><span class="badge-poin">20 Poin</span></div>
+      <div class="narasi">Sebuah maskapai Indonesia membutuhkan dana USD 100 juta untuk membeli lima pesawat baru. Bank syariah menawarkan dua alternatif struktur pembiayaan: (A) IMBT (ijarah muntahiya bittamlik) selama 12 tahun, atau (B) musyarakah mutanaqisah dengan skema kepemilikan bertahap. CFO maskapai meminta Anda menganalisis kelebihan dan kekurangan masing-masing dari perspektif syariah, arus kas, dan perpajakan.</div>
+      <p class="soal-q">Susunlah analisis komparatif yang mencakup: (1) anatomi masing-masing akad, (2) keuntungan dan risiko dari sisi maskapai dan bank, (3) aspek perpajakan dan perlakuan akuntansi, serta (4) rekomendasi akhir berdasarkan profil risiko maskapai!</p>
+      <div class="field"><textarea id="esai3" rows="7" placeholder="Tulis jawaban Anda di sini…"></textarea><p class="char-count" id="cc-esai3">0 karakter</p></div>
+    </fieldset>
+
+    <fieldset class="soal"><div class="soal-head"><span class="soal-no"><span class="bab-tag">Bab 5, 6</span>Essay 4</span><span class="badge-poin">20 Poin</span></div>
+      <div class="narasi">Sebuah bank syariah di Indonesia ingin membuka kantor cabang di negara non-Muslim untuk melayani diaspora Muslim dan nasabah internasional. Namun ia menghadapi dilema: di negara tersebut tidak ada kerangka regulasi khusus keuangan syariah, dan bank sentral setempat hanya mengenal standar Basel (prudensial konvensional).</div>
+      <p class="soal-q">Susunlah strategi ekspansi yang mencakup: (1) bagaimana standar AAOIFI dan IFSB dapat digunakan sebagai kerangka operasional, (2) strategi harmonisasi dengan standar Basel, (3) peran DSN-MUI dan Islamic Fiqh Academy dalam memberikan legitimasi syariah, (4) mekanisme kepatuhan syariah yang harus dibangun di cabang luar negeri!</p>
+      <div class="field"><textarea id="esai4" rows="7" placeholder="Tulis jawaban Anda di sini…"></textarea><p class="char-count" id="cc-esai4">0 karakter</p></div>
+    </fieldset>
+
+    <fieldset class="soal"><div class="soal-head"><span class="soal-no"><span class="bab-tag">Bab 3, 4, 7</span>Essay 5</span><span class="badge-poin">20 Poin</span></div>
+      <div class="narasi">Sebuah perusahaan eksportir kopi Indonesia menandatangani kontrak ekspor senilai USD 2 juta ke pembeli di Eropa dengan pembayaran L/C. Bank konvensional menawarkan L/C dengan bunga 6% per tahun. Eksportir tersebut, yang ingin konsisten dengan prinsip syariah, bertanya kepada Anda: apakah ada alternatif L/C syariah, dan bagaimana struktur akadnya agar memenuhi kebutuhan transaksi tanpa melanggar larangan riba?</div>
+      <p class="soal-q">Susunlah solusi yang mencakup: (1) analisis kebutuhan L/C dalam perdagangan internasional, (2) alternatif L/C syariah dengan akad yang tepat (wakalah bil ujrah, murabahah, kafalah, atau kombinasi), (3) perbandingan biaya dan manfaat dengan L/C konvensional, (4) rujukan fatwa DSN-MUI dan standar AAOIFI yang relevan!</p>
+      <div class="field"><textarea id="esai5" rows="7" placeholder="Tulis jawaban Anda di sini…"></textarea><p class="char-count" id="cc-esai5">0 karakter</p></div>
+    </fieldset>
+
+    <div class="hasil" id="hasil" role="status" aria-live="polite">
+      <h3>🎓 Hasil Ujian Tengah Semester</h3>
+      <p class="h-sub">Terima kasih telah menyelesaikan UTS Hukum Ekonomi Syariah Internasional!</p>
+      <div class="skor-grid">
+        <div class="skor-card"><p class="lab">Skor Pilihan Ganda</p><p class="val"><span id="skorPG">0</span><small>/100</small></p></div>
+        <div class="skor-card"><p class="lab">Skor Essay</p><p class="val"><span id="skorEsai">0</span><small>/100</small></p></div>
+        <div class="skor-card"><p class="lab">Skor Total</p><p class="val"><span id="skorTotal">0</span><small>/200</small></p></div>
+        <div class="skor-card"><p class="lab">Nilai Akhir</p><p class="val" id="nilaiAkhir">0</p></div>
+      </div>
+      <span class="status" id="statusUji">—</span>
+      <p class="catatan" id="catatanUji"></p>
+    </div>
+
+    <div class="btn-row">
+      <button type="submit" class="btn btn-gold" id="btnKirim">📤 Kumpulkan UTS &amp; Lihat Hasil</button>
+      <button type="button" class="btn btn-line" id="btnPDF" disabled>📥 Unduh PDF Lengkap</button>
+      <button type="button" class="btn btn-line" id="btnSkor" disabled>📊 Unduh Skor Saja</button>
+      <button type="button" class="btn btn-line" id="btnEmail" disabled>✉️ Kirim Email Dosen</button>
+      <button type="button" class="btn btn-line" id="btnUlang">🔄 Mulai Ulang UTS</button>
+    </div>
+  </form>
+
+  <div class="bab-nav">
+    <a class="nav-chip" href="index.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Kembali ke Beranda</a>
+    <a class="nav-chip" href="7.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Ulangi Bab 7</a>
+    <a class="nav-chip" href="9.html">Lanjut ke Materi Bab 9 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+
+  <div class="print-only" id="rekapCetak">
+    <h3>REKAP UJIAN TENGAH SEMESTER — HUKUM EKONOMI SYARIAH INTERNASIONAL (BAB 1–7)</h3>
+    <table id="tabelRekap"></table>
+    <p style="margin-top:.6rem">Diterbitkan otomatis dari halaman UTS — simpan dokumen ini sebagai PDF melalui dialog cetak.</p>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="f-brand"><svg width="22" height="22" viewBox="0 0 40 40" fill="none" stroke="#C9A24B" stroke-width="1.4"><rect x="11" y="11" width="18" height="18"/><rect x="11" y="11" width="18" height="18" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="4.5"/></svg> HES INTERNASIONAL</div>
+        <p>Hukum Ekonomi Syariah Internasional — buku daras untuk mahasiswa dan praktisi: teori, praktik, dan aplikasi muamalah di tingkat global.</p>
+      </div>
+      <div>
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="index.html#tentang">Tentang Buku</a></li>
+          <li><a href="index.html#daftarisi">Daftar Bab</a></li>
+          <li><a href="index.html#penulis">Penulis</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Buku</h4>
+        <ul>
+          <li><a href="#">Cetak — Rp 149.000</a></li>
+          <li><a href="#">E-Book — Rp 89.000</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontak</h4>
+        <ul>
+          <li><a href="mailto:hendrianto@iaincurup.ac.id">hendrianto@iaincurup.ac.id</a></li>
+          <li>Prodi Hukum Ekonomi Syariah</li>
+          <li>IAIN Curup</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">© <span id="tahun">2026</span> Dr. Hendrianto, M.A. Hak cipta dilindungi.</div>
+  </div>
+</footer>
+
+<script>
+/* ═══════════════ KUNCI JAWABAN PG — UTS ═══════════════ */
+const KUNCI = {
+  pg1:"c", pg2:"b", pg3:"c", pg4:"c", pg5:"d",
+  pg6:"b", pg7:"c", pg8:"b", pg9:"d", pg10:"b",
+  pg11:"c", pg12:"b", pg13:"a", pg14:"d", pg15:"b",
+  pg16:"c", pg17:"a", pg18:"b", pg19:"d", pg20:"c"
+};
+const DOSEN = "hendrianto@iaincurup.ac.id";
+const DURASI = 120 * 60; // 120 menit = 7200 detik
+
+const $ = id => document.getElementById(id);
+let terkumpul = false, hasilTerakhir = { pg:0, esai:0, total:0, nilai:0 };
+let sisaDetik = DURASI, timerInterval = null, timerSelesai = false;
+
+$("tanggal").value = new Date().toISOString().slice(0,10);
+$("tahun").textContent = new Date().getFullYear();
+
+/* ── Timer countdown ── */
+function fmtWaktu(s){
+  const j = Math.floor(s/3600), m = Math.floor((s%3600)/60), d = s%60;
+  return String(j).padStart(2,"0")+":"+String(m).padStart(2,"0")+":"+String(d).padStart(2,"0");
+}
+function renderTimer(){
+  $("timer").textContent = "⏱ " + fmtWaktu(sisaDetik);
+  $("timer").classList.toggle("peringatan", sisaDetik <= 300 && sisaDetik > 0);
+}
+function mulaiTimer(){
+  renderTimer();
+  timerInterval = setInterval(()=>{
+    sisaDetik--;
+    renderTimer();
+    if(sisaDetik <= 0){
+      clearInterval(timerInterval);
+      if(!terkumpul){
+        timerSelesai = true;
+        alert("⏰ WAKTU UTS TELAH HABIS! Jawaban Anda akan dikumpulkan secara otomatis.");
+        $("formUji").requestSubmit();
+      }
+    }
+  }, 1000);
+}
+
+/* ── Progres ── */
+function esaiTerisi(){ return [1,2,3,4,5].filter(i => $("esai"+i).value.trim().length >= 100).length; }
+function pgTerjawab(){ return Object.keys(KUNCI).filter(k => document.querySelector(`input[name=${k}]:checked`)).length; }
+function updatePanel(){
+  $("statPG").textContent = pgTerjawab() + "/20";
+  $("statEsai").textContent = esaiTerisi() + "/5";
+}
+$("formUji").addEventListener("change", e=>{
+  if(e.target.type === "radio"){
+    const n = e.target.name;
+    ["a","b","c","d","e"].forEach(h => $("opt-"+n+"-"+h)?.classList.toggle("terpilih", e.target.value === h));
+  }
+  updatePanel();
+});
+$("formUji").addEventListener("input", e=>{
+  const m = e.target.id.match(/^esai(\d)$/);
+  if(m) $("cc-"+e.target.id).textContent = e.target.value.trim().length + " karakter";
+  updatePanel();
+});
+
+function kunciForm(status){
+  $("formUji").querySelectorAll("input,select,textarea").forEach(el => el.disabled = status);
+}
+
+$("formUji").addEventListener("submit", e=>{
+  e.preventDefault();
+  if(terkumpul) return;
+
+  const nama = $("nama").value.trim(), nim = $("nim").value.trim();
+  if(!nama || !nim){
+    alert("⚠️ Silakan isi Nama Lengkap dan NIM terlebih dahulu!");
+    (!nama ? $("nama") : $("nim")).focus();
+    $("dataSiswa").scrollIntoView({behavior:"smooth", block:"center"});
+    return;
+  }
+  const kosong = 20 - pgTerjawab();
+  if(kosong > 0 && !timerSelesai && !confirm(`Masih ada ${kosong} soal pilihan ganda belum dijawab (bernilai 0). Tetap kumpulkan?`)) return;
+
+  clearInterval(timerInterval);
+  let skorPG = 0;
+  Object.keys(KUNCI).forEach(k=>{
+    const pilih = document.querySelector(`input[name=${k}]:checked`);
+    const jawaban = pilih ? pilih.value : null;
+    const benar = jawaban === KUNCI[k];
+    if(benar) skorPG += 5;
+    $("card-"+k).classList.add(benar ? "benar" : "salah");
+    $("mark-"+k).textContent = benar ? "✔ BENAR (+5)" : "✘ KELIRU (0)";
+    ["a","b","c","d","e"].forEach(h=>{
+      const el = $("opt-"+k+"-"+h);
+      el.classList.remove("terpilih");
+      if(h === KUNCI[k]) el.classList.add("kunci");
+      else if(h === jawaban) el.classList.add("keliru");
+    });
+    $("fb-"+k).classList.add("tampil");
+    $("fbl-"+k).innerHTML = benar
+      ? `<b class="ok">Jawaban Anda benar.</b> Kunci: <strong>${KUNCI[k].toUpperCase()}</strong>.`
+      : `<b class="bad">Jawaban Anda keliru${jawaban ? "" : " (tidak dijawab)"}.</b> Kunci jawaban: <strong>${KUNCI[k].toUpperCase()}</strong>.`;
+  });
+
+  const skorEsai = esaiTerisi() * 20;
+  const total = skorPG + skorEsai;
+  const nilai = Math.round(total / 2);
+  hasilTerakhir = { pg:skorPG, esai:skorEsai, total, nilai, waktuTerpakai: DURASI - sisaDetik };
+
+  $("skorPG").textContent = skorPG;
+  $("skorEsai").textContent = skorEsai;
+  $("skorTotal").textContent = total;
+  $("nilaiAkhir").textContent = nilai;
+  const st = $("statusUji");
+  st.textContent = nilai >= 70 ? "LULUS UTS ✦" : "BELUM LULUS";
+  st.className = "status " + (nilai >= 70 ? "lulus" : "gagal");
+  $("catatanUji").textContent =
+    "Skor essay dihitung dari kelengkapan jawaban minimal 100 karakter; penilaian kualitatif essay dilakukan oleh dosen. Waktu terpakai: " + fmtWaktu(DURASI - sisaDetik) + ". " +
+    (nilai >= 70 ? "Selamat! Anda layak melanjutkan ke paruh kedua perkuliahan (Bab 9–16)." : "Pelajari kembali Bab 1–7 sebelum melanjutkan ke materi berikutnya.");
+
+  terkumpul = true;
+  kunciForm(true);
+  $("hasil").classList.add("tampil");
+  $("btnKirim").disabled = true;
+  ["btnPDF","btnSkor","btnEmail"].forEach(id => $(id).disabled = false);
+  $("hasil").scrollIntoView({behavior:"smooth", block:"center"});
+});
+
+function dataSiswa(){
+  return {
+    nama:$("nama").value.trim(), nim:$("nim").value.trim(), tanggal:$("tanggal").value,
+    fakultas:$("fakultas").value.trim() || "-", prodi:$("prodi").value.trim() || "-",
+    semester:$("semester").value || "-", kelas:$("kelas").value.trim() || "-"
+  };
+}
+function jawabanPG(){
+  return Object.keys(KUNCI).map(k=>{
+    const p = document.querySelector(`input[name=${k}]:checked`);
+    return (p ? p.value : "-").toUpperCase();
+  });
+}
+
+$("btnPDF").addEventListener("click", ()=>{
+  const s = dataSiswa(), pg = jawabanPG(), h = hasilTerakhir;
+  $("tabelRekap").innerHTML =
+    `<tr><td><b>Nama</b></td><td>${s.nama}</td><td><b>NIM</b></td><td>${s.nim}</td></tr>`+
+    `<tr><td><b>Tanggal</b></td><td>${s.tanggal}</td><td><b>Kelas/Smt</b></td><td>${s.kelas} / ${s.semester}</td></tr>`+
+    `<tr><td><b>Prodi</b></td><td colspan="3">${s.prodi} — ${s.fakultas}</td></tr>`+
+    `<tr><td><b>Jawaban PG</b></td><td colspan="3">${pg.map((j,i)=>`${i+1}.${j}`).join("  ")}</td></tr>`+
+    `<tr><td><b>Waktu</b></td><td colspan="3">${fmtWaktu(h.waktuTerpakai || 0)} dari 02:00:00</td></tr>`+
+    `<tr><td><b>Skor</b></td><td colspan="3">PG ${h.pg}/100 · Essay ${h.esai}/100 · Total ${h.total}/200 · Nilai Akhir ${h.nilai}</td></tr>`;
+  window.print();
+});
+
+$("btnSkor").addEventListener("click", ()=>{
+  const s = dataSiswa(), pg = jawabanPG(), h = hasilTerakhir;
+  const isi = [
+    "═══════════════════════════════════════════════════",
+    " REKAP UJIAN TENGAH SEMESTER",
+    " Hukum Ekonomi Syariah Internasional (Bab 1–7)",
+    " Dr. Hendrianto, M.A. — IAIN Curup",
+    "═══════════════════════════════════════════════════",
+    ` Nama        : ${s.nama}`,
+    ` NIM         : ${s.nim}`,
+    ` Tanggal     : ${s.tanggal}`,
+    ` Prodi       : ${s.prodi} (${s.fakultas})`,
+    ` Semester    : ${s.semester} | Kelas: ${s.kelas}`,
+    "───────────────────────────────────────────────────",
+    ` Jawaban PG  : ${pg.map((j,i)=>`${i+1}.${j}`).join("  ")}`,
+    ` Waktu       : ${fmtWaktu(h.waktuTerpakai || 0)} dari 02:00:00`,
+    ` Skor PG     : ${h.pg}/100`,
+    ` Skor Essay  : ${h.esai}/100 (dinilai kualitatif oleh dosen)`,
+    ` Skor Total  : ${h.total}/200`,
+    ` Nilai Akhir : ${h.nilai}  (${h.nilai >= 70 ? "LULUS" : "BELUM LULUS"})`,
+    "═══════════════════════════════════════════════════",
+    ` ${DOSEN}`,
+    " Prodi Hukum Ekonomi Syariah, IAIN Curup"
+  ].join("\n");
+  const blob = new Blob([isi], {type:"text/plain;charset=utf-8"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = `UTS-HES-${s.nama.replace(/\s+/g,"-")}.txt`;
+  a.click(); URL.revokeObjectURL(a.href);
+});
+
+$("btnEmail").addEventListener("click", ()=>{
+  const s = dataSiswa(), pg = jawabanPG(), h = hasilTerakhir;
+  const esai = [1,2,3,4,5].map(i => `Essay ${i}: ${($("esai"+i).value.trim() || "(tidak dijawab)").slice(0,800)}`).join("\n\n");
+  const body =
+`UJIAN TENGAH SEMESTER — HUKUM EKONOMI SYARIAH INTERNASIONAL
+Materi Bab 1–7 | Dr. Hendrianto, M.A. — IAIN Curup
+
+DATA MAHASISWA
+Nama      : ${s.nama}
+NIM       : ${s.nim}
+Tanggal   : ${s.tanggal}
+Prodi     : ${s.prodi} (${s.fakultas})
+Semester  : ${s.semester} | Kelas: ${s.kelas}
+
+JAWABAN PILIHAN GANDA (20 soal HOTS)
+${pg.map((j,i)=>`Soal ${i+1}: ${j}`).join("\n")}
+
+JAWABAN ESSAY (5 soal HOTS)
+${esai}
+
+REKAP SKOR
+Waktu: ${fmtWaktu(h.waktuTerpakai || 0)} dari 02:00:00
+Skor PG: ${h.pg}/100 | Skor Essay: ${h.esai}/100 | Total: ${h.total}/200 | Nilai Akhir: ${h.nilai} (${h.nilai>=70?"LULUS":"BELUM LULUS"})`;
+  location.href = "mailto:" + DOSEN +
+    "?subject=" + encodeURIComponent(`UTS HES Internasional — ${s.nama} (${s.nim})`) +
+    "&body=" + encodeURIComponent(body);
+});
+
+$("btnUlang").addEventListener("click", ()=>{
+  if(!confirm("Mulai ulang UTS? Seluruh jawaban, hasil, dan waktu akan direset dari awal. Lanjutkan?")) return;
+  $("formUji").reset();
+  terkumpul = false; timerSelesai = false;
+  hasilTerakhir = { pg:0, esai:0, total:0, nilai:0 };
+  sisaDetik = DURASI;
+  kunciForm(false);
+  $("tanggal").value = new Date().toISOString().slice(0,10);
+  $("hasil").classList.remove("tampil");
+  Object.keys(KUNCI).forEach(k=>{
+    $("card-"+k).classList.remove("benar","salah");
+    ["a","b","c","d","e"].forEach(h => $("opt-"+k+"-"+h).classList.remove("terpilih","kunci","keliru"));
+    $("fb-"+k).classList.remove("tampil");
+  });
+  [1,2,3,4,5].forEach(i => $("cc-esai"+i).textContent = "0 karakter");
+  $("btnKirim").disabled = false;
+  ["btnPDF","btnSkor","btnEmail"].forEach(id => $(id).disabled = true);
+  updatePanel();
+  clearInterval(timerInterval);
+  mulaiTimer();
+  window.scrollTo({top:0, behavior:"smooth"});
+});
+
+/* ── Peringatan meninggalkan halaman saat ujian berlangsung ── */
+window.addEventListener("beforeunload", e=>{
+  if(!terkumpul){
+    e.preventDefault();
+    e.returnValue = "UTS Anda belum dikumpulkan. Yakin ingin meninggalkan halaman?";
+  }
+});
+
+updatePanel();
+mulaiTimer();
+</script>
+</body>
+</html>

@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bab 7 — Kontrak Bisnis Internasional Berbasis Syariah | Hukum Ekonomi Syariah Internasional</title>
+<meta name="description" content="Bab 7: Kontrak Bisnis Internasional Berbasis Syariah — prinsip kontrak internasional, klausul utama, struktur murabahah internasional, pembiayaan sindikasi, trade finance syariah (L/C, kafalah, hawalah), dan mekanisme kepatuhan syariah.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Manrope:wght@400;500;600;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#081310; --bg2:#0B1B16; --panel:#0E211B; --panel2:#122A22;
+  --ivory:#F1EADA; --muted:#93A99C; --gold:#C9A24B; --gold2:#E7CE8C;
+  --hair:rgba(201,162,75,.26); --hair-soft:rgba(201,162,75,.14);
+  --ease:cubic-bezier(.22,.75,.25,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{background:var(--bg);color:var(--ivory);font-family:'Manrope',sans-serif;line-height:1.8;overflow-x:hidden}
+::selection{background:var(--gold);color:#0a1512}
+::-webkit-scrollbar{width:10px}
+::-webkit-scrollbar-track{background:#08120f}
+::-webkit-scrollbar-thumb{background:#1d3a30;border-radius:8px}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{width:min(880px,92vw);margin-inline:auto}
+.g{color:var(--gold)}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));z-index:90}
+.noise{position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E")}
+
+header{position:sticky;top:0;z-index:80;background:rgba(8,19,16,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--hair-soft)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0}
+.brand{display:flex;align-items:center;gap:.7rem;font-family:'Marcellus',serif;letter-spacing:.2em;font-size:.78rem;color:var(--gold2);white-space:nowrap}
+.brand svg{width:24px;height:24px;flex:none}
+nav{display:flex;gap:1.6rem;font-size:.68rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+nav a:hover{color:var(--gold2)}
+@media (max-width:720px){nav{display:none}}
+
+.hero-bab{position:relative;padding:4.5rem 0 3.5rem;background:linear-gradient(180deg,var(--bg2),var(--bg));border-bottom:1px solid var(--hair-soft);overflow:hidden}
+.hero-bab .pattern{position:absolute;inset:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cg fill='none' stroke='%23C9A24B' stroke-opacity='0.14'%3E%3Crect x='40' y='40' width='60' height='60'/%3E%3Crect x='40' y='40' width='60' height='60' transform='rotate(45 70 70)'/%3E%3Ccircle cx='70' cy='70' r='14'/%3E%3C/g%3E%3C/svg%3E");mask-image:radial-gradient(ellipse at 50% 0%,#000,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 50% 0%,#000,transparent 75%)}
+.crumb{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-bottom:1.6rem;display:flex;flex-wrap:wrap;gap:.6rem}
+.crumb a:hover{color:var(--gold2)}
+.crumb .sep{color:var(--gold)}
+.bab-label{display:inline-flex;align-items:center;gap:.9rem;font-size:.72rem;font-weight:800;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-bottom:1.1rem}
+.bab-label::before,.bab-label::after{content:'';width:38px;height:1px;background:var(--gold)}
+.hero-bab h1{font-family:'Marcellus',serif;font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.18;margin-bottom:1rem}
+.hero-bab .desc{color:var(--muted);max-width:64ch;font-size:1.02rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2.2rem}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.85rem 1.5rem;font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;transition:transform .35s var(--ease),background .3s,color .3s,border-color .3s;cursor:pointer;border:none}
+.btn svg{width:14px;height:14px;transition:transform .35s var(--ease)}
+.btn:hover svg{transform:translateX(4px)}
+.btn-gold{background:var(--gold);color:#0a1512}
+.btn-gold:hover{background:var(--gold2);transform:translateY(-3px)}
+.btn-line{border:1px solid var(--hair);color:var(--gold2);background:transparent}
+.btn-line:hover{border-color:var(--gold);background:rgba(201,162,75,.08);transform:translateY(-3px)}
+
+.content{padding:4rem 0 2rem}
+.bab-meta{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:3rem}
+.meta-chip{border:1px solid var(--hair-soft);padding:.45rem .95rem;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.meta-chip b{color:var(--gold2)}
+section.blok{margin-bottom:3.6rem;opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+section.blok.in{opacity:1;transform:none}
+h2.judul-blok{font-family:'Marcellus',serif;font-size:clamp(1.3rem,2.6vw,1.7rem);display:flex;gap:1rem;align-items:baseline;margin-bottom:1.3rem;line-height:1.35}
+h2.judul-blok .huruf{color:var(--gold);font-size:1.9rem;flex:none}
+h3.sub{font-family:'Marcellus',serif;font-size:1.12rem;color:var(--gold2);margin:1.8rem 0 .7rem;font-weight:400}
+.content p{color:#c9d4cd;margin-bottom:1rem;font-size:1rem}
+.content p strong,.content li strong{color:var(--ivory)}
+.content ul,.content ol{margin:0 0 1.2rem 1.3rem;color:#c9d4cd}
+.content li{margin-bottom:.55rem}
+.content li::marker{color:var(--gold)}
+.kotak-def{border-left:2px solid var(--gold);background:var(--panel);padding:1.2rem 1.5rem;margin:1.4rem 0;font-size:.97rem}
+.kotak-def .label{font-size:.64rem;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:.5rem}
+.kotak-def p{margin:0;color:var(--ivory)}
+.ayat{font-family:'Amiri',serif;font-size:1.5rem;color:var(--gold2);text-align:center;line-height:2;margin:1.4rem 0 .4rem}
+.ayat-tr{font-family:'Cormorant Garamond',serif;font-style:italic;color:#c9d4cd;text-align:center;font-size:1.05rem;margin-bottom:1.2rem}
+table{width:100%;border-collapse:collapse;margin:1.4rem 0;font-size:.92rem}
+th{font-family:'Marcellus',serif;font-weight:400;text-align:left;color:var(--gold2);padding:.8rem .9rem;border-bottom:1px solid var(--gold);letter-spacing:.06em}
+td{padding:.8rem .9rem;border-bottom:1px solid var(--hair-soft);color:#c9d4cd;vertical-align:top}
+tr:hover td{background:rgba(201,162,75,.04)}
+.tabel-wrap{overflow-x:auto}
+.poin-ujian{border:1px solid var(--hair);background:linear-gradient(135deg,var(--panel),var(--panel2));padding:1.8rem 1.9rem;margin:3.4rem 0}
+.poin-ujian .p-title{display:flex;align-items:center;gap:.8rem;font-family:'Marcellus',serif;font-size:1.2rem;color:var(--gold2);margin-bottom:1.1rem}
+.poin-ujian svg{width:20px;height:20px;color:var(--gold)}
+.poin-ujian ol{margin-left:1.3rem;color:#c9d4cd}
+.poin-ujian li{margin-bottom:.5rem}
+.bab-nav{display:flex;flex-wrap:wrap;gap:.9rem;justify-content:space-between;padding:2rem 0 3.5rem;border-top:1px solid var(--hair-soft);margin-top:1rem}
+.nav-chip{display:flex;align-items:center;gap:.7rem;border:1px solid var(--hair);padding:.9rem 1.4rem;font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold2);transition:background .3s,transform .3s}
+.nav-chip:hover{background:rgba(201,162,75,.09);transform:translateY(-3px)}
+
+footer{background:#060f0c;border-top:1px solid var(--hair-soft);padding:3.4rem 0 2rem}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:2.4rem;margin-bottom:2.4rem}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:540px){.foot-grid{grid-template-columns:1fr}}
+.f-brand{display:flex;align-items:center;gap:.7rem;font-family:'Marcellus',serif;letter-spacing:.2em;font-size:.78rem;color:var(--gold2);margin-bottom:1rem}
+.foot-grid h4{font-size:.68rem;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem}
+.foot-grid p,.foot-grid li{font-size:.88rem;color:var(--muted)}
+.foot-grid ul{list-style:none}
+.foot-grid li{margin-bottom:.55rem}
+.foot-grid a:hover{color:var(--gold2)}
+.foot-bottom{border-top:1px solid var(--hair-soft);padding-top:1.4rem;text-align:center;font-size:.75rem;color:var(--muted);letter-spacing:.08em}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  section.blok{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<div id="progress" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 40 40" fill="none" stroke="#C9A24B" stroke-width="1.4"><rect x="11" y="11" width="18" height="18"/><rect x="11" y="11" width="18" height="18" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="4.5"/></svg>
+      HES INTERNASIONAL
+    </a>
+    <nav aria-label="Navigasi buku">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#daftarisi">Daftar Bab</a>
+      <a href="index.html#penulis">Penulis</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero-bab">
+  <div class="pattern" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="crumb"><a href="index.html">Beranda</a><span class="sep">✦</span><a href="index.html#daftarisi">Daftar Bab</a><span class="sep">✦</span><span>Bab 7</span></p>
+    <p class="bab-label">Bab 7</p>
+    <h1>Kontrak Bisnis Internasional Berbasis Syariah</h1>
+    <p class="desc">Skema transaksi lintas negara: prinsip kontrak internasional, klausul-klausul utama, murabahah internasional, pembiayaan sindikasi, trade finance syariah, dan mekanisme kepatuhan syariah.</p>
+    <div class="btn-row">
+      <a class="btn btn-line" href="6.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Bab Sebelumnya</a>
+      <a class="btn btn-gold" href="uji-formatif-7.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg> Uji Formatif Bab 7</a>
+      <a class="btn btn-line" href="8.html">Bab Selanjutnya (UTS) <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<main class="content">
+  <div class="wrap">
+    <div class="bab-meta">
+      <span class="meta-chip">Pertemuan <b>Ke-7</b></span>
+      <span class="meta-chip">Capaian: <b>Menyusun kontrak lintas negara berbasis syariah</b></span>
+      <span class="meta-chip">Evaluasi: <b>Uji Formatif Bab 7</b></span>
+    </div>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">A.</span> Konsep dan Dasar Hukum Kontrak Bisnis Internasional</h2>
+      <div class="kotak-def">
+        <span class="label">Definisi</span>
+        <p>Kontrak bisnis internasional berbasis syariah adalah perjanjian antara para pihak yang berkedudukan di yurisdiksi berbeda, memuat unsur lintas negara (perpindahan barang, modal, atau jasa melewati batas negara), yang struktur dan isinya dibangun di atas akad-akad syariah.</p>
+      </div>
+      <p>Dasar hukum kontrak ini bertumpu pada dua pilar: <strong>pilar syariah</strong> — perintah memenuhi akad dalam QS. Al-Maidah: 1 dan anjuran pencatatan transaksi dalam QS. Al-Baqarah: 282 — serta <strong>pilar hukum kontrak internasional</strong>, khususnya prinsip <em>pacta sunt servanda</em> (akad mengikat para pihak sebagai undang-undang) dan iktikad baik.</p>
+      <div class="ayat">يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا تَدَايَنتُم بِدَيْنٍ إِلَىٰ أَجَلٍ مُّسَمًّى فَاكْتُبُوهُ</div>
+      <p class="ayat-tr">“Wahai orang-orang yang beriman, apabila kamu bermuamalah tidak secara tunai (utang) untuk waktu yang ditentukan, hendaklah kamu menuliskannya…” (QS. Al-Baqarah: 282)</p>
+      <p>Ayat ini menjadi landasan etika <strong>dokumentasi kontrak</strong>: transaksi lintas negara — yang melibatkan nilai besar, jarak, dan waktu — wajib dituangkan secara tertulis, jelas, dan dapat dibuktikan.</p>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">B.</span> Prinsip-Prinsip Kontrak Internasional</h2>
+      <ul>
+        <li><strong>Kebebasan berkontrak</strong> — para pihak bebas menentukan isi perjanjian, dibatasi oleh ketentuan yang memaksa dan larangan syariah.</li>
+        <li><strong>Pacta sunt servanda</strong> — akad yang sah mengikat para pihak dan wajib dipenuhi.</li>
+        <li><strong>Iktikad baik (good faith)</strong> — pelaksanaan kontrak harus jujur dan kooperatif.</li>
+        <li><strong>Kepastian syarat (certainty of terms)</strong> — objek, harga, jangka waktu, dan kewajiban harus jelas; sejalan dengan larangan gharar.</li>
+        <li><strong>Choice of law</strong> — para pihak menentukan hukum mana yang mengatur kontrak.</li>
+        <li><strong>Choice of forum</strong> — para pihak menentukan lembaga penyelesaian sengketa (pengadilan atau arbitrase).</li>
+        <li><strong>Force majeure dan hardship</strong> — mekanisme ketika peristiwa di luar kendali mengganggu pelaksanaan kontrak.</li>
+      </ul>
+      <p>Menariknya, prinsip-prinsip hukum kontrak internasional modern memiliki titik temu yang kuat dengan fiqh muamalah: kejelasan syarat adalah anti-tesis gharar, iktikad baik adalah ruh kejujuran muamalah, dan pacta sunt servanda adalah makna langsung QS. Al-Maidah: 1.</p>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">C.</span> Prinsip Syariah yang Mengatur Kontrak Internasional</h2>
+      <p>Selain prinsip umum di atas, kontrak bisnis internasional syariah tunduk pada batasan Bab 3:</p>
+      <ul>
+        <li><strong>Bebas riba</strong> — tidak ada bunga atau tambahan yang dipersyaratkan atas utang.</li>
+        <li><strong>Bebas gharar</strong> — objek, harga, dan waktu penyerahan harus jelas dan terukur.</li>
+        <li><strong>Bebas maysir</strong> — transaksi bukan pertaruhan zero-sum.</li>
+        <li><strong>Objek halal</strong> — barang/jasa yang diperjanjikan tidak haram.</li>
+        <li><strong>Bukan hilah</strong> — kontrak tidak boleh menjadi rekayasa formal untuk menghalalkan yang haram.</li>
+      </ul>
+      <p>Prinsip-prinsip ini diterjemahkan ke dalam kontrak melalui <strong>klausul kepatuhan syariah (sharia compliance clause)</strong> yang dibahas pada Bagian E.</p>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">D.</span> Struktur Kontrak Internasional Berbasis Syariah</h2>
+      <div class="tabel-wrap">
+      <table>
+        <thead><tr><th>Struktur</th><th>Akad Utama</th><th>Penggunaan Lintas Negara</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Murabahah internasional</strong></td><td>Murabahah</td><td>Pembiayaan impor barang dagangan; bank membeli barang dari pemasok luar negeri lalu menjualnya kepada nasabah dengan margin.</td></tr>
+          <tr><td><strong>Pembiayaan sindikasi syariah</strong></td><td>Musyarakah / Murabahah sindikasi</td><td>Beberapa lembaga keuangan dari berbagai negara bersama-sama membiayai proyek besar (infrastruktur, energi).</td></tr>
+          <tr><td><strong>Istishna' paralel</strong></td><td>Istishna'</td><td>Pembiayaan konstruksi lintas negara: pemesan–kontraktor–subkontraktor dalam dua akad istishna' terpisah.</td></tr>
+          <tr><td><strong>Ijarah lintas negara</strong></td><td>Ijarah</td><td>Sewa pesawat, kapal, dan mesin antarnegara; sewa aset proyek internasional.</td></tr>
+          <tr><td><strong>Salam internasional</strong></td><td>Salam</td><td>Pembiayaan komoditas pertanian dan pertambangan dengan penyerahan kemudian.</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <h3 class="sub">Pembiayaan Sindikasi Syariah</h3>
+      <p>Sindikasi syariah menghimpun beberapa bank (sering lintas negara) untuk membiayai satu proyek besar. Pada <strong>sindikasi musyarakah</strong>, setiap bank menyetor porsi modal dan berbagi keuntungan sesuai nisbah; pada <strong>sindikasi murabahah</strong>, konsorsium bank membeli aset lalu menjualnya kepada nasabah secara murabahah. Kunci sahnya: setiap akad berdiri jelas, porsi dan risiko terukur, serta tidak ada jaminan keuntungan tetap yang menyerupai bunga.</p>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">E.</span> Klausul-Klausul Utama dalam Kontrak</h2>
+      <div class="tabel-wrap">
+      <table>
+        <thead><tr><th>Klausul</th><th>Fungsi</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Definisi dan interpretasi</strong></td><td>Menyamakan makna istilah, termasuk istilah akad syariah.</td></tr>
+          <tr><td><strong>Objek dan harga</strong></td><td>Menegaskan barang/jasa, spesifikasi, harga, dan cara pembayaran.</td></tr>
+          <tr><td><strong>Pernyataan dan jaminan (representations &amp; warranties)</strong></td><td>Pernyataan para pihak tentang kapasitas, kewenangan, dan kepatuhan syariah.</td></tr>
+          <tr><td><strong>Sharia compliance clause</strong></td><td>Komitmen pelaksanaan kontrak sesuai syariah; mekanisme rujukan ke dewan syariah/standar AAOIFI bila timbul keraguan.</td></tr>
+          <tr><td><strong>Covenants</strong></td><td>Kewajiban dan larangan selama masa kontrak.</td></tr>
+          <tr><td><strong>Events of default</strong></td><td>Peristiwa cedera janji dan konsekuensinya.</td></tr>
+          <tr><td><strong>Choice of law</strong></td><td>Hukum yang mengatur kontrak.</td></tr>
+          <tr><td><strong>Choice of forum / arbitrase</strong></td><td>Lembaga penyelesaian sengketa (dibahas Bab 14).</td></tr>
+          <tr><td><strong>Force majeure</strong></td><td>Pembebasan tanggung jawab atas peristiwa di luar kendali.</td></tr>
+          <tr><td><strong>Kerahasiaan dan pemberitahuan</strong></td><td>Perlindungan informasi dan tata cara komunikasi resmi.</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p><strong>Sharia compliance clause</strong> adalah pembeda utama kontrak syariah internasional: klausul ini memastikan pelaksanaan kontrak tetap konsisten dengan prinsip syariah dan menyediakan mekanisme penyelesaian bila muncul persoalan kepatuhan — misalnya merujuk pendapat dewan pengawas syariah atau standar AAOIFI yang disepakati.</p>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">F.</span> Trade Finance Syariah</h2>
+      <p>Perdagangan internasional membutuhkan instrumen pembiayaan dan penjaminan. Padanan syariahnya telah berkembang lengkap:</p>
+      <div class="tabel-wrap">
+      <table>
+        <thead><tr><th>Kebutuhan Dagang</th><th>Instrumen Konvensional</th><th>Padanan Syariah (Akad)</th></tr></thead>
+        <tbody>
+          <tr><td>Letter of Credit (L/C) impor</td><td>L/C dengan bunga</td><td>L/C berbasis <strong>wakalah</strong>, <strong>wakalah bil ujrah</strong>, atau <strong>murabahah</strong></td></tr>
+          <tr><td>Pembiayaan pembelian barang dagangan</td><td>Kredit berbunga</td><td><strong>Murabahah</strong> atau <strong>salam</strong></td></tr>
+          <tr><td>Jaminan pembayaran / bank garansi</td><td>Garansi konvensional</td><td><strong>Kafalah</strong> (dengan ujrah bila diperjanjikan sah sesuai fatwa)</td></tr>
+          <tr><td>Pengambilalihan piutang dagang</td><td>Anjak piutang berbunga</td><td><strong>Hawalah</strong></td></tr>
+          <tr><td>Jasa pengurusan dokumen dan pengiriman</td><td>Komisi agen</td><td><strong>Wakalah</strong></td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>DSN-MUI telah menerbitkan fatwa-fatwa khusus yang menjadi rujukan praktik L/C dan trade finance syariah di Indonesia, selaras dengan standar internasional AAOIFI.</p>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">G.</span> Kepatuhan Syariah dalam Kontrak Internasional</h2>
+      <p>Kepatuhan syariah pada kontrak internasional dijaga melalui tiga lapis:</p>
+      <ul>
+        <li><strong>Sebelum kontrak</strong> — <em>sharia due diligence</em>: pemeriksaan struktur transaksi terhadap larangan riba, gharar, dan maysir.</li>
+        <li><strong>Saat pembentukan kontrak</strong> — fatwa dewan pengawas syariah dan rujukan standar AAOIFI dituangkan dalam dokumen.</li>
+        <li><strong>Setelah kontrak berjalan</strong> — audit syariah berkala dan pemurnian (cleansing) pendapatan yang ternyata tidak sesuai syariah.</li>
+      </ul>
+      <p><strong>Dewan Pengawas Syariah</strong> berperan sentral: mengawasi, memberi pendapat, dan memastikan produk serta transaksi konsisten dengan syariah. Ketidakpatuhan syariah bukan hanya soal reputasi — ia dapat membatalkan keabsahan transaksi secara syariah dan menimbulkan kewajiban pembersihan pendapatan.</p>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">H.</span> Tantangan dan Penutup</h2>
+      <p>Penyusunan kontrak bisnis internasional syariah menghadapi tantangan: perbedaan pandangan fikih antarnegara (misalnya tentang tawarruq), perbedaan tingkat adopsi standar AAOIFI, serta kebutuhan harmonisasi antara hukum syariah dan hukum positif negara tempat kontrak dilaksanakan. Karena itu, <strong>sharia due diligence sejak awal</strong> dan perancangan klausul yang presisi menjadi kunci keberhasilan transaksi lintas negara.</p>
+      <p>Dengan Bab 7 ini, tuntas sudah paruh pertama perkuliahan: fondasi konsep (Bab 1–3), anatomi akad (Bab 4), arsitektur dan regulasi global (Bab 5–6), hingga praktik kontrak internasional (Bab 7). Seluruh materi ini diujikan pada <strong>Ujian Tengah Semester (Bab 8)</strong>.</p>
+      <div class="poin-ujian">
+        <p class="p-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg> Poin Penting untuk Ujian</p>
+        <ol>
+          <li>Kuasai pengertian kontrak bisnis internasional syariah beserta dasar hukumnya (QS. Al-Maidah: 1, QS. Al-Baqarah: 282, pacta sunt servanda).</li>
+          <li>Bedakan choice of law dan choice of forum beserta fungsinya.</li>
+          <li>Pahami struktur murabahah internasional, sindikasi syariah, istishna' paralel, dan ijarah lintas negara.</li>
+          <li>Hafalkan pasangan kebutuhan dagang dan padanan syariahnya (L/C–wakalah/murabahah, garansi–kafalah, anjak piutang–hawalah).</li>
+          <li>Jelaskan fungsi sharia compliance clause dan klausul-klausul utama kontrak.</li>
+          <li>Uraikan tiga lapis penjagaan kepatuhan syariah dan peran Dewan Pengawas Syariah.</li>
+        </ol>
+      </div>
+    </section>
+
+    <div class="bab-nav">
+      <a class="nav-chip" href="6.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Bab 6</a>
+      <a class="nav-chip" href="uji-formatif-7.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg> Uji Formatif Bab 7</a>
+      <a class="nav-chip" href="8.html">UTS (Bab 8) <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="f-brand"><svg width="22" height="22" viewBox="0 0 40 40" fill="none" stroke="#C9A24B" stroke-width="1.4"><rect x="11" y="11" width="18" height="18"/><rect x="11" y="11" width="18" height="18" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="4.5"/></svg> HES INTERNASIONAL</div>
+        <p>Hukum Ekonomi Syariah Internasional — buku daras untuk mahasiswa dan praktisi: teori, praktik, dan aplikasi muamalah di tingkat global.</p>
+      </div>
+      <div>
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="index.html#tentang">Tentang Buku</a></li>
+          <li><a href="index.html#daftarisi">Daftar Bab</a></li>
+          <li><a href="index.html#penulis">Penulis</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Buku</h4>
+        <ul>
+          <li><a href="#">Cetak — Rp 149.000</a></li>
+          <li><a href="#">E-Book — Rp 89.000</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontak</h4>
+        <ul>
+          <li><a href="mailto:hendrianto@iaincurup.ac.id">hendrianto@iaincurup.ac.id</a></li>
+          <li>Prodi Hukum Ekonomi Syariah</li>
+          <li>IAIN Curup</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">© <span id="tahun">2026</span> Dr. Hendrianto, M.A. Hak cipta dilindungi.</div>
+  </div>
+</footer>
+
+<script>
+const io = new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }
+}),{threshold:.08});
+document.querySelectorAll("section.blok").forEach(el=>io.observe(el));
+addEventListener("scroll", ()=>requestAnimationFrame(()=>{
+  const h = document.documentElement.scrollHeight - innerHeight;
+  document.getElementById("progress").style.width = (h>0 ? scrollY/h*100 : 0) + "%";
+}), {passive:true});
+document.getElementById("tahun").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

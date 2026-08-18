@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uji Formatif Bab 3 — Asas, Prinsip, dan Larangan dalam Muamalah | Hukum Ekonomi Syariah Internasional</title>
+<meta name="description" content="Uji Formatif Bab 3: Asas, Prinsip, dan Larangan dalam Muamalah. Bagian A: 10 soal pilihan ganda (100 poin). Bagian B: 5 soal essay (100 poin). Total 200 poin.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#081310; --bg2:#0B1B16; --panel:#0E211B; --panel2:#122A22;
+  --ivory:#F1EADA; --muted:#93A99C; --gold:#C9A24B; --gold2:#E7CE8C;
+  --hair:rgba(201,162,75,.26); --hair-soft:rgba(201,162,75,.14);
+  --ok:#7CC49A; --bad:#D98B7E; --ease:cubic-bezier(.22,.75,.25,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{background:var(--bg);color:var(--ivory);font-family:'Manrope',sans-serif;line-height:1.75;overflow-x:hidden}
+::selection{background:var(--gold);color:#0a1512}
+::-webkit-scrollbar{width:10px}
+::-webkit-scrollbar-track{background:#08120f}
+::-webkit-scrollbar-thumb{background:#1d3a30;border-radius:8px}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{width:min(920px,92vw);margin-inline:auto}
+.noise{position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E")}
+
+header{position:sticky;top:0;z-index:80;background:rgba(8,19,16,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--hair-soft)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0}
+.brand{display:flex;align-items:center;gap:.7rem;font-family:'Marcellus',serif;letter-spacing:.2em;font-size:.78rem;color:var(--gold2);white-space:nowrap}
+.brand svg{width:24px;height:24px;flex:none}
+nav{display:flex;gap:1.6rem;font-size:.68rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+nav a:hover{color:var(--gold2)}
+@media (max-width:760px){nav{display:none}}
+
+.hero-uji{position:relative;padding:4.2rem 0 3.2rem;background:linear-gradient(180deg,var(--bg2),var(--bg));border-bottom:1px solid var(--hair-soft);overflow:hidden;text-align:center}
+.hero-uji .pattern{position:absolute;inset:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cg fill='none' stroke='%23C9A24B' stroke-opacity='0.14'%3E%3Crect x='40' y='40' width='60' height='60'/%3E%3Crect x='40' y='40' width='60' height='60' transform='rotate(45 70 70)'/%3E%3Ccircle cx='70' cy='70' r='14'/%3E%3C/g%3E%3C/svg%3E");mask-image:radial-gradient(ellipse at 50% 0%,#000,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 50% 0%,#000,transparent 75%)}
+.crumb{font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-bottom:1.6rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center}
+.crumb a:hover{color:var(--gold2)}
+.crumb .sep{color:var(--gold)}
+.hero-uji h1{font-family:'Marcellus',serif;font-size:clamp(1.8rem,4.4vw,2.9rem);line-height:1.2;margin-bottom:.4rem}
+.hero-uji h2.sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:clamp(1.1rem,2.4vw,1.5rem);color:var(--gold2);margin-bottom:1.6rem}
+.paket-info{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem;margin-bottom:1rem}
+.paket-info span{border:1px solid var(--hair);padding:.5rem 1.05rem;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold2);background:rgba(201,162,75,.06)}
+.hero-uji .materi{color:var(--muted);max-width:66ch;margin:0 auto .6rem;font-size:.96rem}
+.hero-uji .waktu{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.hero-uji .waktu b{color:var(--gold2)}
+
+.uji-panel{border:1px solid var(--hair);background:rgba(14,33,27,.85);backdrop-filter:blur(8px);padding:.9rem 1.3rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.8rem;margin:2rem 0;position:sticky;top:64px;z-index:30}
+.uji-stat{display:flex;gap:1.6rem;flex-wrap:wrap;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.uji-stat b{color:var(--gold2);font-weight:800}
+
+fieldset{border:1px solid var(--hair-soft);background:var(--panel);padding:1.6rem;margin-bottom:1.4rem}
+legend{display:none}
+.form-title{display:flex;align-items:center;gap:.8rem;font-family:'Marcellus',serif;font-size:1.25rem;color:var(--gold2);margin-bottom:.5rem}
+.form-title svg{width:20px;height:20px;color:var(--gold)}
+.warn{border-left:2px solid var(--gold);background:rgba(201,162,75,.07);color:var(--ivory);font-size:.9rem;padding:.8rem 1.1rem;margin:1rem 0 1.4rem}
+.grid-siswa{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media (max-width:640px){.grid-siswa{grid-template-columns:1fr}}
+.field label{display:block;font-size:.66rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:.45rem}
+.field label i{color:var(--bad);font-style:normal}
+.field input,.field select,.field textarea{width:100%;background:#0a1a15;border:1px solid var(--hair-soft);color:var(--ivory);font-family:'Manrope',sans-serif;font-size:.95rem;padding:.75rem .9rem;transition:border-color .3s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--gold)}
+.field textarea{resize:vertical;line-height:1.7}
+.char-count{font-size:.72rem;color:var(--muted);margin-top:.35rem;text-align:right}
+
+.soal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:.8rem;gap:1rem}
+.soal-no{font-family:'Marcellus',serif;font-size:.85rem;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.badge-poin{font-size:.64rem;font-weight:800;letter-spacing:.16em;padding:.3rem .8rem;border:1px solid var(--hair);color:var(--gold2);white-space:nowrap}
+.soal-mark{font-size:.68rem;font-weight:800;letter-spacing:.14em;padding:.3rem .8rem;border-radius:99px;display:none;white-space:nowrap}
+fieldset.benar{border-color:rgba(124,196,154,.55)}
+fieldset.salah{border-color:rgba(217,139,126,.55)}
+fieldset.benar .soal-mark{display:inline-block;background:rgba(124,196,154,.14);color:var(--ok)}
+fieldset.salah .soal-mark{display:inline-block;background:rgba(217,139,126,.14);color:var(--bad)}
+.soal-q{font-weight:600;color:var(--ivory);margin-bottom:1.05rem;font-size:1rem}
+.opts{display:grid;gap:.6rem}
+.opt{display:flex;gap:.9rem;align-items:flex-start;border:1px solid var(--hair-soft);padding:.8rem 1rem;cursor:pointer;transition:border-color .25s,background .25s;position:relative}
+.opt:hover{border-color:var(--gold);background:rgba(201,162,75,.05)}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt-letter{flex:none;width:28px;height:28px;border:1px solid var(--hair);display:grid;place-items:center;font-family:'Marcellus',serif;font-size:.85rem;color:var(--gold2);transition:background .25s,color .25s}
+.opt-text{color:#c9d4cd;font-size:.96rem;padding-top:.1rem}
+.opt.terpilih{border-color:var(--gold);background:rgba(201,162,75,.09)}
+.opt.terpilih .opt-letter{background:var(--gold);color:#0a1512}
+.opt.kunci{border-color:var(--ok);background:rgba(124,196,154,.10)}
+.opt.keliru{border-color:var(--bad);background:rgba(217,139,126,.08)}
+.feedback{margin-top:1rem;display:none;border-top:1px dashed var(--hair-soft);padding-top:.9rem;font-size:.92rem;color:#c9d4cd}
+.feedback.tampil{display:block}
+.feedback b.ok{color:var(--ok)}
+.feedback b.bad{color:var(--bad)}
+.feedback .bahas{margin-top:.5rem;color:#a8b8ae;border-left:2px solid var(--gold);padding-left:.9rem}
+
+.hasil{display:none;border:1px solid var(--gold);background:radial-gradient(600px 300px at 50% 0%,rgba(201,162,75,.12),transparent),var(--panel2);padding:2.4rem 2rem;margin:2.4rem 0;text-align:center}
+.hasil.tampil{display:block;animation:muncul .7s var(--ease)}
+@keyframes muncul{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hasil h3{font-family:'Marcellus',serif;font-size:1.5rem;color:var(--gold2);margin-bottom:.3rem}
+.hasil .h-sub{color:var(--muted);font-size:.9rem;margin-bottom:1.8rem}
+.skor-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-bottom:1.6rem}
+@media (max-width:720px){.skor-grid{grid-template-columns:repeat(2,1fr)}}
+.skor-card{border:1px solid var(--hair);padding:1.2rem .8rem;background:rgba(8,19,16,.5)}
+.skor-card .lab{font-size:.62rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:.5rem}
+.skor-card .val{font-family:'Marcellus',serif;font-size:2.1rem;color:var(--gold2);line-height:1.1}
+.skor-card .val small{font-size:.95rem;color:var(--muted)}
+.status{display:inline-block;margin-top:.4rem;padding:.55rem 1.6rem;font-size:.74rem;font-weight:800;letter-spacing:.28em;text-transform:uppercase;border:1px solid}
+.status.lulus{color:var(--ok);border-color:rgba(124,196,154,.5);background:rgba(124,196,154,.08)}
+.status.gagal{color:var(--bad);border-color:rgba(217,139,126,.5);background:rgba(217,139,126,.08)}
+.hasil .catatan{color:var(--muted);font-size:.85rem;margin-top:1.2rem}
+
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;margin:1.8rem 0 .6rem}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.95rem 1.6rem;font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;border:1px solid transparent;transition:transform .35s var(--ease),background .3s,border-color .3s;font-family:'Manrope',sans-serif}
+.btn:hover{transform:translateY(-3px)}
+.btn-gold{background:var(--gold);color:#0a1512}
+.btn-gold:hover{background:var(--gold2)}
+.btn-line{border-color:var(--hair);color:var(--gold2);background:transparent}
+.btn-line:hover{border-color:var(--gold);background:rgba(201,162,75,.08)}
+.btn:disabled{opacity:.4;cursor:not-allowed;transform:none}
+
+.sec-title{display:flex;align-items:center;gap:.9rem;font-family:'Marcellus',serif;font-size:clamp(1.3rem,2.8vw,1.7rem);color:var(--ivory);margin:3rem 0 1.2rem}
+.sec-title::after{content:'';flex:1;height:1px;background:var(--hair-soft)}
+
+.bab-nav{display:flex;flex-wrap:wrap;gap:.9rem;justify-content:space-between;padding:2.2rem 0 3.4rem;border-top:1px solid var(--hair-soft);margin-top:2.5rem}
+.nav-chip{display:flex;align-items:center;gap:.7rem;border:1px solid var(--hair);padding:.9rem 1.4rem;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2);transition:background .3s,transform .3s}
+.nav-chip:hover{background:rgba(201,162,75,.09);transform:translateY(-3px)}
+
+footer{background:#060f0c;border-top:1px solid var(--hair-soft);padding:3.4rem 0 2rem}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:2.4rem;margin-bottom:2.4rem}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:540px){.foot-grid{grid-template-columns:1fr}}
+.f-brand{display:flex;align-items:center;gap:.7rem;font-family:'Marcellus',serif;letter-spacing:.2em;font-size:.78rem;color:var(--gold2);margin-bottom:1rem}
+.foot-grid h4{font-size:.68rem;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem}
+.foot-grid p,.foot-grid li{font-size:.88rem;color:var(--muted)}
+.foot-grid ul{list-style:none}
+.foot-grid li{margin-bottom:.55rem}
+.foot-grid a:hover{color:var(--gold2)}
+.foot-bottom{border-top:1px solid var(--hair-soft);padding-top:1.4rem;text-align:center;font-size:.75rem;color:var(--muted);letter-spacing:.08em}
+
+.print-only{display:none}
+@media print{
+  body{background:#fff;color:#000}
+  header,footer,.noise,.uji-panel,.btn-row,.bab-nav,.warn{display:none!important}
+  .hero-uji{background:#fff;padding:0 0 1rem}
+  .hero-uji .pattern,.crumb{display:none}
+  .hero-uji h1,.hero-uji h2.sub{color:#000}
+  fieldset,.hasil{border:1px solid #999;background:#fff;break-inside:avoid}
+  .soal-q,.opt-text,.feedback,.field input,.field select,.field textarea{color:#000}
+  .opt{border:1px solid #bbb}
+  .soal-no,.form-title,.sec-title,.field label{color:#7a5c14}
+  .hasil{border:2px solid #7a5c14;background:#fff}
+  .hasil h3,.skor-card .val{color:#000}
+  .print-only{display:block;border:2px solid #000;padding:1rem 1.4rem;margin-bottom:1.4rem;font-size:.9rem}
+  .print-only h3{margin-bottom:.5rem}
+  .print-only table{border-collapse:collapse;width:100%}
+  .print-only td{border:1px solid #999;padding:.4rem .7rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<div class="noise" aria-hidden="true"></div>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 40 40" fill="none" stroke="#C9A24B" stroke-width="1.4"><rect x="11" y="11" width="18" height="18"/><rect x="11" y="11" width="18" height="18" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="4.5"/></svg>
+      HES INTERNASIONAL
+    </a>
+    <nav aria-label="Navigasi">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#daftarisi">Daftar Bab</a>
+      <a href="3.html">Materi Bab 3</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero-uji">
+  <div class="pattern" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="crumb"><a href="index.html">Beranda</a><span class="sep">✦</span><a href="3.html">Materi Bab 3</a><span class="sep">✦</span><span>Uji Formatif</span></p>
+    <h1>📋 Uji Formatif Bab 3</h1>
+    <h2 class="sub">Asas, Prinsip, dan Larangan dalam Muamalah</h2>
+    <div class="paket-info">
+      <span>📋 Bagian A: Pilihan Ganda — 10 soal, skor 10/soal</span>
+      <span>✍️ Bagian B: Essay — 5 soal, skor 20/soal</span>
+    </div>
+    <p class="materi"><strong>Materi:</strong> prinsip halal–haram dan kaidah asal muamalah, asas-asas muamalah, larangan riba (nasi'ah dan fadl), larangan gharar, larangan maysir, serta larangan ihtikar, najasy, tadlis, ghabn fahisy, dan risywah dalam transaksi modern.</p>
+    <p class="waktu">Waktu: <b>Tidak Terbatas</b> &nbsp;|&nbsp; Total Skor: <b>200 Poin</b> &nbsp;|&nbsp; KKM: <b>70</b></p>
+  </div>
+</section>
+
+<main class="wrap" style="padding-top:1rem">
+
+  <div class="uji-panel" aria-live="polite">
+    <div class="uji-stat">
+      <span>PG Terjawab <b id="statPG">0/10</b></span>
+      <span>Essay Terisi <b id="statEsai">0/5</b></span>
+      <span>KKM <b>70</b></span>
+    </div>
+    <div class="uji-stat"><span id="statStatus" style="color:var(--gold2)">Belum dikumpulkan</span></div>
+  </div>
+
+  <form id="formUji" novalidate>
+
+    <fieldset id="dataSiswa">
+      <legend>Data Siswa</legend>
+      <p class="form-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a7 7 0 0 1 14 0v1"/></svg> 📋 Data Siswa</p>
+      <div class="grid-siswa">
+        <div class="field"><label for="nama">Nama Lengkap <i>*</i></label><input type="text" id="nama" required placeholder="Tulis nama lengkap Anda"></div>
+        <div class="field"><label for="nis">NIS / NIM <i>*</i></label><input type="text" id="nis" required placeholder="Tulis NIS / NIM Anda"></div>
+        <div class="field"><label for="tanggal">📅 Tanggal Ujian</label><input type="date" id="tanggal"></div>
+        <div class="field"><label for="fakultas">Fakultas</label><input type="text" id="fakultas" placeholder="Contoh: Fakultas Syariah"></div>
+        <div class="field"><label for="prodi">Jurusan / Prodi</label><input type="text" id="prodi" placeholder="Contoh: Hukum Ekonomi Syariah"></div>
+        <div class="field"><label for="semester">Semester</label>
+          <select id="semester">
+            <option value="">Pilih Semester</option>
+            <option>Semester 1</option><option>Semester 2</option>
+            <option>Semester 3</option><option>Semester 4</option>
+            <option>Semester 5</option><option>Semester 6</option>
+            <option>Semester 7</option><option>Semester 8</option>
+          </select>
+        </div>
+        <div class="field" style="grid-column:1/-1"><label for="kelas">Kelas</label><input type="text" id="kelas" placeholder="Contoh: HES A"></div>
+      </div>
+    </fieldset>
+
+    <p class="sec-title" id="bagian-a">📋 Bagian A — Pilihan Ganda</p>
+    <div class="warn">⚠️ Lengkapi semua 10 soal pilihan ganda! Setiap soal bernilai 10 poin.</div>
+
+    <fieldset class="soal" id="card-pg1"><div class="soal-head"><span class="soal-no">Soal 1</span><span class="badge-poin">10 Poin</span><span class="soal-mark" id="mark-pg1"></span></div>
+      <p class="soal-q">Konsekuensi dari kaidah “al-ashlu fil mu'amalah al-ibahah illa an yadulla dalilun 'ala tahrimiha” adalah …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg1-a"><input type="radio" name="pg1" value="a"><span class="opt-letter">A</span><span class="opt-text">Semua transaksi memerlukan fatwa ulama terlebih dahulu</span></label>
+        <label class="opt" id="opt-pg1-b"><input type="radio" name="pg1" value="b"><span class="opt-letter">B</span><span class="opt-text">Segala sesuatu dalam muamalah haram sampai ada perintah</span></label>
+        <label class="opt" id="opt-pg1-c"><input type="radio" name="pg1" value="c"><span class="opt-letter">C</span><span class="opt-text">Pada asasnya muamalah boleh sampai ada dalil yang mengharamkannya</span></label>
+        <label class="opt" id="opt-pg1-d"><input type="radio" name="pg1" value="d"><span class="opt-letter">D</span><span class="opt-text">Hanya jual beli yang diperbolehkan dalam Islam</span></label>
+      </div>
+      <div class="feedback" id="fb-pg1"><span id="fbl-pg1"></span><p class="bahas">Pembahasan: Kaidah ini membuka ruang inovasi transaksi; yang dilarang hanyalah praktik yang ada dalil pengharamannya.</p></div>
+    </fieldset>
+
+    <fieldset class="soal" id="card-pg2"><div class="soal-head"><span class="soal-no">Soal 2</span><span class="badge-poin">10 Poin</span><span class="soal-mark" id="mark-pg2"></span></div>
+      <p class="soal-q">Ayat yang menegaskan “Allah menghalalkan jual beli dan mengharamkan riba” adalah …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg2-a"><input type="radio" name="pg2" value="a"><span class="opt-letter">A</span><span class="opt-text">QS. Al-Baqarah: 275</span></label>
+        <label class="opt" id="opt-pg2-b"><input type="radio" name="pg2" value="b"><span class="opt-letter">B</span><span class="opt-text">QS. Al-Maidah: 90</span></label>
+        <label class="opt" id="opt-pg2-c"><input type="radio" name="pg2" value="c"><span class="opt-letter">C</span><span class="opt-text">QS. An-Nisa: 29</span></label>
+        <label class="opt" id="opt-pg2-d"><input type="radio" name="pg2" value="d"><span class="opt-letter">D</span><span class="opt-text">QS. Yusuf: 47</span></label>
+      </div>
+      <div class="feedback" id="fb-pg2"><span id="fbl-pg2"></span><p class="bahas">Pembahasan: QS. Al-Baqarah: 275 adalah dalil pokok halalnya jual beli dan haramnya riba; QS. Al-Maidah: 90 tentang maysir, QS. An-Nisa: 29 tentang jual beli atas dasar suka sama suka.</p></div>
+    </fieldset>
+
+    <fieldset class="soal" id="card-pg3"><div class="soal-head"><span class="soal-no">Soal 3</span><span class="badge-poin">10 Poin</span><span class="soal-mark" id="mark-pg3"></span></div>
+      <p class="soal-q">Riba yang timbul karena penundaan atau penangguhan dalam pertukaran barang ribawi maupun pelunasan utang disebut …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg3-a"><input type="radio" name="pg3" value="a"><span class="opt-letter">A</span><span class="opt-text">Riba fadhl</span></label>
+        <label class="opt" id="opt-pg3-b"><input type="radio" name="pg3" value="b"><span class="opt-letter">B</span><span class="opt-text">Riba yad</span></label>
+        <label class="opt" id="opt-pg3-c"><input type="radio" name="pg3" value="c"><span class="opt-letter">C</span><span class="opt-text">Riba nasi'ah</span></label>
+        <label class="opt" id="opt-pg3-d"><input type="radio" name="pg3" value="d"><span class="opt-letter">D</span><span class="opt-text">Riba syubhat</span></label>
+      </div>
+      <div class="feedback" id="fb-pg3"><span id="fbl-pg3"></span><p class="bahas">Pembahasan: Riba nasi'ah terkait penundaan waktu; bentuk modernnya adalah bunga pinjaman yang bertambah seiring waktu.</p></div>
+    </fieldset>
+
+    <fieldset class="soal" id="card-pg4"><div class="soal-head"><span class="soal-no">Soal 4</span><span class="badge-poin">10 Poin</span><span class="soal-mark" id="mark-pg4"></span></div>
+      <p class="soal-q">Tambahan dalam pertukaran barang ribawi sejenis yang berbeda kadar atau timbangannya disebut …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg4-a"><input type="radio" name="pg4" value="a"><span class="opt-letter">A</span><span class="opt-text">Riba nasi'ah</span></label>
+        <label class="opt" id="opt-pg4-b"><input type="radio" name="pg4" value="b"><span class="opt-letter">B</span><span class="opt-text">Riba fadhl</span></label>
+        <label class="opt" id="opt-pg4-c"><input type="radio" name="pg4" value="c"><span class="opt-letter">C</span><span class="opt-text">Riba qardh</span></label>
+        <label class="opt" id="opt-pg4-d"><input type="radio" name="pg4" value="d"><span class="opt-letter">D</span><span class="opt-text">Riba jahiliah</span></label>
+      </div>
+      <div class="feedback" id="fb-pg4"><span id="fbl-pg4"></span><p class="bahas">Pembahasan: Riba fadhl terjadi pada pertukaran barang ribawi sejenis (emas dengan emas, kurma dengan kurma) yang berbeda takarannya.</p></div>
+    </fieldset>
+
+    <fieldset class="soal" id="card-pg5"><div class="soal-head"><span class="soal-no">Soal 5</span><span class="badge-poin">10 Poin</span><span class="soal-mark" id="mark-pg5"></span></div>
+      <p class="soal-q">Hadis Nabi ﷺ yang melarang jual beli gharar menunjukkan larangan atas transaksi yang mengandung …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg5-a"><input type="radio" name="pg5" value="a"><span class="opt-letter">A</span><span class="opt-text">Ketidakpastian dan risiko berlebihan</span></label>
+        <label class="opt" id="opt-pg5-b"><input type="radio" name="pg5" value="b"><span class="opt-letter">B</span><span class="opt-text">Pengambilan keuntungan</span></label>
+        <label class="opt" id="opt-pg5-c"><input type="radio" name="pg5" value="c"><span class="opt-letter">C</span><span class="opt-text">Penjualan secara kredit</span></label>
+        <label class="opt" id="opt-pg5-d"><input type="radio" name="pg5" value="d"><span class="opt-letter">D</span><span class="opt-text">Pertukaran barang (barter)</span></label>
+      </div>
+      <div class="feedback" id="fb-pg5"><span id="fbl-pg5"></span><p class="bahas">Pembahasan: Gharar adalah ketidakpastian berlebihan mengenai objek, kadar, harga, atau serah terima dalam akad (HR. Muslim).</p></div>
+    </fieldset>
+
+    <fieldset class="soal" id="card-pg6"><div class="soal-head"><span class="soal-no">Soal 6</span><span class="badge-poin">10 Poin</span><span class="soal-mark" id="mark-pg6"></span></div>
+      <p class="soal-q">Maysir diharamkan terutama karena …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg6-a"><input type="radio" name="pg6" value="a"><span class="opt-letter">A</span><span class="opt-text">Membutuhkan modal yang besar</span></label>
+        <label class="opt" id="opt-pg6-b"><input type="radio" name="pg6" value="b"><span class="opt-letter">B</span><span class="opt-text">Merupakan permainan tradisional</span></label>
+        <label class="opt" id="opt-pg6-c"><input type="radio" name="pg6" value="c"><span class="opt-letter">C</span><span class="opt-text">Mengandung unsur pertaruhan zero-sum yang bergantung pada untung-untungan</span></label>
+        <label class="opt" id="opt-pg6-d"><input type="radio" name="pg6" value="d"><span class="opt-letter">D</span><span class="opt-text">Hanya dilakukan oleh pedagang tertentu</span></label>
+      </div>
+      <div class="feedback" id="fb-pg6"><span id="fbl-pg6"></span><p class="bahas">Pembahasan: Unsur maysir adalah taruhan, ketidakpastian, dan zero-sum — keuntungan satu pihak persis berasal dari kerugian pihak lain.</p></div>
+    </fieldset>
+
+    <fieldset class="soal" id="card-pg7"><div class="soal-head"><span class="soal-no">Soal 7</span><span class="badge-poin">10 Poin</span><span class="soal-mark" id="mark-pg7"></span></div>
+      <p class="soal-q">Gharar yang diharamkan adalah gharar yang …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg7-a"><input type="radio" name="pg7" value="a"><span class="opt-letter">A</span><span class="opt-text">Bersifat ringan dan tidak dapat dihindari</span></label>
+        <label class="opt" id="opt-pg7-b"><input type="radio" name="pg7" value="b"><span class="opt-letter">B</span><span class="opt-text">Berlebihan (fahisy) dan menjadi inti akad</span></label>
+        <label class="opt" id="opt-pg7-c"><input type="radio" name="pg7" value="c"><span class="opt-letter">C</span><span class="opt-text">Selalu ada pada semua jenis transaksi</span></label>
+        <label class="opt" id="opt-pg7-d"><input type="radio" name="pg7" value="d"><span class="opt-letter">D</span><span class="opt-text">Hanya terjadi pada transaksi barter</span></label>
+      </div>
+      <div class="feedback" id="fb-pg7"><span id="fbl-pg7"></span><p class="bahas">Pembahasan: Gharar yasir (ringan) dimaafkan; yang diharamkan adalah gharar fahisy — berlebihan dan menjadi inti akad.</p></div>
+    </fieldset>
+
+    <fieldset class="soal" id="card-pg8"><div class="soal-head"><span class="soal-no">Soal 8</span><span class="badge-poin">10 Poin</span><span class="soal-mark" id="mark-pg8"></span></div>
+      <p class="soal-q">Praktik menimbun barang kebutuhan untuk menaikkan harga disebut …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg8-a"><input type="radio" name="pg8" value="a"><span class="opt-letter">A</span><span class="opt-text">Najasy</span></label>
+        <label class="opt" id="opt-pg8-b"><input type="radio" name="pg8" value="b"><span class="opt-letter">B</span><span class="opt-text">Tadlis</span></label>
+        <label class="opt" id="opt-pg8-c"><input type="radio" name="pg8" value="c"><span class="opt-letter">C</span><span class="opt-text">Ghabn fahisy</span></label>
+        <label class="opt" id="opt-pg8-d"><input type="radio" name="pg8" value="d"><span class="opt-letter">D</span><span class="opt-text">Ihtikar</span></label>
+      </div>
+      <div class="feedback" id="fb-pg8"><span id="fbl-pg8"></span><p class="bahas">Pembahasan: Ihtikar adalah penimbunan barang kebutuhan untuk mempermainkan harga; najasy adalah penawaran palsu.</p></div>
+    </fieldset>
+
+    <fieldset class="soal" id="card-pg9"><div class="soal-head"><span class="soal-no">Soal 9</span><span class="badge-poin">10 Poin</span><span class="soal-mark" id="mark-pg9"></span></div>
+      <p class="soal-q">Penawaran palsu untuk menaikkan harga dan menipu pembeli dikenal dengan istilah …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg9-a"><input type="radio" name="pg9" value="a"><span class="opt-letter">A</span><span class="opt-text">Najasy</span></label>
+        <label class="opt" id="opt-pg9-b"><input type="radio" name="pg9" value="b"><span class="opt-letter">B</span><span class="opt-text">Ihtikar</span></label>
+        <label class="opt" id="opt-pg9-c"><input type="radio" name="pg9" value="c"><span class="opt-letter">C</span><span class="opt-text">Risywah</span></label>
+        <label class="opt" id="opt-pg9-d"><input type="radio" name="pg9" value="d"><span class="opt-letter">D</span><span class="opt-text">Tadlis</span></label>
+      </div>
+      <div class="feedback" id="fb-pg9"><span id="fbl-pg9"></span><p class="bahas">Pembahasan: Najasy adalah bidding semu; tadlis adalah penipuan/menyembunyikan cacat objek; risywah adalah suap.</p></div>
+    </fieldset>
+
+    <fieldset class="soal" id="card-pg10"><div class="soal-head"><span class="soal-no">Soal 10</span><span class="badge-poin">10 Poin</span><span class="soal-mark" id="mark-pg10"></span></div>
+      <p class="soal-q">Instrumen pasar keuangan modern yang paling banyak dikritik ulama karena mengandung unsur riba, gharar, dan maysir sekaligus adalah …</p>
+      <div class="opts">
+        <label class="opt" id="opt-pg10-a"><input type="radio" name="pg10" value="a"><span class="opt-letter">A</span><span class="opt-text">Sukuk ijarah</span></label>
+        <label class="opt" id="opt-pg10-b"><input type="radio" name="pg10" value="b"><span class="opt-letter">B</span><span class="opt-text">Pembiayaan murabahah</span></label>
+        <label class="opt" id="opt-pg10-c"><input type="radio" name="pg10" value="c"><span class="opt-letter">C</span><span class="opt-text">Derivatif spekulatif berbasis bunga</span></label>
+        <label class="opt" id="opt-pg10-d"><input type="radio" name="pg10" value="d"><span class="opt-letter">D</span><span class="opt-text">Akad wakalah</span></label>
+      </div>
+      <div class="feedback" id="fb-pg10"><span id="fbl-pg10"></span><p class="bahas">Pembahasan: Derivatif spekulatif berbasis bunga menggabungkan riba (bunga), gharar (ketidakpastian ekstrem), dan maysir (pertaruhan zero-sum); karena itu disaring keluar dari portofolio syariah.</p></div>
+    </fieldset>
+
+    <p class="sec-title" id="bagian-b">✍️ Bagian B — Essay</p>
+    <div class="warn">⚠️ Isi Nama Lengkap dan NIS/NIM terlebih dahulu! Setiap soal essay bernilai 20 poin.</div>
+
+    <fieldset class="soal"><div class="soal-head"><span class="soal-no">Soal Essay 1</span><span class="badge-poin">20 Poin</span></div>
+      <p class="soal-q">Jelaskan prinsip halal–haram sebagai fondasi muamalah beserta kaidah “al-ashlu fil mu'amalah al-ibahah”, dan uraikan implikasinya bagi inovasi transaksi modern!</p>
+      <div class="field"><textarea id="esai1" rows="5" placeholder="Tulis jawaban Anda di sini…"></textarea><p class="char-count" id="cc-esai1">0 karakter</p></div>
+    </fieldset>
+
+    <fieldset class="soal"><div class="soal-head"><span class="soal-no">Soal Essay 2</span><span class="badge-poin">20 Poin</span></div>
+      <p class="soal-q">Uraikan pengertian riba, jenis-jenisnya (nasi'ah dan fadhl), dasar hukum pengharamannya secara bertahap, hikmah larangan riba, serta contoh praktiknya dalam ekonomi modern!</p>
+      <div class="field"><textarea id="esai2" rows="5" placeholder="Tulis jawaban Anda di sini…"></textarea><p class="char-count" id="cc-esai2">0 karakter</p></div>
+    </fieldset>
+
+    <fieldset class="soal"><div class="soal-head"><span class="soal-no">Soal Essay 3</span><span class="badge-poin">20 Poin</span></div>
+      <p class="soal-q">Jelaskan pengertian gharar, parameter gharar fahisy yang diharamkan, serta berikan contoh gharar dalam transaksi klasik maupun transaksi modern!</p>
+      <div class="field"><textarea id="esai3" rows="5" placeholder="Tulis jawaban Anda di sini…"></textarea><p class="char-count" id="cc-esai3">0 karakter</p></div>
+    </fieldset>
+
+    <fieldset class="soal"><div class="soal-head"><span class="soal-no">Soal Essay 4</span><span class="badge-poin">20 Poin</span></div>
+      <p class="soal-q">Uraikan larangan maysir beserta tiga unsurnya, dan jelaskan kaitannya dengan praktik spekulasi di pasar keuangan internasional!</p>
+      <div class="field"><textarea id="esai4" rows="5" placeholder="Tulis jawaban Anda di sini…"></textarea><p class="char-count" id="cc-esai4">0 karakter</p></div>
+    </fieldset>
+
+    <fieldset class="soal"><div class="soal-head"><span class="soal-no">Soal Essay 5</span><span class="badge-poin">20 Poin</span></div>
+      <p class="soal-q">Jelaskan pengertian ihtikar, najasy, tadlis, ghabn fahisy, dan risywah, serta uraikan relevansi larangan tersebut bagi terciptanya pasar yang adil dan transparan!</p>
+      <div class="field"><textarea id="esai5" rows="5" placeholder="Tulis jawaban Anda di sini…"></textarea><p class="char-count" id="cc-esai5">0 karakter</p></div>
+    </fieldset>
+
+    <div class="hasil" id="hasil" role="status" aria-live="polite">
+      <h3>📊 Hasil Uji Formatif</h3>
+      <p class="h-sub">Terima kasih telah menyelesaikan uji formatif ini!</p>
+      <div class="skor-grid">
+        <div class="skor-card"><p class="lab">Skor Pilihan Ganda</p><p class="val"><span id="skorPG">0</span><small>/100</small></p></div>
+        <div class="skor-card"><p class="lab">Skor Essay</p><p class="val"><span id="skorEsai">0</span><small>/100</small></p></div>
+        <div class="skor-card"><p class="lab">Skor Total</p><p class="val"><span id="skorTotal">0</span><small>/200</small></p></div>
+        <div class="skor-card"><p class="lab">Nilai Akhir</p><p class="val" id="nilaiAkhir">0</p></div>
+      </div>
+      <span class="status" id="statusUji">—</span>
+      <p class="catatan" id="catatanUji"></p>
+    </div>
+
+    <div class="btn-row">
+      <button type="submit" class="btn btn-gold" id="btnKirim">✉️ Kirim Jawaban &amp; Lihat Hasil</button>
+      <button type="button" class="btn btn-line" id="btnPDF" disabled>📥 Unduh PDF Lengkap</button>
+      <button type="button" class="btn btn-line" id="btnSkor" disabled>📊 Unduh Skor Saja</button>
+      <button type="button" class="btn btn-line" id="btnEmail" disabled>✉️ Kirim Email Dosen</button>
+      <button type="button" class="btn btn-line" id="btnUlang">🔄 Mulai Ulang</button>
+    </div>
+  </form>
+
+  <div class="bab-nav">
+    <a class="nav-chip" href="index.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Kembali ke Beranda</a>
+    <a class="nav-chip" href="3.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M4 4.5A2.5 2.5 0 0 1 6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5z"/></svg> Kembali ke Materi Bab 3</a>
+    <a class="nav-chip" href="4.html">Lanjut ke Materi Bab 4 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+
+  <div class="print-only" id="rekapCetak">
+    <h3>REKAP UJI FORMATIF BAB 3 — HUKUM EKONOMI SYARIAH INTERNASIONAL</h3>
+    <table id="tabelRekap"></table>
+    <p style="margin-top:.6rem">Diterbitkan otomatis dari halaman Uji Formatif Bab 3 — simpan dokumen ini sebagai PDF melalui dialog cetak.</p>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="f-brand"><svg width="22" height="22" viewBox="0 0 40 40" fill="none" stroke="#C9A24B" stroke-width="1.4"><rect x="11" y="11" width="18" height="18"/><rect x="11" y="11" width="18" height="18" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="4.5"/></svg> HES INTERNASIONAL</div>
+        <p>Hukum Ekonomi Syariah Internasional — buku daras untuk mahasiswa dan praktisi: teori, praktik, dan aplikasi muamalah di tingkat global.</p>
+      </div>
+      <div>
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="index.html#tentang">Tentang Buku</a></li>
+          <li><a href="index.html#daftarisi">Daftar Bab</a></li>
+          <li><a href="index.html#penulis">Penulis</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Buku</h4>
+        <ul>
+          <li><a href="#">Cetak — Rp 149.000</a></li>
+          <li><a href="#">E-Book — Rp 89.000</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontak</h4>
+        <ul>
+          <li><a href="mailto:hendrianto@iaincurup.ac.id">hendrianto@iaincurup.ac.id</a></li>
+          <li>Prodi Hukum Ekonomi Syariah</li>
+          <li>IAIN Curup</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">© <span id="tahun">2026</span> Dr. Hendrianto, M.A. Hak cipta dilindungi.</div>
+  </div>
+</footer>
+
+<script>
+/* ═══════════════ KUNCI JAWABAN PILIHAN GANDA — BAB 3 ═══════════════ */
+const KUNCI = { pg1:"c", pg2:"a", pg3:"c", pg4:"b", pg5:"a", pg6:"c", pg7:"b", pg8:"d", pg9:"a", pg10:"c" };
+const DOSEN = "hendrianto@iaincurup.ac.id";
+
+const $ = id => document.getElementById(id);
+let terkumpul = false, hasilTerakhir = { pg:0, esai:0, total:0, nilai:0 };
+
+$("tanggal").value = new Date().toISOString().slice(0,10);
+$("tahun").textContent = new Date().getFullYear();
+
+function esaiTerisi(){ return [1,2,3,4,5].filter(i => $("esai"+i).value.trim().length >= 30).length; }
+function pgTerjawab(){ return Object.keys(KUNCI).filter(k => document.querySelector(`input[name=${k}]:checked`)).length; }
+function updatePanel(){
+  $("statPG").textContent = pgTerjawab() + "/10";
+  $("statEsai").textContent = esaiTerisi() + "/5";
+}
+$("formUji").addEventListener("change", e=>{
+  if(e.target.type === "radio"){
+    const n = e.target.name;
+    ["a","b","c","d"].forEach(h => $("opt-"+n+"-"+h)?.classList.toggle("terpilih", e.target.value === h));
+  }
+  updatePanel();
+});
+$("formUji").addEventListener("input", e=>{
+  const m = e.target.id.match(/^esai(\d)$/);
+  if(m) $("cc-"+e.target.id).textContent = e.target.value.trim().length + " karakter";
+  updatePanel();
+});
+
+function kunciForm(status){
+  $("formUji").querySelectorAll("input,select,textarea").forEach(el => el.disabled = status);
+}
+
+$("formUji").addEventListener("submit", e=>{
+  e.preventDefault();
+  if(terkumpul) return;
+
+  const nama = $("nama").value.trim(), nis = $("nis").value.trim();
+  if(!nama || !nis){
+    alert("⚠️ Silakan isi Nama Lengkap dan NIS/NIM terlebih dahulu!");
+    (!nama ? $("nama") : $("nis")).focus();
+    $("dataSiswa").scrollIntoView({behavior:"smooth", block:"center"});
+    return;
+  }
+  const kosong = 10 - pgTerjawab();
+  if(kosong > 0 && !confirm(`Masih ada ${kosong} soal pilihan ganda belum dijawab (bernilai 0). Tetap kirim?`)) return;
+
+  let skorPG = 0;
+  Object.keys(KUNCI).forEach(k=>{
+    const pilih = document.querySelector(`input[name=${k}]:checked`);
+    const jawaban = pilih ? pilih.value : null;
+    const benar = jawaban === KUNCI[k];
+    if(benar) skorPG += 10;
+    $("card-"+k).classList.add(benar ? "benar" : "salah");
+    $("mark-"+k).textContent = benar ? "✔ BENAR (+10)" : "✘ KELIRU (0)";
+    ["a","b","c","d"].forEach(h=>{
+      const el = $("opt-"+k+"-"+h);
+      el.classList.remove("terpilih");
+      if(h === KUNCI[k]) el.classList.add("kunci");
+      else if(h === jawaban) el.classList.add("keliru");
+    });
+    $("fb-"+k).classList.add("tampil");
+    $("fbl-"+k).innerHTML = benar
+      ? `<b class="ok">Jawaban Anda benar.</b> Kunci: <strong>${KUNCI[k].toUpperCase()}</strong>.`
+      : `<b class="bad">Jawaban Anda keliru${jawaban ? "" : " (tidak dijawab)"}.</b> Kunci jawaban: <strong>${KUNCI[k].toUpperCase()}</strong>.`;
+  });
+
+  const skorEsai = esaiTerisi() * 20;
+  const total = skorPG + skorEsai;
+  const nilai = Math.round(total / 2);
+  hasilTerakhir = { pg:skorPG, esai:skorEsai, total, nilai };
+
+  $("skorPG").textContent = skorPG;
+  $("skorEsai").textContent = skorEsai;
+  $("skorTotal").textContent = total;
+  $("nilaiAkhir").textContent = nilai;
+  const st = $("statusUji");
+  st.textContent = nilai >= 70 ? "LULUS ✦" : "BELUM LULUS";
+  st.className = "status " + (nilai >= 70 ? "lulus" : "gagal");
+  $("catatanUji").textContent =
+    "Skor essay dihitung dari kelengkapan jawaban; penilaian kualitatif essay dilakukan oleh dosen melalui email. " +
+    (nilai >= 70 ? "Pertahankan pemahaman Anda dan lanjutkan ke Bab 4." : "Pelajari kembali Materi Bab 3, lalu tekan MULAI ULANG untuk mencoba lagi.");
+
+  terkumpul = true;
+  kunciForm(true);
+  $("hasil").classList.add("tampil");
+  $("statStatus").textContent = "✔ Sudah dikumpulkan";
+  $("btnKirim").disabled = true;
+  ["btnPDF","btnSkor","btnEmail"].forEach(id => $(id).disabled = false);
+  $("hasil").scrollIntoView({behavior:"smooth", block:"center"});
+});
+
+function dataSiswa(){
+  return {
+    nama:$("nama").value.trim(), nis:$("nis").value.trim(), tanggal:$("tanggal").value,
+    fakultas:$("fakultas").value.trim() || "-", prodi:$("prodi").value.trim() || "-",
+    semester:$("semester").value || "-", kelas:$("kelas").value.trim() || "-"
+  };
+}
+function jawabanPG(){
+  return Object.keys(KUNCI).map(k=>{
+    const p = document.querySelector(`input[name=${k}]:checked`);
+    return (p ? p.value : "-").toUpperCase();
+  });
+}
+
+$("btnPDF").addEventListener("click", ()=>{
+  const s = dataSiswa(), pg = jawabanPG(), h = hasilTerakhir;
+  $("tabelRekap").innerHTML =
+    `<tr><td><b>Nama</b></td><td>${s.nama}</td><td><b>NIS/NIM</b></td><td>${s.nis}</td></tr>`+
+    `<tr><td><b>Tanggal</b></td><td>${s.tanggal}</td><td><b>Kelas/Smt</b></td><td>${s.kelas} / ${s.semester}</td></tr>`+
+    `<tr><td><b>Prodi</b></td><td colspan="3">${s.prodi} — ${s.fakultas}</td></tr>`+
+    `<tr><td><b>Jawaban PG</b></td><td colspan="3">${pg.map((j,i)=>`${i+1}.${j}`).join("  ")}</td></tr>`+
+    `<tr><td><b>Skor</b></td><td colspan="3">PG ${h.pg}/100 · Essay ${h.esai}/100 · Total ${h.total}/200 · Nilai Akhir ${h.nilai}</td></tr>`;
+  window.print();
+});
+
+$("btnSkor").addEventListener("click", ()=>{
+  const s = dataSiswa(), pg = jawabanPG(), h = hasilTerakhir;
+  const isi = [
+    "═══════════════════════════════════════════",
+    " REKAP SKOR UJI FORMATIF BAB 3",
+    " Hukum Ekonomi Syariah Internasional",
+    " Asas, Prinsip, dan Larangan dalam Muamalah",
+    "═══════════════════════════════════════════",
+    ` Nama        : ${s.nama}`,
+    ` NIS/NIM     : ${s.nis}`,
+    ` Tanggal     : ${s.tanggal}`,
+    ` Prodi       : ${s.prodi} (${s.fakultas})`,
+    ` Semester    : ${s.semester} | Kelas: ${s.kelas}`,
+    "───────────────────────────────────────────",
+    ` Jawaban PG  : ${pg.map((j,i)=>`${i+1}.${j}`).join("  ")}`,
+    ` Skor PG     : ${h.pg}/100`,
+    ` Skor Essay  : ${h.esai}/100 (kelengkapan; dinilai dosen)`,
+    ` Skor Total  : ${h.total}/200`,
+    ` Nilai Akhir : ${h.nilai}  (${h.nilai >= 70 ? "LULUS" : "BELUM LULUS"})`,
+    "═══════════════════════════════════════════",
+    ` Dr. Hendrianto, M.A. — ${DOSEN}`,
+    " Prodi Hukum Ekonomi Syariah, IAIN Curup"
+  ].join("\n");
+  const blob = new Blob([isi], {type:"text/plain;charset=utf-8"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = `Skor-UjiFormatif-Bab3-${s.nama.replace(/\s+/g,"-")}.txt`;
+  a.click(); URL.revokeObjectURL(a.href);
+});
+
+$("btnEmail").addEventListener("click", ()=>{
+  const s = dataSiswa(), pg = jawabanPG(), h = hasilTerakhir;
+  const esai = [1,2,3,4,5].map(i => `Essay ${i}: ${($("esai"+i).value.trim() || "(tidak dijawab)").slice(0,600)}`).join("\n\n");
+  const body =
+`UJI FORMATIF BAB 3 — HUKUM EKONOMI SYARIAH INTERNASIONAL
+(Asas, Prinsip, dan Larangan dalam Muamalah)
+
+DATA SISWA
+Nama      : ${s.nama}
+NIS/NIM   : ${s.nis}
+Tanggal   : ${s.tanggal}
+Prodi     : ${s.prodi} (${s.fakultas})
+Semester  : ${s.semester} | Kelas: ${s.kelas}
+
+JAWABAN PILIHAN GANDA
+${pg.map((j,i)=>`Soal ${i+1}: ${j}`).join("\n")}
+
+JAWABAN ESSAY
+${esai}
+
+REKAP SKOR
+Skor PG: ${h.pg}/100 | Skor Essay: ${h.esai}/100 | Total: ${h.total}/200 | Nilai Akhir: ${h.nilai} (${h.nilai>=70?"LULUS":"BELUM LULUS"})`;
+  location.href = "mailto:" + DOSEN +
+    "?subject=" + encodeURIComponent(`Uji Formatif Bab 3 — ${s.nama} (${s.nis})`) +
+    "&body=" + encodeURIComponent(body);
+});
+
+$("btnUlang").addEventListener("click", ()=>{
+  if(!confirm("Mulai ulang uji formatif? Seluruh jawaban dan hasil akan dihapus.")) return;
+  $("formUji").reset();
+  terkumpul = false;
+  hasilTerakhir = { pg:0, esai:0, total:0, nilai:0 };
+  kunciForm(false);
+  $("tanggal").value = new Date().toISOString().slice(0,10);
+  $("hasil").classList.remove("tampil");
+  Object.keys(KUNCI).forEach(k=>{
+    $("card-"+k).classList.remove("benar","salah");
+    ["a","b","c","d"].forEach(h => $("opt-"+k+"-"+h).classList.remove("terpilih","kunci","keliru"));
+    $("fb-"+k).classList.remove("tampil");
+  });
+  [1,2,3,4,5].forEach(i => $("cc-esai"+i).textContent = "0 karakter");
+  $("btnKirim").disabled = false;
+  ["btnPDF","btnSkor","btnEmail"].forEach(id => $(id).disabled = true);
+  $("statStatus").textContent = "Belum dikumpulkan";
+  updatePanel();
+  window.scrollTo({top:0, behavior:"smooth"});
+});
+
+updatePanel();
+</script>
+</body>
+</html>

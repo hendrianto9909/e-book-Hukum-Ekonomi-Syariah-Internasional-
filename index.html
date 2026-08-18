@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hukum Ekonomi Syariah Internasional — Dr. Hendrianto, M.A.</title>
+<meta name="description" content="Buku ajar 16 bab: Hukum Ekonomi Syariah Internasional oleh Dr. Hendrianto, M.A. — Prodi Hukum Ekonomi Syariah, IAIN Curup.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Manrope:wght@400;500;600;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* ============ LANDASAN DESAIN ============ */
+:root{
+  --bg:#081310; --bg2:#0B1B16; --panel:#0E211B; --panel2:#122A22;
+  --ivory:#F1EADA; --muted:#93A99C; --gold:#C9A24B; --gold2:#E7CE8C;
+  --hair:rgba(201,162,75,.26); --hair-soft:rgba(201,162,75,.14);
+  --ease:cubic-bezier(.22,.75,.25,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{background:var(--bg);color:var(--ivory);font-family:'Manrope',sans-serif;line-height:1.75;overflow-x:hidden}
+::selection{background:var(--gold);color:#0a1512}
+::-webkit-scrollbar{width:10px}
+::-webkit-scrollbar-track{background:#08120f}
+::-webkit-scrollbar-thumb{background:#1d3a30;border-radius:8px}
+::-webkit-scrollbar-thumb:hover{background:var(--gold)}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.display{font-family:'Marcellus',serif;font-weight:400}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.g{color:var(--gold)}
+.italic{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500}
+
+/* Ornamen latar (pola bintang segi-delapan) */
+.pattern{position:absolute;inset:0;pointer-events:none;opacity:.9;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cg fill='none' stroke='%23C9A24B' stroke-opacity='0.16'%3E%3Crect x='40' y='40' width='60' height='60'/%3E%3Crect x='40' y='40' width='60' height='60' transform='rotate(45 70 70)'/%3E%3Ccircle cx='70' cy='70' r='14'/%3E%3C/g%3E%3C/svg%3E");mask-image:radial-gradient(ellipse at 50% 0%,#000 0%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 50% 0%,#000 0%,transparent 75%)}
+
+/* Butir noise halus */
+.noise{position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E")}
+
+/* Garis kemajuan baca (emas) */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));z-index:90}
+
+/* ============ HEADER ============ */
+header{position:fixed;top:0;left:0;right:0;z-index:80;transition:background .4s,border-color .4s,padding .4s;border-bottom:1px solid transparent}
+header.scrolled{background:rgba(8,19,16,.92);backdrop-filter:blur(10px);border-color:var(--hair-soft)}
+.bar{display:flex;align-items:center;justify-content:space-between;padding:1.1rem 0}
+header.scrolled .bar{padding:.75rem 0}
+.brand{display:flex;align-items:center;gap:.7rem;font-family:'Marcellus',serif;letter-spacing:.22em;font-size:.82rem;color:var(--gold2)}
+.brand svg{width:26px;height:26px;flex:none}
+nav{display:flex;gap:2.2rem;font-size:.72rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+nav a{position:relative;padding:.3rem 0;transition:color .3s}
+nav a::after{content:'';position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--gold);transition:width .35s var(--ease)}
+nav a:hover{color:var(--gold2)}nav a:hover::after{width:100%}
+.head-mail{font-size:.7rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#0a1512;background:var(--gold);padding:.7rem 1.2rem;transition:background .3s,transform .3s}
+.head-mail:hover{background:var(--gold2);transform:translateY(-2px)}
+
+/* ============ HERO — SEBARAN SAMPUL ============ */
+.hero{position:relative;padding:9.5rem 0 5rem;background:radial-gradient(1200px 700px at 78% 10%,#12312800,transparent),linear-gradient(180deg,var(--bg2),var(--bg));overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:4rem;align-items:center;position:relative;z-index:2}
+.bismillah{font-family:'Amiri',serif;font-size:clamp(1.5rem,2.6vw,2.1rem);color:var(--gold2);margin-bottom:1.6rem;letter-spacing:.04em}
+.kicker{display:flex;align-items:center;gap:1rem;font-size:.7rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:1.8rem}
+.kicker::before{content:'';width:44px;height:1px;background:var(--gold)}
+.hero h1{font-family:'Marcellus',serif;font-size:clamp(2.7rem,6.2vw,4.9rem);line-height:1.06;letter-spacing:.01em;margin-bottom:1.9rem}
+.hero h1 .line{display:block;overflow:hidden}
+.hero h1 .line>span{display:inline-block;transform:translateY(115%);transition:transform 1s var(--ease);transition-delay:var(--d,0s)}
+body.loaded .hero h1 .line>span{transform:none}
+.hero h1 .gold-line>span{color:var(--gold)}
+.flourish{display:flex;align-items:center;gap:1rem;color:var(--gold);margin-bottom:1.9rem}
+.flourish::before,.flourish::after{content:'';height:1px;width:70px;background:linear-gradient(90deg,transparent,var(--gold))}
+.flourish::after{background:linear-gradient(90deg,var(--gold),transparent)}
+.lede{max-width:52ch;color:var(--muted);font-size:1.02rem;margin-bottom:1.4rem}
+.byline{font-size:.95rem;color:var(--ivory);margin-bottom:2.4rem}
+.byline strong{color:var(--gold2);font-weight:700}
+.cta{display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:2.6rem}
+.btn{display:inline-flex;align-items:center;gap:.7rem;padding:1rem 1.7rem;font-size:.74rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;transition:transform .35s var(--ease),background .3s,color .3s,border-color .3s}
+.btn svg{width:15px;height:15px;transition:transform .35s var(--ease)}
+.btn:hover svg{transform:translateX(5px)}
+.btn-gold{background:var(--gold);color:#0a1512}
+.btn-gold:hover{background:var(--gold2);transform:translateY(-3px)}
+.btn-line{border:1px solid var(--hair);color:var(--gold2)}
+.btn-line:hover{border-color:var(--gold);background:rgba(201,162,75,.08);transform:translateY(-3px)}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem}
+.chip{border:1px solid var(--hair-soft);padding:.5rem 1rem;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.chip b{color:var(--gold2);font-weight:700}
+
+/* Panggung buku 3D */
+.book-stage{position:relative;display:grid;place-items:center;padding:2rem 0;perspective:1200px}
+.halo{position:absolute;width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(201,162,75,.22),transparent 65%);filter:blur(30px)}
+.ring{position:absolute;width:min(520px,95%);opacity:.5;animation:spin 80s linear infinite}
+.ring circle{fill:none;stroke:var(--gold);stroke-width:1;stroke-dasharray:3 9}
+@keyframes spin{to{transform:rotate(360deg)}}
+.book-float{animation:bookFloat 7s ease-in-out infinite;position:relative;z-index:2}
+@keyframes bookFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.book-inner{position:relative;width:min(330px,66vw);aspect-ratio:.7;transform:rotateY(-14deg) rotateX(2deg);transform-style:preserve-3d;transition:transform .5s var(--ease);will-change:transform}
+.book-inner img{width:100%;height:100%;object-fit:cover;border-radius:4px 10px 10px 4px;box-shadow:22px 30px 60px rgba(0,0,0,.55),inset 0 0 0 1px rgba(231,206,140,.18)}
+.book-inner::before{content:'';position:absolute;left:0;top:0;bottom:0;width:30px;background:linear-gradient(90deg,#071712,#123128 60%,#0a1f19);transform:rotateY(-90deg);transform-origin:left;border-radius:4px 0 0 4px}
+.book-inner::after{content:'';position:absolute;right:-7px;top:8px;bottom:8px;width:7px;background:repeating-linear-gradient(180deg,#efe6ce 0 2px,#cfc4a6 2px 3px);transform:rotateY(20deg);transform-origin:left;border-radius:2px}
+.book-shadow{width:70%;height:26px;margin-top:1.4rem;background:radial-gradient(ellipse,rgba(0,0,0,.6),transparent 70%);filter:blur(6px)}
+.book-tag{position:absolute;bottom:12%;left:-4%;z-index:3;background:var(--panel2);border:1px solid var(--hair);padding:.85rem 1.3rem;display:flex;align-items:center;gap:.8rem;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold2);box-shadow:0 18px 40px rgba(0,0,0,.4);animation:bookFloat 7s ease-in-out infinite reverse}
+.book-tag svg{width:20px;height:20px}
+
+/* ============ MARQUEE EMAS ============ */
+.marquee{border-block:1px solid var(--hair-soft);background:#0a1814;overflow:hidden;padding:1.05rem 0}
+.marquee-track{display:flex;gap:3rem;width:max-content;animation:scrollX 30s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+@keyframes scrollX{to{transform:translateX(-50%)}}
+.mq{display:flex;align-items:center;gap:3rem;font-family:'Marcellus',serif;font-size:.85rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);white-space:nowrap}
+.mq i{font-style:normal;color:var(--gold2);opacity:.6;font-size:.7rem}
+
+/* ============ KICKER SEKSI ============ */
+.s-kick{display:flex;align-items:center;gap:1rem;font-size:.68rem;font-weight:800;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-bottom:1.2rem}
+.s-kick .rn{font-family:'Marcellus',serif;font-size:1.3rem;color:var(--gold2);letter-spacing:0}
+.s-kick::after{content:'';flex:0 0 60px;height:1px;background:var(--hair)}
+.sec-title{font-family:'Marcellus',serif;font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1.15;margin-bottom:1.2rem}
+
+/* ============ TENTANG (dua kolom, kiri lengket) ============ */
+.about{position:relative;padding:7.5rem 0;background:var(--bg)}
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:5rem;align-items:start}
+.about-left{position:sticky;top:110px}
+.stats{display:flex;gap:2.6rem;margin-top:2.6rem;padding-top:2rem;border-top:1px solid var(--hair-soft)}
+.stat b{display:block;font-family:'Marcellus',serif;font-size:2.9rem;color:var(--gold2);line-height:1;font-weight:400}
+.stat span{font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+.about-right p{color:var(--muted);margin-bottom:1.4rem;font-size:1.02rem}
+.about-right p strong{color:var(--ivory)}
+.pullquote{border-left:2px solid var(--gold);padding:1.1rem 0 1.1rem 1.6rem;margin:2.2rem 0}
+.pullquote p{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.5rem;line-height:1.45;color:var(--gold2);margin:0 0 .6rem}
+.pullquote cite{font-style:normal;font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:var(--muted)}
+.hl{list-style:none;margin:2.4rem 0;border-top:1px solid var(--hair-soft)}
+.hl li{display:flex;gap:1.1rem;align-items:baseline;padding:1.05rem .2rem;border-bottom:1px solid var(--hair-soft);color:var(--muted);transition:background .3s,padding-left .35s var(--ease)}
+.hl li:hover{background:rgba(201,162,75,.05);padding-left:.9rem}
+.hl li b{color:var(--ivory);font-weight:600}
+.hl .dm{color:var(--gold);font-size:.75rem;transform:translateY(-2px)}
+.spec{margin-top:2.6rem;border:1px solid var(--hair-soft);background:var(--panel)}
+.spec-head{padding:1rem 1.5rem;font-size:.7rem;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);border-bottom:1px solid var(--hair-soft);display:flex;align-items:center;gap:.8rem}
+.spec-head svg{width:16px;height:16px}
+.spec dl{padding:.5rem 1.5rem 1rem}
+.spec .row{display:flex;justify-content:space-between;gap:1.5rem;padding:.8rem 0;border-bottom:1px dashed rgba(201,162,75,.15);font-size:.92rem}
+.spec .row:last-child{border-bottom:0}
+.spec dt{color:var(--muted);letter-spacing:.06em}
+.spec dd{color:var(--ivory);font-weight:600;text-align:right}
+
+/* ============ DAFTAR ISI — 16 BAB ============ */
+.chapters{position:relative;padding:7.5rem 0 6.5rem;background:linear-gradient(180deg,var(--bg),var(--bg2) 30%,var(--bg))}
+.ch-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1.5rem;margin-bottom:3.2rem}
+.legend{display:flex;gap:1.6rem;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.legend i{font-style:normal;color:var(--gold)}
+.chapter-list{list-style:none;border-top:1px solid var(--hair-soft)}
+.chapter{position:relative;display:grid;grid-template-columns:100px 1fr 110px;align-items:center;gap:1.6rem;padding:1.7rem 1.1rem;border-bottom:1px solid var(--hair-soft);transition:background .35s,padding-left .4s var(--ease);cursor:pointer}
+.chapter::before{content:'';position:absolute;left:0;top:-1px;bottom:-1px;width:2px;background:var(--gold);transform:scaleY(0);transform-origin:top;transition:transform .4s var(--ease)}
+.chapter:hover{background:rgba(201,162,75,.045);padding-left:1.7rem}
+.chapter:hover::before{transform:scaleY(1)}
+.ch-num{font-family:'Marcellus',serif;font-size:2.5rem;color:rgba(241,234,218,.28);transition:color .35s;line-height:1}
+.chapter:hover .ch-num{color:var(--gold2)}
+.ch-tag{display:block;font-size:.64rem;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);margin-bottom:.45rem}
+.chapter:hover .ch-tag{color:var(--gold)}
+.ch-title{display:block;font-family:'Marcellus',serif;font-size:clamp(1.15rem,2vw,1.5rem);color:var(--ivory);margin-bottom:.35rem;transition:color .3s}
+.chapter:hover .ch-title{color:var(--gold2)}
+.ch-desc{display:block;font-size:.92rem;color:var(--muted);max-width:62ch}
+.ch-go{display:grid;place-items:center;justify-self:end;width:52px;height:52px;border:1px solid var(--hair);border-radius:50%;color:var(--gold);transition:background .35s,transform .4s var(--ease),color .35s}
+.ch-go svg{width:18px;height:18px}
+.chapter:hover .ch-go{background:var(--gold);color:#0a1512;transform:translateX(6px) rotate(-45deg)}
+/* Baris ujian */
+.chapter.exam{background:linear-gradient(90deg,rgba(201,162,75,.10),rgba(201,162,75,.02));border-inline:1px solid var(--hair-soft)}
+.chapter.exam .ch-tag{color:var(--gold)}
+.chapter.exam .ch-num{color:var(--gold)}
+.ch-seal{justify-self:end;width:58px;height:58px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-family:'Marcellus',serif;font-size:.8rem;letter-spacing:.14em;color:var(--gold2);transform:rotate(-10deg);background:rgba(201,162,75,.07);flex:none;margin-right:.6rem}
+.chapter.exam .exam-cell{display:flex;align-items:center;justify-content:flex-end}
+.ch-note{margin-top:1.6rem;font-size:.78rem;letter-spacing:.12em;color:var(--muted);display:flex;align-items:center;gap:.6rem}
+.ch-note svg{width:14px;height:14px;color:var(--gold)}
+
+/* ============ PITA AYAT ============ */
+.verse{position:relative;padding:6.5rem 0;background:#0C1E18;border-block:1px solid var(--hair-soft);text-align:center;overflow:hidden}
+.verse .ar{font-family:'Amiri',serif;font-size:clamp(1.9rem,4.4vw,3.2rem);color:var(--gold2);line-height:1.9;margin-bottom:1.6rem}
+.verse .tr{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(1.1rem,2.2vw,1.45rem);color:var(--ivory);max-width:46ch;margin:0 auto 1.2rem}
+.verse .src{font-size:.7rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+
+/* ============ PENULIS (gading) ============ */
+.author{background:#F3EDDF;color:#12251E;padding:7.5rem 0;position:relative;overflow:hidden}
+.author::before{content:'';position:absolute;right:-140px;top:-140px;width:460px;height:460px;border:1px solid rgba(18,60,46,.18);border-radius:50%}
+.author::after{content:'';position:absolute;right:-80px;top:-80px;width:340px;height:340px;border:1px dashed rgba(160,120,40,.35);border-radius:50%}
+.author-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:5rem;align-items:center;position:relative;z-index:2}
+.photo-frame{position:relative}
+.arch{border-radius:999px 999px 8px 8px;overflow:hidden;border:1px solid rgba(160,120,40,.5);box-shadow:0 30px 60px rgba(18,37,30,.25);aspect-ratio:.82;background:#dcd2bb}
+.arch::after{content:'';position:absolute;inset:14px;border:1px solid rgba(160,120,40,.45);border-radius:999px 999px 6px 6px;pointer-events:none}
+.arch img{width:100%;height:100%;object-fit:cover;animation:kenburns 18s ease-in-out infinite alternate}
+@keyframes kenburns{from{transform:scale(1) translateY(0)}to{transform:scale(1.09) translateY(-2.5%)}}
+.photo-plate{position:absolute;left:50%;bottom:-1.4rem;transform:translateX(-50%);background:#12251E;color:var(--gold2);padding:.85rem 1.9rem;font-family:'Marcellus',serif;letter-spacing:.16em;font-size:.85rem;white-space:nowrap;box-shadow:0 14px 30px rgba(18,37,30,.3)}
+.author .s-kick{color:#8a6a20}
+.author .s-kick .rn{color:#8a6a20}
+.author .s-kick::after{background:rgba(138,106,32,.5)}
+.author .sec-title{color:#0E1F19}
+.author-bio p{color:#3c5148;margin-bottom:1.2rem;font-size:1.02rem}
+.cred{margin-top:2.2rem;border-top:1px solid rgba(18,37,30,.2)}
+.cred .row{display:flex;gap:2rem;padding:1.1rem .1rem;border-bottom:1px solid rgba(18,37,30,.2);flex-wrap:wrap}
+.cred dt{flex:0 0 130px;font-size:.68rem;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:#8a6a20;padding-top:.25rem}
+.cred dd{flex:1;font-weight:600;color:#12251E;min-width:220px}
+.cred a{border-bottom:1px solid #8a6a20;padding-bottom:2px;transition:color .3s}
+.cred a:hover{color:#8a6a20}
+
+/* ============ PEMBACA ============ */
+.audience{padding:7rem 0;background:var(--bg)}
+.aud-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border-top:1px solid var(--hair-soft);border-left:1px solid var(--hair-soft);margin-top:2.8rem}
+.aud{padding:2.4rem 2.2rem;border-right:1px solid var(--hair-soft);border-bottom:1px solid var(--hair-soft);position:relative;transition:background .35s}
+.aud:hover{background:rgba(201,162,75,.05)}
+.aud .no{font-family:'Marcellus',serif;font-size:2.2rem;color:var(--gold);display:block;margin-bottom:.9rem}
+.aud h3{font-family:'Marcellus',serif;font-size:1.2rem;font-weight:400;color:var(--ivory);margin-bottom:.6rem}
+.aud p{font-size:.94rem;color:var(--muted)}
+
+/* ============ KORESPONDENSI ============ */
+.contact{position:relative;padding:7.5rem 0;background:radial-gradient(900px 500px at 50% 100%,rgba(201,162,75,.1),transparent),var(--bg2);text-align:center;border-top:1px solid var(--hair-soft)}
+.contact .sec-title{font-size:clamp(2rem,4.4vw,3.2rem)}
+.mail-link{display:inline-block;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(1.3rem,3vw,2rem);color:var(--gold2);border-bottom:1px solid var(--hair);padding-bottom:.4rem;margin:1.6rem 0 2.4rem;transition:color .3s,border-color .3s}
+.mail-link:hover{color:var(--ivory);border-color:var(--gold)}
+.contact .home{font-size:.8rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-top:2.4rem}
+
+/* ============ FOOTER ============ */
+footer{background:#060f0c;border-top:1px solid var(--hair-soft);padding:3rem 0 2.2rem}
+.foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.4rem;font-size:.78rem;color:var(--muted);letter-spacing:.06em}
+.foot .brand{font-size:.7rem}
+.foot .dua{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--gold2)}
+.to-top{width:44px;height:44px;border:1px solid var(--hair);border-radius:50%;display:grid;place-items:center;color:var(--gold);transition:background .3s,transform .3s}
+.to-top:hover{background:var(--gold);color:#0a1512;transform:translateY(-4px)}
+
+/* ============ REVEAL ============ */
+[data-reveal]{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0s)}
+[data-reveal].in{opacity:1;transform:none}
+
+/* ============ RESPONSIF ============ */
+@media (max-width:1020px){
+  nav{display:none}
+  .hero-grid,.about-grid,.author-grid{grid-template-columns:1fr;gap:3.5rem}
+  .about-left{position:static}
+  .book-stage{order:-1;padding-top:.5rem}
+  .book-tag{left:2%}
+}
+@media (max-width:640px){
+  .chapter{grid-template-columns:1fr;gap:.6rem;padding:1.5rem .6rem}
+  .ch-num{font-size:1.7rem}
+  .ch-go{display:none}
+  .chapter.exam .exam-cell{justify-content:flex-start}
+  .aud-grid{grid-template-columns:1fr}
+  .stats{flex-wrap:wrap;gap:1.6rem}
+  .head-mail{display:none}
+  .photo-plate{font-size:.7rem;padding:.7rem 1.2rem}
+}
+
+/* ============ REDUCED MOTION ============ */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  [data-reveal]{opacity:1;transform:none}
+  .hero h1 .line>span{transform:none}
+  .marquee-track{animation:none!important}
+}
+</style>
+</head>
+<body>
+
+<div id="progress" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
+
+<!-- HEADER -->
+<header id="topbar">
+  <div class="wrap bar">
+    <a class="brand" href="#atas">
+      <svg viewBox="0 0 40 40" fill="none" stroke="#C9A24B" stroke-width="1.4"><rect x="11" y="11" width="18" height="18"/><rect x="11" y="11" width="18" height="18" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="4.5"/></svg>
+      HES INTERNASIONAL
+    </a>
+    <nav aria-label="Navigasi utama">
+      <a href="#tentang">Tentang</a>
+      <a href="#daftarisi">Daftar Isi</a>
+      <a href="#penulis">Penulis</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <a class="head-mail" href="mailto:hendrianto@iaincurup.ac.id">Korespondensi</a>
+  </div>
+</header>
+
+<main id="atas">
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="pattern" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <p class="bismillah">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+      <p class="kicker" id="kicker">Prodi Hukum Ekonomi Syariah · IAIN Curup</p>
+      <h1>
+        <span class="line" style="--d:.05s"><span>Hukum Ekonomi</span></span>
+        <span class="line" style="--d:.15s"><span>Syariah</span></span>
+        <span class="line gold-line" style="--d:.28s"><span>Internasional</span></span>
+      </h1>
+      <div class="flourish" aria-hidden="true">✦</div>
+      <p class="lede">Satu jilid yang mempertemukan khazanah fiqh muamalah klasik dengan tata kelola keuangan Islam global — disusun runtut dalam enam belas pertemuan, dari fondasi akad hingga arbitrase lintas negara.</p>
+      <p class="byline">Karya <strong>Dr. Hendrianto, M.A.</strong> &nbsp;·&nbsp; Dosen Hukum Ekonomi Syariah, IAIN Curup</p>
+      <div class="cta">
+        <a class="btn btn-gold" href="#daftarisi">Jelajahi 16 Bab <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-line" href="#penulis">Profil Penulis</a>
+      </div>
+      <div class="chips">
+        <span class="chip"><b>16</b>&nbsp;Bab</span>
+        <span class="chip"><b>14</b>&nbsp;Materi</span>
+        <span class="chip"><b>2</b>&nbsp;Ujian (UTS · UAS)</span>
+        <span class="chip">Bahasa <b>Indonesia</b></span>
+      </div>
+    </div>
+
+    <!-- Panggung sampul buku -->
+    <div class="book-stage" id="bookStage">
+      <div class="halo" aria-hidden="true"></div>
+      <svg class="ring" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96"/></svg>
+      <div class="book-float">
+        <figure class="book-inner" id="bookInner">
+          <img data-cover-buku src="cover-buku.png" alt="Sampul buku Hukum Ekonomi Syariah Internasional" width="660" height="940">
+        </figure>
+      </div>
+      <div class="book-shadow" aria-hidden="true"></div>
+      <div class="book-tag">
+        <svg viewBox="0 0 40 40" fill="none" stroke="#C9A24B" stroke-width="1.6"><rect x="11" y="11" width="18" height="18"/><rect x="11" y="11" width="18" height="18" transform="rotate(45 20 20)"/></svg>
+        Edisi Perkuliahan · 16 Pertemuan
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MARQUEE ================= -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <div class="mq"><span>Fiqh Muamalah</span><i>✦</i><span>AAOIFI</span><i>✦</i><span>IFSB</span><i>✦</i><span>Sukuk Global</span><i>✦</i><span>Takaful</span><i>✦</i><span>Perbankan Syariah</span><i>✦</i><span>Industri Halal</span><i>✦</i><span>Fintech Syariah</span><i>✦</i><span>Arbitrase Internasional</span><i>✦</i><span>DSN–MUI</span><i>✦</i><span>UU No. 21 Tahun 2008</span><i>✦</i><span>Akad Lintas Negara</span><i>✦</i></div>
+    <div class="mq"><span>Fiqh Muamalah</span><i>✦</i><span>AAOIFI</span><i>✦</i><span>IFSB</span><i>✦</i><span>Sukuk Global</span><i>✦</i><span>Takaful</span><i>✦</i><span>Perbankan Syariah</span><i>✦</i><span>Industri Halal</span><i>✦</i><span>Fintech Syariah</span><i>✦</i><span>Arbitrase Internasional</span><i>✦</i><span>DSN–MUI</span><i>✦</i><span>UU No. 21 Tahun 2008</span><i>✦</i><span>Akad Lintas Negara</span><i>✦</i></div>
+  </div>
+</div>
+
+<!-- ================= TENTANG ================= -->
+<section class="about" id="tentang">
+  <div class="wrap about-grid">
+    <div class="about-left" data-reveal>
+      <p class="s-kick"><span class="rn">I.</span> Sinopsis</p>
+      <h2 class="sec-title">Satu Jilid,<br>Menjangkau Dunia <span class="g">Muamalah</span>.</h2>
+      <p style="color:var(--muted);max-width:38ch">Dari kaidah fiqh yang diwariskan para ulama hingga standar yang mengatur pasar keuangan dunia hari ini.</p>
+      <div class="stats">
+        <div class="stat"><b data-count="16">0</b><span>Total Bab</span></div>
+        <div class="stat"><b data-count="14">0</b><span>Bab Materi</span></div>
+        <div class="stat"><b data-count="2">0</b><span>Ujian</span></div>
+      </div>
+    </div>
+
+    <div class="about-right">
+      <p data-reveal>Buku <strong>Hukum Ekonomi Syariah Internasional</strong> menata ulang khazanah fiqh muamalah ke dalam kerangka hukum ekonomi modern yang melintasi batas negara. Pembaca diajak memahami bagaimana prinsip-prinsip syariah diterjemahkan menjadi akad, regulasi, dan praktik industri yang berlaku di yurisdiksi internasional.</p>
+      <p data-reveal style="--d:.08s">Materi bergerak dari fondasi filosofis — sumber hukum, asas, dan larangan riba, gharar, serta maysir — menuju tata kelola global oleh <strong>AAOIFI</strong> dan <strong>IFSB</strong>, lalu memasuki praktik industri: sukuk, perbankan lintas negara, takaful, industri halal, hingga fintech dan arbitrase syariah internasional.</p>
+      <blockquote class="pullquote" data-reveal style="--d:.12s">
+        <p>“Mempelajari hukum ekonomi syariah berarti mempelajari bagaimana keadilan diterjemahkan menjadi akad.”</p>
+        <cite>— Dr. Hendrianto, M.A.</cite>
+      </blockquote>
+      <p data-reveal>Setiap bab dirancang sebagai satu pertemuan perkuliahan. Bab 8 dan Bab 16 ditempatkan sebagai Ujian Tengah Semester dan Ujian Akhir Semester, sehingga alur buku selaras dengan kalender akademik program studi.</p>
+
+      <ul class="hl">
+        <li data-reveal><span class="dm">◆</span><span><b>Fondasi klasik yang kokoh</b> — sumber hukum, sejarah, dan kaidah fiqh muamalah.</span></li>
+        <li data-reveal style="--d:.05s"><span class="dm">◆</span><span><b>Tata kelola global</b> — peran AAOIFI, IFSB, dan lembaga fatwa internasional.</span></li>
+        <li data-reveal style="--d:.1s"><span class="dm">◆</span><span><b>Praktik industri lintas negara</b> — sukuk, takaful, perbankan, dan industri halal.</span></li>
+        <li data-reveal style="--d:.15s"><span class="dm">◆</span><span><b>Isu kontemporer</b> — fintech syariah, aset digital, dan sengketa internasional.</span></li>
+        <li data-reveal style="--d:.2s"><span class="dm">◆</span><span><b>Evaluasi akademik terintegrasi</b> — UTS &amp; UAS dalam alur bab.</span></li>
+      </ul>
+
+      <div class="spec" data-reveal>
+        <div class="spec-head"><svg viewBox="0 0 40 40" fill="none" stroke="#C9A24B" stroke-width="2"><rect x="11" y="11" width="18" height="18"/><rect x="11" y="11" width="18" height="18" transform="rotate(45 20 20)"/></svg> Identitas Buku</div>
+        <dl>
+          <div class="row"><dt>Judul</dt><dd>Hukum Ekonomi Syariah Internasional</dd></div>
+          <div class="row"><dt>Penulis</dt><dd>Dr. Hendrianto, M.A.</dd></div>
+          <div class="row"><dt>Homebase</dt><dd>Prodi Hukum Ekonomi Syariah, IAIN Curup</dd></div>
+          <div class="row"><dt>Susunan</dt><dd>16 Bab — 14 materi, 2 ujian</dd></div>
+          <div class="row"><dt>Bahasa</dt><dd>Indonesia</dd></div>
+          <div class="row"><dt>Surel</dt><dd>hendrianto@iaincurup.ac.id</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DAFTAR ISI ================= -->
+<section class="chapters" id="daftarisi">
+  <div class="wrap">
+    <div class="ch-head">
+      <div data-reveal>
+        <p class="s-kick"><span class="rn">II.</span> Daftar Isi</p>
+        <h2 class="sec-title">Enam Belas Bab, <span class="g">Satu Perjalanan</span>.</h2>
+      </div>
+      <div class="legend" data-reveal style="--d:.1s">
+        <span><i>◆</i> Materi Perkuliahan</span>
+        <span><i>✦</i> Ujian Semester</span>
+      </div>
+    </div>
+
+    <ol class="chapter-list">
+      <li data-reveal><a class="chapter" href="1.html" target="_blank" rel="noopener noreferrer" aria-label="Bab 1 — Konsep Dasar Hukum Ekonomi Syariah, buka di tab baru">
+        <span class="ch-num" aria-hidden="true">01</span>
+        <span><span class="ch-tag">Bab 01 · Materi</span><span class="ch-title">Konsep Dasar Hukum Ekonomi Syariah</span><span class="ch-desc">Pengertian, ruang lingkup, dan kedudukan hukum ekonomi syariah dalam tata hukum nasional dan internasional.</span></span>
+        <span class="ch-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a></li>
+
+      <li data-reveal style="--d:.03s"><a class="chapter" href="2.html" target="_blank" rel="noopener noreferrer" aria-label="Bab 2 — Sejarah dan Sumber Hukum Ekonomi Syariah, buka di tab baru">
+        <span class="ch-num" aria-hidden="true">02</span>
+        <span><span class="ch-tag">Bab 02 · Materi</span><span class="ch-title">Sejarah &amp; Sumber Hukum Ekonomi Syariah</span><span class="ch-desc">Perjalanan fiqh muamalah dari masa klasik hingga kodifikasi modern: Al-Qur'an, hadis, ijmak, dan ijtihad.</span></span>
+        <span class="ch-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a></li>
+
+      <li data-reveal style="--d:.06s"><a class="chapter" href="3.html" target="_blank" rel="noopener noreferrer" aria-label="Bab 3 — Asas, Prinsip, dan Larangan dalam Muamalah, buka di tab baru">
+        <span class="ch-num" aria-hidden="true">03</span>
+        <span><span class="ch-tag">Bab 03 · Materi</span><span class="ch-title">Asas, Prinsip, dan Larangan dalam Muamalah</span><span class="ch-desc">Prinsip halal–haram serta larangan riba, gharar, maysir, dan praktik manipulatif dalam transaksi.</span></span>
+        <span class="ch-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a></li>
+
+      <li data-reveal style="--d:.09s"><a class="chapter" href="4.html" target="_blank" rel="noopener noreferrer" aria-label="Bab 4 — Akad-Akad dalam Ekonomi Syariah, buka di tab baru">
+        <span class="ch-num" aria-hidden="true">04</span>
+        <span><span class="ch-tag">Bab 04 · Materi</span><span class="ch-title">Akad-Akad dalam Ekonomi Syariah</span><span class="ch-desc">Anatomi kontrak: murabahah, mudharabah, musyarakah, ijarah, salam, istishna', wakalah, kafalah, dan rahn.</span></span>
+        <span class="ch-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a></li>
+
+      <li data-reveal><a class="chapter" href="5.html" target="_blank" rel="noopener noreferrer" aria-label="Bab 5 — Arsitektur Keuangan Syariah Global, buka di tab baru">
+        <span class="ch-num" aria-hidden="true">05</span>
+        <span><span class="ch-tag">Bab 05 · Materi</span><span class="ch-title">Arsitektur Keuangan Syariah Global</span><span class="ch-desc">Perbankan Islam, takaful, pasar modal syariah, dan kelembagaan keuangan Islam lintas negara.</span></span>
+        <span class="ch-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a></li>
+
+      <li data-reveal style="--d:.03s"><a class="chapter" href="6.html" target="_blank" rel="noopener noreferrer" aria-label="Bab 6 — Regulasi dan Standar Internasional, buka di tab baru">
+        <span class="ch-num" aria-hidden="true">06</span>
+        <span><span class="ch-tag">Bab 06 · Materi</span><span class="ch-title">Regulasi &amp; Standar Internasional</span><span class="ch-desc">Peran AAOIFI, IFSB, dan Akademi Fikih Internasional dalam tata kelola keuangan syariah dunia.</span></span>
+        <span class="ch-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a></li>
+
+      <li data-reveal style="--d:.06s"><a class="chapter" href="7.html" target="_blank" rel="noopener noreferrer" aria-label="Bab 7 — Kontrak Bisnis Internasional Berbasis Syariah, buka di tab baru">
+        <span class="ch-num" aria-hidden="true">07</span>
+        <span><span class="ch-tag">Bab 07 · Materi</span><span class="ch-title">Kontrak Bisnis Internasional Berbasis Syariah</span><span class="ch-desc">Skema transaksi lintas negara: pembiayaan sindikasi, trade finance, dan mekanisme kepatuhan syariah.</span></span>
+        <span class="ch-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a></li>
+
+      <li data-reveal style="--d:.09s"><a class="chapter exam" href="8.html" target="_blank" rel="noopener noreferrer" aria-label="Bab 8 — Ujian Tengah Semester, buka di tab baru">
+        <span class="ch-num" aria-hidden="true">08</span>
+        <span><span class="ch-tag">✦ Bab 08 · Ujian Tengah Semester</span><span class="ch-title">Ujian Tengah Semester (UTS)</span><span class="ch-desc">Evaluasi komprehensif atas Bab 1–7: fondasi, prinsip, akad, dan standar muamalah internasional.</span></span>
+        <span class="exam-cell"><span class="ch-seal">UTS</span><span class="ch-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+      </a></li>
+
+      <li data-reveal><a class="chapter" href="9.html" target="_blank" rel="noopener noreferrer" aria-label="Bab 9 — Sukuk dan Pasar Modal Syariah Internasional, buka di tab baru">
+        <span class="ch-num" aria-hidden="true">09</span>
+        <span><span class="ch-tag">Bab 09 · Materi</span><span class="ch-title">Sukuk &amp; Pasar Modal Syariah Internasional</span><span class="ch-desc">Struktur sukuk negara dan korporasi, sharia compliance, serta mekanisme penerbitan di pasar global.</span></span>
+        <span class="ch-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a></li>
+
+      <li data-reveal style="--d:.03s"><a class="chapter" href="10.html" target="_blank" rel="noopener noreferrer" aria-label="Bab 10 — Perbankan Syariah Lintas Negara, buka di tab baru">
+        <span class="ch-num" aria-hidden="true">10</span>
+        <span><span class="ch-tag">Bab 10 · Materi</span><span class="ch-title">Perbankan Syariah Lintas Negara</span><span class="ch-desc">Pembiayaan internasional, korespondensi perbankan syariah, dan pengelolaan likuiditas lintas yurisdiksi.</span></span>
+        <span class="ch-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a></li>
+
+      <li data-reveal style="--d:.06s"><a class="chapter" href="11.html" target="_blank" rel="noopener noreferrer" aria-label="Bab 11 — Asuransi dan Reasuransi Syariah, buka di tab baru">
+        <span class="ch-num" aria-hidden="true">11</span>
+        <span><span class="ch-tag">Bab 11 · Materi</span><span class="ch-title">Asuransi &amp; Reasuransi Syariah (Takaful)</span><span class="ch-desc">Model takaful dan retakaful serta praktik perasuransian syariah dalam perdagangan internasional.</span></span>
+        <span class="ch-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a></li>
+
+      <li data-reveal style="--d:.09s"><a class="chapter" href="12.html" target="_blank" rel="noopener noreferrer" aria-label="Bab 12 — Industri Halal dan Perdagangan Internasional, buka di tab baru">
+        <span class="ch-num" aria-hidden="true">12</span>
+        <span><span class="ch-tag">Bab 12 · Materi</span><span class="ch-title">Industri Halal &amp; Perdagangan Internasional</span><span class="ch-desc">Sertifikasi halal, rantai nilai halal global, dan harmonisasi standar dalam perdagangan dunia.</span></span>
+        <span class="ch-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a></li>
+
+      <li data-reveal><a class="chapter" href="13.html" target="_blank" rel="noopener noreferrer" aria-label="Bab 13 — Fintech Syariah dan Ekonomi Digital, buka di tab baru">
+        <span class="ch-num" aria-hidden="true">13</span>
+        <span><span class="ch-tag">Bab 13 · Materi</span><span class="ch-title">Fintech Syariah &amp; Ekonomi Digital</span><span class="ch-desc">Islamic crowdfunding, pembiayaan digital, serta tinjauan syariah atas aset kripto dan aset digital.</span></span>
+        <span class="ch-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a></li>
+
+      <li data-reveal style="--d:.03s"><a class="chapter" href="14.html" target="_blank" rel="noopener noreferrer" aria-label="Bab 14 — Penyelesaian Sengketa Ekonomi Syariah Internasional, buka di tab baru">
+        <span class="ch-num" aria-hidden="true">14</span>
+        <span><span class="ch-tag">Bab 14 · Materi</span><span class="ch-title">Penyelesaian Sengketa Ekonomi Syariah Internasional</span><span class="ch-desc">Arbitrase syariah (tahkim), pengadilan niaga Islam, dan eksekusi putusan lintas yurisdiksi.</span></span>
+        <span class="ch-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a></li>
+
+      <li data-reveal style="--d:.06s"><a class="chapter" href="15.html" target="_blank" rel="noopener noreferrer" aria-label="Bab 15 — Hukum Ekonomi Syariah di Indonesia, buka di tab baru">
+        <span class="ch-num" aria-hidden="true">15</span>
+        <span><span class="ch-tag">Bab 15 · Materi</span><span class="ch-title">Hukum Ekonomi Syariah di Indonesia</span><span class="ch-desc">UU No. 21 Tahun 2008, fatwa DSN–MUI, dan harmonisasi hukum nasional dengan standar global.</span></span>
+        <span class="ch-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a></li>
+
+      <li data-reveal style="--d:.09s"><a class="chapter exam" href="16.html" target="_blank" rel="noopener noreferrer" aria-label="Bab 16 — Ujian Akhir Semester, buka di tab baru">
+        <span class="ch-num" aria-hidden="true">16</span>
+        <span><span class="ch-tag">✦ Bab 16 · Ujian Akhir Semester</span><span class="ch-title">Ujian Akhir Semester (UAS)</span><span class="ch-desc">Evaluasi menyeluruh atas Bab 9–15: industri, isu kontemporer, sengketa, dan harmonisasi hukum.</span></span>
+        <span class="exam-cell"><span class="ch-seal">UAS</span><span class="ch-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+      </a></li>
+    </ol>
+
+    <p class="ch-note" data-reveal>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3h7v7M21 3l-9 9M19 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h6"/></svg>
+      Setiap bab terbuka di tab baru — Bab 8 &amp; 16 merupakan sesi ujian semester.
+    </p>
+  </div>
+</section>
+
+<!-- ================= PITA AYAT ================= -->
+<section class="verse">
+  <div class="pattern" aria-hidden="true"></div>
+  <div class="wrap" data-reveal>
+    <p class="ar">وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا</p>
+    <p class="tr">“…Padahal Allah telah menghalalkan jual beli dan mengharamkan riba…”</p>
+    <p class="src">QS. Al-Baqarah : 275</p>
+  </div>
+</section>
+
+<!-- ================= PENULIS ================= -->
+<section class="author" id="penulis">
+  <div class="wrap author-grid">
+    <div class="photo-frame" data-reveal>
+      <div class="arch" style="position:relative">
+        <img data-photo-penulis src="photo-penulis.jpg" alt="Foto Dr. Hendrianto, M.A." width="800" height="980">
+      </div>
+      <div class="photo-plate">Dr. Hendrianto, M.A.</div>
+    </div>
+    <div class="author-bio">
+      <p class="s-kick" data-reveal><span class="rn">III.</span> Tentang Penulis</p>
+      <h2 class="sec-title" data-reveal>Di Balik <span style="color:#8a6a20">Jilid Ini</span></h2>
+      <p data-reveal>Dr. Hendrianto, M.A. adalah dosen pada Program Studi Hukum Ekonomi Syariah, IAIN Curup. Kiprahnya berfokus pada pengajaran dan pengembangan kajian hukum ekonomi syariah, fiqh muamalah kontemporer, serta tata kelola lembaga keuangan Islam.</p>
+      <p data-reveal style="--d:.08s">Melalui buku ini, beliau merangkum materi perkuliahan menjadi enam belas pertemuan yang runtut — dari fondasi teori hingga praktik internasional — sebagai rujukan bagi mahasiswa dan praktisi dalam memahami ekonomi syariah di panggung global.</p>
+      <dl class="cred" data-reveal style="--d:.12s">
+        <div class="row"><dt>Homebase</dt><dd>Prodi Hukum Ekonomi Syariah — IAIN Curup</dd></div>
+        <div class="row"><dt>Bidang</dt><dd>Hukum Ekonomi Syariah · Fiqh Muamalah · Keuangan Islam Global</dd></div>
+        <div class="row"><dt>Surel</dt><dd><a href="mailto:hendrianto@iaincurup.ac.id">hendrianto@iaincurup.ac.id</a></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PEMBACA ================= -->
+<section class="audience">
+  <div class="wrap">
+    <p class="s-kick" data-reveal><span class="rn">IV.</span> Untuk Siapa Buku Ini</p>
+    <h2 class="sec-title" data-reveal>Dari Ruang Kuliah ke <span class="g">Panggung Dunia</span></h2>
+    <div class="aud-grid">
+      <div class="aud" data-reveal><span class="no">I</span><h3>Mahasiswa Hukum Ekonomi Syariah</h3><p>Buku ajar utama mata kuliah Hukum Ekonomi Syariah Internasional, selaras dengan kurikulum 16 pertemuan.</p></div>
+      <div class="aud" data-reveal style="--d:.06s"><span class="no">II</span><h3>Praktisi Lembaga Keuangan Syariah</h3><p>Memahami standar AAOIFI dan IFSB sebagaimana diterapkan dalam praktik bisnis lintas negara.</p></div>
+      <div class="aud" data-reveal style="--d:.12s"><span class="no">III</span><h3>Dewan Pengawas Syariah &amp; Konsultan Hukum</h3><p>Rujukan kepatuhan syariah, penyusunan akad, dan mekanisme penyelesaian sengketa internasional.</p></div>
+      <div class="aud" data-reveal style="--d:.18s"><span class="no">IV</span><h3>Peneliti &amp; Pemerhati Industri Halal</h3><p>Kajian regulasi perdagangan halal global dan harmonisasi standar di berbagai yurisdiksi.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= KORESPONDENSI ================= -->
+<section class="contact" id="kontak">
+  <div class="pattern" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="s-kick" data-reveal style="justify-content:center"><span class="rn">V.</span> Korespondensi</p>
+    <h2 class="sec-title" data-reveal>Mari Berdiskusi tentang <span class="g">Buku Ini</span></h2>
+    <p data-reveal style="color:var(--muted);max-width:52ch;margin:0 auto">Untuk kebutuhan perkuliahan, ulasan akademik, undangan diskusi, maupun kerja sama kajian hukum ekonomi syariah, silakan menghubungi penulis melalui:</p>
+    <div data-reveal style="--d:.1s"><a class="mail-link" href="mailto:hendrianto@iaincurup.ac.id">hendrianto@iaincurup.ac.id</a></div>
+    <div class="cta" data-reveal style="justify-content:center">
+      <a class="btn btn-gold" href="mailto:hendrianto@iaincurup.ac.id">Kirim Surel <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-line" href="#daftarisi">Kembali ke Daftar Isi</a>
+    </div>
+    <p class="home">Prodi Hukum Ekonomi Syariah · IAIN Curup · Rejang Lebong, Bengkulu</p>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#atas">
+      <svg viewBox="0 0 40 40" fill="none" stroke="#C9A24B" stroke-width="1.4"><rect x="11" y="11" width="18" height="18"/><rect x="11" y="11" width="18" height="18" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="4.5"/></svg>
+      HES INTERNASIONAL
+    </a>
+    <span class="dua">Semoga ilmu ini menjadi amal jariyah ✦</span>
+    <span>© <span id="year">2026</span> Dr. Hendrianto, M.A. — IAIN Curup</span>
+    <a class="to-top" href="#atas" aria-label="Kembali ke atas"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+  </div>
+</footer>
+
+<script>
+/* ═══════════════════════════════════════════════════════════
+   ⚙️  PENGATURAN MUDAH — GANTI HANYA DI SINI
+   Letakkan file gambar di folder yang sama dengan index.html,
+   atau ubah nama filenya pada dua baris di bawah ini.
+   ═══════════════════════════════════════════════════════════ */
+const KONFIG_BUKU = {
+  coverBuku  : "cover-buku.png",    // ← file gambar sampul buku
+  photoPenulis: "photo-penulis.jpg" // ← file foto penulis
+};
+/* ═══════════════════════════════════════════════════════════ */
+
+const RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* --- Gambar pratinjau cadangan (tampil otomatis bila file belum ada) --- */
+function fallbackCover(){
+  const svg = `<svg xmlns='http://www.w3.org/2000/svg' width='660' height='940' viewBox='0 0 660 940'><rect width='660' height='940' fill='#0E2A21'/><rect x='26' y='26' width='608' height='888' fill='none' stroke='#C9A24B' stroke-width='2'/><rect x='42' y='42' width='576' height='856' fill='none' stroke='#C9A24B' stroke-opacity='.4'/><g fill='none' stroke='#E7CE8C' stroke-width='1.5'><rect x='290' y='120' width='80' height='80'/><rect x='290' y='120' width='80' height='80' transform='rotate(45 330 160)'/></g><text x='330' y='420' text-anchor='middle' fill='#F1EADA' font-family='Georgia,serif' font-size='42'>HUKUM EKONOMI</text><text x='330' y='480' text-anchor='middle' fill='#F1EADA' font-family='Georgia,serif' font-size='42'>SYARIAH</text><text x='330' y='545' text-anchor='middle' fill='#C9A24B' font-family='Georgia,serif' font-size='42'>INTERNASIONAL</text><line x1='250' y1='600' x2='410' y2='600' stroke='#C9A24B'/><text x='330' y='840' text-anchor='middle' fill='#93A99C' font-family='Georgia,serif' font-size='24'>Dr. Hendrianto, M.A.</text><text x='330' y='880' text-anchor='middle' fill='#6f8579' font-family='Georgia,serif' font-size='14' letter-spacing='3'>IAIN CURUP</text></svg>`;
+  return 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
+}
+function fallbackPhoto(){
+  const svg = `<svg xmlns='http://www.w3.org/2000/svg' width='800' height='980' viewBox='0 0 800 980'><rect width='800' height='980' fill='#12251E'/><circle cx='400' cy='380' r='150' fill='#1d3a30'/><circle cx='400' cy='330' r='70' fill='#C9A24B' opacity='.85'/><path d='M260 520 q140 -110 280 0 v120 h-280 z' fill='#C9A24B' opacity='.85'/><text x='400' y='700' text-anchor='middle' fill='#F1EADA' font-family='Georgia,serif' font-size='34'>Dr. Hendrianto, M.A.</text><text x='400' y='745' text-anchor='middle' fill='#93A99C' font-family='Georgia,serif' font-size='18'>Foto Penulis</text></svg>`;
+  return 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
+}
+
+/* --- Terapkan gambar dari KONFIG_BUKU ke seluruh elemen --- */
+function pasangGambar(selector, src, fallback, label){
+  document.querySelectorAll(selector).forEach(img => {
+    img.alt = label;
+    img.addEventListener('error', function gagal(){ img.removeEventListener('error', gagal); img.src = fallback(); });
+    img.src = src;
+  });
+}
+pasangGambar('[data-cover-buku]', KONFIG_BUKU.coverBuku, fallbackCover, 'Sampul buku Hukum Ekonomi Syariah Internasional');
+pasangGambar('[data-photo-penulis]', KONFIG_BUKU.photoPenulis, fallbackPhoto, 'Foto Dr. Hendrianto, M.A.');
+
+/* --- Judul muncul + efek dekode pada kicker --- */
+window.addEventListener('load', () => {
+  requestAnimationFrame(() => document.body.classList.add('loaded'));
+  const kick = document.getElementById('kicker');
+  if (kick && !RM){
+    const asli = kick.textContent, pool = 'AHKMNSYIEU★✦·';
+    let f = 0, total = 34;
+    (function acak(){
+      f++;
+      const tampil = Math.floor((f/total) * asli.length);
+      kick.textContent = asli.slice(0, tampil) + [...asli.slice(tampil)].map(c => c===' '||c==='·' ? c : pool[Math.floor(Math.random()*pool.length)]).join('');
+      if (f < total) setTimeout(acak, 34); else kick.textContent = asli;
+    })();
+  }
+});
+
+/* --- Reveal saat elemen terlihat --- */
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+}, { threshold:.12, rootMargin:'0px 0px -6% 0px' });
+document.querySelectorAll('[data-reveal]').forEach(el => io.observe(el));
+
+/* --- Penghitung statistik --- */
+function hitung(el){
+  const target = +el.dataset.count;
+  if (RM){ el.textContent = target; return; }
+  const t0 = performance.now(), dur = 1300;
+  (function langkah(t){
+    const p = Math.min((t - t0)/dur, 1), e = 1 - Math.pow(1-p, 3);
+    el.textContent = Math.round(target * e);
+    if (p < 1) requestAnimationFrame(langkah);
+  })(t0);
+}
+const ioNum = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting){ hitung(e.target); ioNum.unobserve(e.target); }
+}), { threshold:.6 });
+document.querySelectorAll('[data-count]').forEach(el => ioNum.observe(el));
+
+/* --- Header & garis kemajuan --- */
+const header = document.getElementById('topbar'), bar = document.getElementById('progress');
+function gulir(){
+  header.classList.toggle('scrolled', scrollY > 30);
+  const h = document.documentElement.scrollHeight - innerHeight;
+  bar.style.width = (h > 0 ? (scrollY/h)*100 : 0) + '%';
+}
+addEventListener('scroll', () => requestAnimationFrame(gulir), { passive:true }); gulir();
+
+/* --- Kemiringan 3D buku mengikuti kursor --- */
+const stage = document.getElementById('bookStage'), inner = document.getElementById('bookInner');
+if (stage && inner && !RM && matchMedia('(pointer:fine)').matches){
+  stage.addEventListener('pointermove', ev => {
+    const r = stage.getBoundingClientRect();
+    const x = (ev.clientX - r.left)/r.width - .5, y = (ev.clientY - r.top)/r.height - .5;
+    inner.style.transform = `rotateY(${-14 + x*16}deg) rotateX(${2 - y*10}deg)`;
+  });
+  stage.addEventListener('pointerleave', () => inner.style.transform = 'rotateY(-14deg) rotateX(2deg)');
+}
+
+/* --- Tahun footer --- */
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

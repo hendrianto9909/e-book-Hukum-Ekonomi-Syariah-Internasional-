@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bab 1 — Konsep Dasar Hukum Ekonomi Syariah | Hukum Ekonomi Syariah Internasional</title>
+<meta name="description" content="Bab 1: Pengertian, ruang lingkup, sumber hukum, asas, dan kedudukan Hukum Ekonomi Syariah dalam tata hukum nasional dan internasional.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Manrope:wght@400;500;600;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#081310; --bg2:#0B1B16; --panel:#0E211B; --panel2:#122A22;
+  --ivory:#F1EADA; --muted:#93A99C; --gold:#C9A24B; --gold2:#E7CE8C;
+  --hair:rgba(201,162,75,.26); --hair-soft:rgba(201,162,75,.14);
+  --ok:#7CC49A; --bad:#D98B7E; --ease:cubic-bezier(.22,.75,.25,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{background:var(--bg);color:var(--ivory);font-family:'Manrope',sans-serif;line-height:1.8;overflow-x:hidden}
+::selection{background:var(--gold);color:#0a1512}
+::-webkit-scrollbar{width:10px}
+::-webkit-scrollbar-track{background:#08120f}
+::-webkit-scrollbar-thumb{background:#1d3a30;border-radius:8px}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+img{display:block;max-width:100%}
+.wrap{width:min(880px,92vw);margin-inline:auto}
+.g{color:var(--gold)}
+.italic{font-family:'Cormorant Garamond',serif;font-style:italic}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));z-index:90}
+.noise{position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E")}
+
+/* HEADER */
+header{position:sticky;top:0;z-index:80;background:rgba(8,19,16,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--hair-soft)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0}
+.brand{display:flex;align-items:center;gap:.7rem;font-family:'Marcellus',serif;letter-spacing:.2em;font-size:.78rem;color:var(--gold2);white-space:nowrap}
+.brand svg{width:24px;height:24px;flex:none}
+nav{display:flex;gap:1.6rem;font-size:.68rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+nav a{transition:color .3s}nav a:hover{color:var(--gold2)}
+@media (max-width:720px){nav{display:none}}
+
+/* HERO BAB */
+.hero-bab{position:relative;padding:4.5rem 0 3.5rem;background:linear-gradient(180deg,var(--bg2),var(--bg));border-bottom:1px solid var(--hair-soft);overflow:hidden}
+.hero-bab .pattern{position:absolute;inset:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cg fill='none' stroke='%23C9A24B' stroke-opacity='0.14'%3E%3Crect x='40' y='40' width='60' height='60'/%3E%3Crect x='40' y='40' width='60' height='60' transform='rotate(45 70 70)'/%3E%3Ccircle cx='70' cy='70' r='14'/%3E%3C/g%3E%3C/svg%3E");mask-image:radial-gradient(ellipse at 50% 0%,#000,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 50% 0%,#000,transparent 75%)}
+.crumb{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-bottom:1.6rem;display:flex;flex-wrap:wrap;gap:.6rem}
+.crumb a:hover{color:var(--gold2)}
+.crumb .sep{color:var(--gold)}
+.bab-label{display:inline-flex;align-items:center;gap:.9rem;font-size:.72rem;font-weight:800;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-bottom:1.1rem}
+.bab-label::before,.bab-label::after{content:'';width:38px;height:1px;background:var(--gold)}
+.hero-bab h1{font-family:'Marcellus',serif;font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.18;margin-bottom:1rem}
+.hero-bab .desc{color:var(--muted);max-width:64ch;font-size:1.02rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2.2rem}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.85rem 1.5rem;font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;transition:transform .35s var(--ease),background .3s,color .3s,border-color .3s;cursor:pointer;border:none}
+.btn svg{width:14px;height:14px;transition:transform .35s var(--ease)}
+.btn:hover svg{transform:translateX(4px)}
+.btn-gold{background:var(--gold);color:#0a1512}
+.btn-gold:hover{background:var(--gold2);transform:translateY(-3px)}
+.btn-line{border:1px solid var(--hair);color:var(--gold2);background:transparent}
+.btn-line:hover{border-color:var(--gold);background:rgba(201,162,75,.08);transform:translateY(-3px)}
+
+/* MATERI */
+.content{padding:4rem 0 2rem}
+.bab-meta{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:3rem}
+.meta-chip{border:1px solid var(--hair-soft);padding:.45rem .95rem;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.meta-chip b{color:var(--gold2)}
+section.blok{margin-bottom:3.6rem;opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+section.blok.in{opacity:1;transform:none}
+h2.judul-blok{font-family:'Marcellus',serif;font-size:clamp(1.3rem,2.6vw,1.7rem);display:flex;gap:1rem;align-items:baseline;margin-bottom:1.3rem;line-height:1.35}
+h2.judul-blok .huruf{color:var(--gold);font-size:1.9rem;flex:none}
+h3.sub{font-family:'Marcellus',serif;font-size:1.12rem;color:var(--gold2);margin:1.8rem 0 .7rem;font-weight:400}
+.content p{color:#c9d4cd;margin-bottom:1rem;font-size:1rem}
+.content p strong,.content li strong{color:var(--ivory)}
+.content ul,.content ol{margin:0 0 1.2rem 1.3rem;color:#c9d4cd}
+.content li{margin-bottom:.55rem}
+.content li::marker{color:var(--gold)}
+.kotak-def{border-left:2px solid var(--gold);background:var(--panel);padding:1.2rem 1.5rem;margin:1.4rem 0;font-size:.97rem}
+.kotak-def .label{font-size:.64rem;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:.5rem}
+.kotak-def p{margin:0;color:var(--ivory)}
+table{width:100%;border-collapse:collapse;margin:1.4rem 0;font-size:.92rem}
+th{font-family:'Marcellus',serif;font-weight:400;text-align:left;color:var(--gold2);padding:.8rem .9rem;border-bottom:1px solid var(--gold);letter-spacing:.06em}
+td{padding:.8rem .9rem;border-bottom:1px solid var(--hair-soft);color:#c9d4cd;vertical-align:top}
+tr:hover td{background:rgba(201,162,75,.04)}
+.poin-ujian{border:1px solid var(--hair);background:linear-gradient(135deg,var(--panel),var(--panel2));padding:1.8rem 1.9rem;margin:3.4rem 0}
+.poin-ujian .p-title{display:flex;align-items:center;gap:.8rem;font-family:'Marcellus',serif;font-size:1.2rem;color:var(--gold2);margin-bottom:1.1rem}
+.poin-ujian svg{width:20px;height:20px;color:var(--gold)}
+.poin-ujian ol{margin-left:1.3rem;color:#c9d4cd}
+.poin-ujian li{margin-bottom:.5rem}
+.tabel-wrap{overflow-x:auto}
+
+/* NAV BAWAH BAB */
+.bab-nav{display:flex;flex-wrap:wrap;gap:.9rem;justify-content:space-between;padding:2rem 0 3.5rem;border-top:1px solid var(--hair-soft);margin-top:1rem}
+.nav-chip{display:flex;align-items:center;gap:.7rem;border:1px solid var(--hair);padding:.9rem 1.4rem;font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold2);transition:background .3s,transform .3s}
+.nav-chip:hover{background:rgba(201,162,75,.09);transform:translateY(-3px)}
+
+/* ================= UJI FORMATIF ================= */
+.uji{padding:4.5rem 0;background:linear-gradient(180deg,var(--bg),var(--bg2));border-top:1px solid var(--hair-soft);position:relative}
+.uji-head{text-align:center;margin-bottom:2.6rem}
+.uji-head .s-kick{font-size:.68rem;font-weight:800;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-bottom:.8rem}
+.uji-head h2{font-family:'Marcellus',serif;font-size:clamp(1.7rem,3.6vw,2.5rem)}
+.uji-head p{color:var(--muted);max-width:56ch;margin:.9rem auto 0;font-size:.97rem}
+.uji-panel{border:1px solid var(--hair);background:rgba(14,33,27,.7);padding:1.1rem 1.4rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1.8rem;position:sticky;top:70px;z-index:20;backdrop-filter:blur(8px)}
+.uji-stat{display:flex;gap:1.8rem;flex-wrap:wrap;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.uji-stat b{color:var(--gold2);font-weight:800}
+.uji-meter{flex:1 1 200px;height:5px;background:rgba(201,162,75,.12);border-radius:99px;overflow:hidden}
+.uji-meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));transition:width .4s var(--ease)}
+fieldset.soal-card{border:1px solid var(--hair-soft);background:var(--panel);padding:1.6rem 1.6rem 1.4rem;margin-bottom:1.5rem;transition:border-color .3s}
+fieldset.soal-card.terjawab{border-color:rgba(201,162,75,.4)}
+.soal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:.8rem}
+.soal-no{font-family:'Marcellus',serif;font-size:.85rem;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.soal-mark{font-size:.7rem;font-weight:800;letter-spacing:.16em;padding:.3rem .8rem;border-radius:99px;display:none}
+.soal-card.benar{border-color:rgba(124,196,154,.55)}
+.soal-card.salah{border-color:rgba(217,139,126,.55)}
+.soal-card.benar .soal-mark{display:inline-block;background:rgba(124,196,154,.14);color:var(--ok)}
+.soal-card.salah .soal-mark{display:inline-block;background:rgba(217,139,126,.14);color:var(--bad)}
+.soal-q{font-weight:600;color:var(--ivory);margin-bottom:1.1rem;font-size:1.02rem}
+.opts{display:grid;gap:.6rem}
+.opt{display:flex;gap:.9rem;align-items:flex-start;border:1px solid var(--hair-soft);padding:.8rem 1rem;cursor:pointer;transition:border-color .25s,background .25s;position:relative}
+.opt:hover{border-color:var(--gold);background:rgba(201,162,75,.05)}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt-letter{flex:none;width:28px;height:28px;border:1px solid var(--hair);display:grid;place-items:center;font-family:'Marcellus',serif;font-size:.85rem;color:var(--gold2);transition:background .25s,color .25s}
+.opt-text{color:#c9d4cd;font-size:.96rem;padding-top:.1rem}
+.opt.terpilih{border-color:var(--gold);background:rgba(201,162,75,.09)}
+.opt.terpilih .opt-letter{background:var(--gold);color:#0a1512}
+.opt.benar-opt{border-color:var(--ok);background:rgba(124,196,154,.10)}
+.opt.salah-opt{border-color:var(--bad);background:rgba(217,139,126,.08)}
+.feedback{margin-top:1rem;display:none;border-top:1px dashed var(--hair-soft);padding-top:1rem;font-size:.93rem}
+.feedback.tampil{display:block}
+.feedback .fb-line{margin-bottom:.5rem;color:#c9d4cd}
+.feedback .fb-line b.ok{color:var(--ok)}
+.feedback .fb-line b.bad{color:var(--bad)}
+.toggle-bahas{background:none;border:1px solid var(--hair);color:var(--gold2);font-size:.68rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;padding:.5rem 1rem;cursor:pointer;transition:background .3s;margin-bottom:.7rem}
+.toggle-bahas:hover{background:rgba(201,162,75,.1)}
+.bahasan{color:#a8b8ae;border-left:2px solid var(--gold);padding-left:1rem;display:none}
+.bahasan.tampil{display:block}
+.uji-aksi{text-align:center;margin:2.4rem 0 0}
+
+/* HASIL */
+.hasil{border:1px solid var(--gold);background:radial-gradient(600px 300px at 50% 0%,rgba(201,162,75,.12),transparent),var(--panel2);padding:2.6rem 2rem;text-align:center;margin-bottom:2.2rem;display:none}
+.hasil.tampil{display:block;animation:muncul .7s var(--ease)}
+@keyframes muncul{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hasil .h-label{font-size:.68rem;font-weight:800;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-bottom:.8rem}
+.hasil .skor{font-family:'Marcellus',serif;font-size:clamp(3.4rem,8vw,5rem);color:var(--gold2);line-height:1}
+.hasil .skor small{font-size:1.4rem;color:var(--muted)}
+.hasil .status{display:inline-block;margin:1rem 0 .4rem;padding:.55rem 1.5rem;font-size:.74rem;font-weight:800;letter-spacing:.28em;text-transform:uppercase;border:1px solid}
+.hasil .status.lulus{color:var(--ok);border-color:rgba(124,196,154,.5);background:rgba(124,196,154,.08)}
+.hasil .status.gagal{color:var(--bad);border-color:rgba(217,139,126,.5);background:rgba(217,139,126,.08)}
+.hasil .h-info{color:var(--muted);font-size:.9rem;margin-top:.6rem}
+
+/* FOOTER */
+footer{background:#060f0c;border-top:1px solid var(--hair-soft);padding:3.4rem 0 2rem}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:2.4rem;margin-bottom:2.4rem}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:540px){.foot-grid{grid-template-columns:1fr}}
+.f-brand{display:flex;align-items:center;gap:.7rem;font-family:'Marcellus',serif;letter-spacing:.2em;font-size:.78rem;color:var(--gold2);margin-bottom:1rem}
+.foot-grid h4{font-size:.68rem;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem}
+.foot-grid p,.foot-grid li{font-size:.88rem;color:var(--muted)}
+.foot-grid ul{list-style:none}
+.foot-grid li{margin-bottom:.55rem}
+.foot-grid a{transition:color .3s}
+.foot-grid a:hover{color:var(--gold2)}
+.foot-bottom{border-top:1px solid var(--hair-soft);padding-top:1.4rem;text-align:center;font-size:.75rem;color:var(--muted);letter-spacing:.08em}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  section.blok{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<div id="progress" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
+
+<!-- HEADER -->
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 40 40" fill="none" stroke="#C9A24B" stroke-width="1.4"><rect x="11" y="11" width="18" height="18"/><rect x="11" y="11" width="18" height="18" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="4.5"/></svg>
+      HES INTERNASIONAL
+    </a>
+    <nav aria-label="Navigasi buku">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#daftarisi">Daftar Bab</a>
+      <a href="index.html#penulis">Penulis</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO BAB -->
+<section class="hero-bab">
+  <div class="pattern" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="crumb"><a href="index.html">Beranda</a><span class="sep">✦</span><a href="index.html#daftarisi">Daftar Bab</a><span class="sep">✦</span><span>Bab 1</span></p>
+    <p class="bab-label">Bab 1</p>
+    <h1>Konsep Dasar Hukum Ekonomi Syariah</h1>
+    <p class="desc">Pengertian, ruang lingkup, sumber hukum, asas-asas, serta kedudukan hukum ekonomi syariah dalam tata hukum nasional dan internasional — fondasi bagi seluruh kajian muamalah global pada bab-bab berikutnya.</p>
+    <div class="btn-row">
+      <a class="btn btn-line" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Beranda</a>
+      <a class="btn btn-gold" href="#uji-formatif"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg> Uji Formatif Bab 1</a>
+      <a class="btn btn-line" href="2.html">Bab Selanjutnya <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- MATERI -->
+<main class="content">
+  <div class="wrap">
+    <div class="bab-meta">
+      <span class="meta-chip">Pertemuan <b>Ke-1</b></span>
+      <span class="meta-chip">Capaian: <b>Memahami fondasi hukum ekonomi syariah</b></span>
+      <span class="meta-chip">Evaluasi: <b>Uji Formatif 10 Soal</b></span>
+    </div>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">A.</span> Pengertian Hukum Ekonomi Syariah</h2>
+      <p>Secara etimologis, kata <strong>“syariah”</strong> berarti jalan menuju sumber air — metafora tentang jalan lurus yang menuntun manusia kepada keselamatan. Dalam terminologi hukum Islam, syariah adalah ketentuan Allah yang mengatur hubungan manusia dengan Tuhan, sesama manusia, dan alam semesta. Adapun kata <strong>“ekonomi”</strong> merujuk pada pengelolaan harta dan pemenuhan kebutuhan hidup manusia.</p>
+      <p><strong>Hukum ekonomi syariah</strong> adalah seperangkat norma dan aturan yang bersumber dari ajaran Islam, yang mengatur seluruh kegiatan ekonomi — produksi, distribusi, konsumsi, pembiayaan, investasi, hingga penyelesaian sengketa — agar berjalan sesuai prinsip halal, adil, dan bebas dari praktik yang diharamkan.</p>
+      <div class="kotak-def">
+        <span class="label">Rumusan Istilah</span>
+        <p>Hukum ekonomi syariah adalah himpunan norma yang bersumber dari Al-Qur'an, hadis, dan ijtihad ulama yang mengatur perbuatan muamalah manusia dalam kehidupan ekonomi, baik pada level nasional maupun internasional.</p>
+      </div>
+      <p>Perlu dibedakan dua istilah yang sering dipertukarkan: <strong>ekonomi syariah</strong> (ilmu tentang perilaku dan sistem ekonomi Islam) dan <strong>hukum ekonomi syariah</strong> (norma dan aturan yang mengikat perilaku ekonomi tersebut). Ilmu ekonomi menjawab <em>“bagaimana ekonomi berjalan”</em>, sedangkan hukum menjawab <em>“bagaimana seharusnya ekonomi berjalan menurut syariah”</em>.</p>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">B.</span> Ruang Lingkup Hukum Ekonomi Syariah</h2>
+      <p>Ruang lingkup hukum ekonomi syariah mencakup seluruh aspek muamalah maliyah (perdata kebendaan Islam), antara lain:</p>
+      <ul>
+        <li><strong>Akad dan transaksi</strong> — jual beli (murabahah), bagi hasil (mudharabah, musyarakah), sewa (ijarah), pesanan (salam, istishna'), dan jasa (wakalah, kafalah, rahn).</li>
+        <li><strong>Keuangan dan pembiayaan</strong> — perbankan syariah, pasar modal syariah, sukuk, dan lembaga keuangan mikro syariah.</li>
+        <li><strong>Perasuransian</strong> — takaful dan reasuransi syariah (retakaful).</li>
+        <li><strong>Keuangan sosial Islam</strong> — zakat, infak, sedekah, dan wakaf produktif.</li>
+        <li><strong>Industri halal</strong> — sertifikasi halal, pangan, kosmetik, farmasi, logistik, dan pariwisata halal.</li>
+        <li><strong>Sengketa ekonomi syariah</strong> — litigasi di pengadilan agama dan arbitrase syariah (tahkim), termasuk yang bersifat lintas negara.</li>
+      </ul>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">C.</span> Kedudukan dalam Tata Hukum Nasional dan Internasional</h2>
+      <h3 class="sub">1. Dalam Tata Hukum Nasional (Indonesia)</h3>
+      <p>Hukum ekonomi syariah memiliki posisi formal dalam sistem hukum Indonesia melalui beberapa tonggak penting:</p>
+      <div class="tabel-wrap">
+      <table>
+        <thead><tr><th>Instrumen</th><th>Kedudukan</th></tr></thead>
+        <tbody>
+          <tr><td>UU No. 3 Tahun 2006 (perubahan UU No. 7 Tahun 1989)</td><td>Peradilan Agama berwenang memeriksa dan memutus sengketa ekonomi syariah.</td></tr>
+          <tr><td>UU No. 21 Tahun 2008</td><td>Payung hukum perbankan syariah di Indonesia.</td></tr>
+          <tr><td>Kompilasi Hukum Ekonomi Syariah (KHES)</td><td>Ditetapkan melalui PERMA No. 2 Tahun 2008 sebagai pedoman hakim peradilan agama.</td></tr>
+          <tr><td>Fatwa DSN-MUI</td><td>Sumber substansi yang diadopsi ke dalam regulasi dan akad lembaga keuangan syariah.</td></tr>
+          <tr><td>UU Jaminan Produk Halal</td><td>Kepastian hukum sertifikasi dan label halal bagi produk yang beredar.</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <h3 class="sub">2. Dalam Tata Hukum Internasional</h3>
+      <p>Di tingkat global, hukum ekonomi syariah berkembang melalui <strong>standar dan pedoman internasional</strong> yang bersifat soft law namun sangat berpengaruh dalam praktik industri:</p>
+      <ul>
+        <li><strong>AAOIFI</strong> (Accounting and Auditing Organization for Islamic Financial Institutions) — penerbit standar syariah, akuntansi, dan tata kelola lembaga keuangan Islam.</li>
+        <li><strong>IFSB</strong> (Islamic Financial Services Board) — standar kehati-hatian (prudential) bagi industri jasa keuangan Islam.</li>
+        <li><strong>Islamic Fiqh Academy (OIC)</strong> — lembaga fatwa internasional yang menetapkan keputusan fikih kontemporer, termasuk terkait transaksi keuangan modern.</li>
+      </ul>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">D.</span> Sumber Hukum Ekonomi Syariah</h2>
+      <p>Sumber hukum ekonomi syariah terbagi menjadi dua kelompok besar:</p>
+      <h3 class="sub">1. Sumber Primer dan Sekunder (Syar'iyyah)</h3>
+      <ul>
+        <li><strong>Al-Qur'an</strong> — antara lain QS. Al-Baqarah: 275 tentang halalnya jual beli dan haramnya riba.</li>
+        <li><strong>Hadis</strong> — ketentuan Nabi ﷺ tentang larangan gharar, najasy, dan jual beli yang merugikan.</li>
+        <li><strong>Ijmak</strong> — kesepakatan ulama mujtahid pada suatu masa.</li>
+        <li><strong>Qiyas</strong> — analogi hukum atas kasus baru dengan kasus yang telah ada nashnya.</li>
+        <li><strong>Ijtihad pelengkap</strong> — istihsan, maslahah mursalah, sadd al-dzari'ah, dan 'urf (kebiasaan bisnis yang tidak bertentangan dengan syariah).</li>
+      </ul>
+      <h3 class="sub">2. Sumber Hukum Positif dan Standar Internasional</h3>
+      <ul>
+        <li>Peraturan perundang-undangan nasional (UU, PP, Peraturan OJK, Peraturan BI).</li>
+        <li>Fatwa DSN-MUI yang diadopsi menjadi regulasi.</li>
+        <li>Standar AAOIFI, pedoman IFSB, serta kontrak standar internasional (master agreements) pada transaksi lintas negara.</li>
+      </ul>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">E.</span> Asas dan Prinsip Dasar</h2>
+      <p>Berdiri di atas kaidah emas <span class="italic">“al-ashlu fil mu'amalah al-ibahah illa an yadulla dalilun 'ala tahrimiha”</span> — <strong>pada dasarnya segala bentuk muamalah adalah boleh, sampai ada dalil yang mengharamkannya</strong> — hukum ekonomi syariah mengembangkan asas-asas berikut:</p>
+      <ul>
+        <li><strong>Tauhid</strong> — seluruh aktivitas ekonomi merupakan amanah yang dipertanggungjawabkan kepada Allah.</li>
+        <li><strong>Keadilan ('adalah)</strong> — keseimbangan hak dan kewajiban para pihak; larangan mengambil keuntungan di atas kerugian orang lain.</li>
+        <li><strong>Maslahah</strong> — mewujudkan kemaslahatan umum dan menolak kerusakan (mafsadah).</li>
+        <li><strong>Kebebasan berkontrak</strong> — para pihak bebas merancang akad selama tidak melanggar larangan syariah.</li>
+        <li><strong>Kejujuran dan transparansi</strong> — larangan tadlis (penipuan) dan penyembunyian cacat objek transaksi.</li>
+        <li><strong>Larangan MAGHRIB-transaksi</strong>: <strong>maysir</strong> (spekulasi/perjudian), <strong>gharar</strong> (ketidakpastian), <strong>haram</strong> (objek terlarang), <strong>risywah</strong> (suap), <strong>riba</strong> (tambahan tanpa padanan), serta <strong>zhulm</strong> (kezaliman).</li>
+      </ul>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">F.</span> Subjek dan Objek Hukum Ekonomi Syariah</h2>
+      <p><strong>Subjek hukum</strong> meliputi: (1) orang perseorangan (natuurlijk persoon); (2) badan hukum — bank syariah, asuransi syariah, koperasi syariah, dan entitas bisnis lain; (3) lembaga negara dan otoritas pengawas; serta (4) organisasi internasional yang terlibat dalam tata kelola keuangan Islam.</p>
+      <p><strong>Objek hukum</strong> adalah harta (mal) dan manfaat yang halal, dapat diserahterimakan, jelas spesifikasi dan ukurannya, serta berada dalam kepemilikan atau kewenangan pihak yang bertransaksi. Objek yang haram, tidak jelas (gharar), atau tidak dapat diserahterimakan tidak sah menjadi objek akad.</p>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">G.</span> Karakteristik Hukum Ekonomi Syariah Internasional</h2>
+      <ul>
+        <li><strong>Universal</strong> — berlaku melintasi batas negara dan yurisdiksi melalui harmonisasi standar internasional.</li>
+        <li><strong>Etis dan berbasis nilai</strong> — tidak netral nilai; setiap transaksi diukur dengan halal-haram.</li>
+        <li><strong>Asset-backed & anti-spekulasi</strong> — transaksi harus ditopang sektor riil dan bebas maysir.</li>
+        <li><strong>Berbagi risiko (risk sharing)</strong> — keuntungan mengikuti risiko, bukan bunga tetap atas uang.</li>
+        <li><strong>Kepatuhan syariah berlapis</strong> — akad, fatwa, standar internasional, dan regulasi negara berjalan serentak.</li>
+      </ul>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">H.</span> Relevansi Mempelajari Konsep Dasar</h2>
+      <p>Memahami konsep dasar hukum ekonomi syariah adalah prasyarat memasuki kajian internasional pada bab-bab berikutnya: tanpa fondasi pengertian, sumber hukum, dan asas, mahasiswa akan kesulitan membaca struktur sukuk global, kontrak pembiayaan lintas negara, hingga mekanisme arbitrase syariah internasional. Bagi praktisi, fondasi ini menjadi kompas kepatuhan (sharia compliance) dalam setiap produk dan transaksi.</p>
+      <div class="poin-ujian">
+        <p class="p-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg> Poin Penting untuk Ujian</p>
+        <ol>
+          <li>Pahami perbedaan antara <strong>ekonomi syariah</strong> dan <strong>hukum ekonomi syariah</strong>.</li>
+          <li>Kuasai rumusan pengertian serta kedudukan kaidah <em>al-ashlu fil mu'amalah al-ibahah</em>.</li>
+          <li>Hafalkan instrumen hukum nasional: UU No. 3/2006, UU No. 21/2008, KHES (PERMA No. 2/2008), dan peran fatwa DSN-MUI.</li>
+          <li>Bedakan peran AAOIFI, IFSB, dan Islamic Fiqh Academy di tingkat internasional.</li>
+          <li>Petakan ruang lingkup muamalah maliyah beserta subjek dan objek hukumnya.</li>
+          <li>Siapkan contoh praktik larangan riba, gharar, dan maysir dalam transaksi modern.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- NAVIGASI BAWAH BAB -->
+    <div class="bab-nav">
+      <a class="nav-chip" href="index.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Kembali ke Beranda</a>
+      <a class="nav-chip" href="#uji-formatif"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg> Uji Formatif Bab 1</a>
+      <a class="nav-chip" href="2.html">Bab Selanjutnya <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</main>
+
+<!-- ================= UJI FORMATIF ================= -->
+<section class="uji" id="uji-formatif">
+  <div class="wrap">
+    <div class="uji-head">
+      <p class="s-kick">Evaluasi Pemahaman</p>
+      <h2>✍️ Uji Formatif Bab 1</h2>
+      <p>Kerjakan <strong>10 soal pilihan ganda</strong> berikut untuk mengukur pemahaman Anda atas Konsep Dasar Hukum Ekonomi Syariah. Nilai kelulusan minimal adalah <strong>70</strong>. Anda dapat mengulang ujian kapan saja.</p>
+    </div>
+
+    <div class="uji-panel">
+      <div class="uji-stat">
+        <span>Terjawab <b id="statTerjawab">0/10</b></span>
+        <span>Waktu <b id="statWaktu">00:00</b></span>
+        <span>KKM <b>70</b></span>
+      </div>
+      <div class="uji-meter" aria-hidden="true"><i id="meterFill"></i></div>
+    </div>
+
+    <div class="hasil" id="hasilUji" role="status" aria-live="polite">
+      <p class="h-label">Hasil Uji Formatif Anda</p>
+      <div class="skor"><span id="skorAkhir">0</span><small> /100</small></div>
+      <div class="status" id="statusLulus">—</div>
+      <p class="h-info" id="infoHasil"></p>
+    </div>
+
+    <form id="formUji" novalidate>
+      <div id="daftarSoal"></div>
+      <div class="uji-aksi">
+        <button type="submit" class="btn btn-gold" id="btnKumpul">Kumpulkan Jawaban <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg></button>
+        <button type="button" class="btn btn-line" id="btnUlang" style="display:none">Ulangi Uji Formatif <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 3-6.7M3 4v5h5"/></svg></button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="f-brand"><svg width="22" height="22" viewBox="0 0 40 40" fill="none" stroke="#C9A24B" stroke-width="1.4"><rect x="11" y="11" width="18" height="18"/><rect x="11" y="11" width="18" height="18" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="4.5"/></svg> HES INTERNASIONAL</div>
+        <p>Hukum Ekonomi Syariah Internasional — buku daras untuk mahasiswa dan praktisi: teori, praktik, dan aplikasi muamalah di tingkat global.</p>
+      </div>
+      <div>
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="index.html#tentang">Tentang Buku</a></li>
+          <li><a href="index.html#daftarisi">Daftar Bab</a></li>
+          <li><a href="index.html#penulis">Penulis</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Buku</h4>
+        <ul>
+          <li><a href="#">Cetak</a></li>
+          <li><a href="#">E-Book</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontak</h4>
+        <ul>
+          <li><a href="mailto:hendrianto@iaincurup.ac.id">hendrianto@iaincurup.ac.id</a></li>
+          <li>Prodi Hukum Ekonomi Syariah</li>
+          <li>IAIN Curup</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">© <span id="tahun">2026</span> Dr. Hendrianto, M.A. — Hak cipta dilindungi.</div>
+  </div>
+</footer>
+
+<script>
+/* ═══════════════════ BASIS SOAL UJI FORMATIF BAB 1 ═══════════════════ */
+const SOAL = [
+  { q:"Secara etimologis, kata “syariah” bermakna …",
+    o:["Jalan menuju sumber air sebagai metafora jalan keselamatan","Aturan perdagangan para saudagar Quraisy","Hukum tertulis yang disusun pemerintah","Sistem perbankan pada masa klasik Islam"],
+    a:0,
+    b:"Kata “syariah” secara bahasa berarti jalan menuju sumber air; dalam terminologi agama bermakna jalan lurus ketentuan Allah yang menuntun manusia kepada keselamatan." },
+  { q:"Perbedaan utama antara ekonomi syariah dan hukum ekonomi syariah terletak pada …",
+    o:["Ekonomi syariah bersifat universal, hukum ekonomi syariah bersifat lokal","Ekonomi syariah membahas perilaku ekonomi, hukum ekonomi syariah membahas norma yang mengatur perilaku tersebut","Hukum ekonomi syariah hanya berlaku di negara Muslim","Keduanya identik dan tidak dapat dibedakan"],
+    a:1,
+    b:"Ilmu ekonomi syariah menjawab “bagaimana ekonomi berjalan”, sedangkan hukum ekonomi syariah menjawab “bagaimana seharusnya ekonomi berjalan menurut syariah” melalui norma yang mengikat." },
+  { q:"Kaidah “al-ashlu fil mu'amalah al-ibahah illa an yadulla dalilun 'ala tahrimiha” mengandung makna …",
+    o:["Semua transaksi harus mendapat izin ulama terlebih dahulu","Pada dasarnya muamalah boleh sampai ada dalil yang mengharamkannya","Muamalah hanya boleh dilakukan antarsesama Muslim","Seluruh bentuk jual beli hukumnya wajib"],
+    a:1,
+    b:"Kaidah ini adalah fondasi kebebasan berkontrak dalam fiqh muamalah: hukum asal transaksi adalah mubah/boleh, selama tidak ada dalil yang melarangnya." },
+  { q:"Peradilan Agama diberi kewenangan menyelesaikan sengketa ekonomi syariah berdasarkan …",
+    o:["UU No. 21 Tahun 2008","UU No. 3 Tahun 2006","PERMA No. 2 Tahun 2008","UU Jaminan Produk Halal"],
+    a:1,
+    b:"UU No. 3 Tahun 2006 tentang Peradilan Agama memperluas kewenangan pengadilan agama, termasuk memeriksa dan memutus sengketa ekonomi syariah." },
+  { q:"Kompilasi Hukum Ekonomi Syariah (KHES) ditetapkan melalui …",
+    o:["Fatwa DSN-MUI","Standar AAOIFI","PERMA No. 2 Tahun 2008","Keputusan IFSB"],
+    a:2,
+    b:"KHES ditetapkan melalui Peraturan Mahkamah Agung (PERMA) No. 2 Tahun 2008 sebagai pedoman hakim peradilan agama dalam memutus perkara ekonomi syariah." },
+  { q:"Lembaga yang menerbitkan fatwa sebagai substansi hukum kegiatan usaha syariah di Indonesia adalah …",
+    o:["Otoritas Jasa Keuangan (OJK)","Bank Indonesia (BI)","Dewan Syariah Nasional – MUI (DSN-MUI)","Islamic Fiqh Academy"],
+    a:2,
+    b:"DSN-MUI menerbitkan fatwa yang kemudian diadopsi ke dalam regulasi dan menjadi dasar akad produk lembaga keuangan syariah di Indonesia." },
+  { q:"Standar syariah internasional bagi lembaga keuangan Islam diterbitkan oleh …",
+    o:["IFSB","AAOIFI","WTO","Bank Dunia"],
+    a:1,
+    b:"AAOIFI (Accounting and Auditing Organization for Islamic Financial Institutions) menerbitkan standar syariah, akuntansi, dan tata kelola bagi industri keuangan Islam global." },
+  { q:"Berikut ini yang termasuk unsur yang dilarang dalam transaksi syariah adalah …",
+    o:["Riba, gharar, dan maysir","Jual beli, sewa, dan bagi hasil","Akad, ijab, dan kabul","Sertifikasi, audit, dan laporan keuangan"],
+    a:0,
+    b:"Transaksi syariah harus bebas dari riba (tambahan tanpa padanan), gharar (ketidakpastian), dan maysir (spekulasi/perjudian)." },
+  { q:"Yang termasuk ruang lingkup hukum ekonomi syariah adalah …",
+    o:["Hukum waris dan hukum keluarga semata","Hukum pidana Islam (jinayah)","Akad pembiayaan, takaful, sukuk, zakat-wakaf, dan industri halal","Hukum tata negara Islam saja"],
+    a:2,
+    b:"Ruang lingkupnya adalah muamalah maliyah: akad, keuangan dan pembiayaan syariah, takaful, keuangan sosial Islam, industri halal, hingga sengketa ekonomi syariah." },
+  { q:"Syarat objek (mal) yang sah dalam akad syariah adalah …",
+    o:["Mahal harganya dan langka di pasaran","Halal, jelas, dapat diserahterimakan, dan berada dalam kewenangan pihak bertransaksi","Berupa uang asing agar bernilai internasional","Telah diasuransikan terlebih dahulu"],
+    a:1,
+    b:"Objek akad harus halal, jelas spesifikasi dan ukurannya (tidak gharar), dapat diserahterimakan, serta berada dalam kepemilikan atau kewenangan pihak yang bertransaksi." }
+];
+
+/* ═══════════════════ MESIN UJI FORMATIF ═══════════════════ */
+const state = { jawaban:Array(SOAL.length).fill(null), submitted:false, detik:0, timer:null };
+const HURUF = ["A","B","C","D","E"];
+const $ = id => document.getElementById(id);
+const fmt = s => String(Math.floor(s/60)).padStart(2,"0") + ":" + String(s%60).padStart(2,"0");
+
+function renderSoal(){
+  $("daftarSoal").innerHTML = SOAL.map((s,i)=>`
+    <fieldset class="soal-card" id="card-${i}" data-i="${i}">
+      <div class="soal-head">
+        <span class="soal-no">Soal ${i+1} dari ${SOAL.length}</span>
+        <span class="soal-mark" id="mark-${i}"></span>
+      </div>
+      <p class="soal-q">${s.q}</p>
+      <div class="opts" role="radiogroup" aria-label="Pilihan jawaban soal ${i+1}">
+        ${s.o.map((o,j)=>`
+          <label class="opt" id="opt-${i}-${j}">
+            <input type="radio" name="soal-${i}" value="${j}" ${state.jawaban[i]===j?"checked":""}>
+            <span class="opt-letter">${HURUF[j]}</span>
+            <span class="opt-text">${o}</span>
+          </label>`).join("")}
+      </div>
+      <div class="feedback" id="fb-${i}">
+        <p class="fb-line" id="fbl-${i}"></p>
+        <button type="button" class="toggle-bahas" data-bahas="${i}">▸ Lihat Pembahasan</button>
+        <div class="bahasan" id="bahas-${i}">${s.b}</div>
+      </div>
+    </fieldset>`).join("");
+  updateProgres();
+}
+
+function updateProgres(){
+  const n = state.jawaban.filter(v=>v!==null).length;
+  $("statTerjawab").textContent = `${n}/${SOAL.length}`;
+  $("meterFill").style.width = (n/SOAL.length*100) + "%";
+}
+
+/* Memilih jawaban */
+$("formUji").addEventListener("change", e=>{
+  if(!e.target.matches('input[type="radio"]')) return;
+  const i = +e.target.name.split("-")[1];
+  state.jawaban[i] = +e.target.value;
+  $("card-"+i).classList.add("terjawab");
+  SOAL[i].o.forEach((_,j)=> $("opt-"+i+"-"+j).classList.toggle("terpilih", j===state.jawaban[i]));
+  if(state.submitted) nilaiSatu(i); // boleh diperbaiki setelah dikumpul → nilai diperbarui
+  updateProgres();
+});
+
+/* Toggle pembahasan */
+$("formUji").addEventListener("click", e=>{
+  const btn = e.target.closest(".toggle-bahas");
+  if(!btn) return;
+  const i = +btn.dataset.bahas, el = $("bahas-"+i);
+  el.classList.toggle("tampil");
+  btn.textContent = el.classList.contains("tampil") ? "▾ Tutup Pembahasan" : "▸ Lihat Pembahasan";
+});
+
+function nilaiSatu(i){
+  const card = $("card-"+i), benar = state.jawaban[i]===SOAL[i].a;
+  card.classList.toggle("benar", benar);
+  card.classList.toggle("salah", !benar);
+  $("mark-"+i).textContent = benar ? "✔ BENAR" : "✘ KELIRU";
+  SOAL[i].o.forEach((_,j)=>{
+    const el = $("opt-"+i+"-"+j);
+    el.classList.remove("benar-opt","salah-opt");
+    if(j===SOAL[i].a) el.classList.add("benar-opt");
+    else if(j===state.jawaban[i]) el.classList.add("salah-opt");
+  });
+  const fb = $("fb-"+i);
+  fb.classList.add("tampil");
+  $("fbl-"+i).innerHTML = benar
+    ? `<b class="ok">Jawaban Anda benar.</b> Kunci: <strong>${HURUF[SOAL[i].a]}. ${SOAL[i].o[SOAL[i].a]}</strong>`
+    : `<b class="bad">Jawaban Anda keliru.</b> Kunci jawaban: <strong>${HURUF[SOAL[i].a]}. ${SOAL[i].o[SOAL[i].a]}</strong>`;
+}
+
+function hitungSkor(){
+  return SOAL.reduce((n,s,i)=> n + (state.jawaban[i]===s.a ? 1 : 0), 0);
+}
+
+function tampilkanHasil(){
+  const benar = hitungSkor(), skor = benar*10, lulus = skor>=70;
+  $("skorAkhir").textContent = skor;
+  const st = $("statusLulus");
+  st.textContent = lulus ? "LULUS ✦ SEMPURNA" : "BELUM LULUS";
+  st.className = "status " + (lulus ? "lulus" : "gagal");
+  $("infoHasil").textContent =
+    `Benar ${benar} dari ${SOAL.length} soal · Waktu ${fmt(state.detik)} · ` +
+    (lulus ? "Pertahankan pemahaman Anda dan lanjutkan ke Bab 2." : "Pelajari kembali materi Bab 1, lalu ulangi uji formatif hingga mencapai nilai 70.");
+  $("hasilUji").classList.add("tampil");
+  $("btnKumpul").style.display = "none";
+  $("btnUlang").style.display = "inline-flex";
+  $("hasilUji").scrollIntoView({behavior:"smooth", block:"center"});
+}
+
+$("formUji").addEventListener("submit", e=>{
+  e.preventDefault();
+  const kosong = state.jawaban.filter(v=>v===null).length;
+  if(kosong>0 && !confirm(`Masih ada ${kosong} soal belum dijawab dan akan dianggap keliru. Tetap kumpulkan?`)) return;
+  state.submitted = true;
+  clearInterval(state.timer);
+  SOAL.forEach((_,i)=> nilaiSatu(i));
+  tampilkanHasil();
+});
+
+$("btnUlang").addEventListener("click", ()=>{
+  state.jawaban = Array(SOAL.length).fill(null);
+  state.submitted = false; state.detik = 0;
+  $("hasilUji").classList.remove("tampil");
+  $("btnKumpul").style.display = "inline-flex";
+  $("btnUlang").style.display = "none";
+  $("statWaktu").textContent = "00:00";
+  renderSoal();
+  mulaiTimer();
+  document.querySelector(".uji-panel").scrollIntoView({behavior:"smooth", block:"center"});
+});
+
+function mulaiTimer(){
+  clearInterval(state.timer);
+  state.timer = setInterval(()=>{
+    state.detik++;
+    $("statWaktu").textContent = fmt(state.detik);
+  },1000);
+}
+
+/* ═══════════════════ EFEK HALAMAN ═══════════════════ */
+const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* Reveal per blok */
+const io = new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }
+}),{threshold:.08});
+document.querySelectorAll("section.blok").forEach(el=>io.observe(el));
+
+/* Garis kemajuan baca */
+addEventListener("scroll", ()=>requestAnimationFrame(()=>{
+  const h = document.documentElement.scrollHeight - innerHeight;
+  $("progress").style.width = (h>0 ? scrollY/h*100 : 0) + "%";
+}), {passive:true});
+
+/* Mulai */
+renderSoal();
+mulaiTimer();
+$("tahun").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

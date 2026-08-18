@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bab 4 — Akad-Akad dalam Ekonomi Syariah | Hukum Ekonomi Syariah Internasional</title>
+<meta name="description" content="Bab 4: Anatomi akad syariah — rukun dan syarat, klasifikasi, akad komersial (murabahah, salam, istishna', ijarah, musyarakah, mudharabah), akad jasa dan jaminan, akad tabarru', hingga multi-akad modern.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Manrope:wght@400;500;600;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#081310; --bg2:#0B1B16; --panel:#0E211B; --panel2:#122A22;
+  --ivory:#F1EADA; --muted:#93A99C; --gold:#C9A24B; --gold2:#E7CE8C;
+  --hair:rgba(201,162,75,.26); --hair-soft:rgba(201,162,75,.14);
+  --ease:cubic-bezier(.22,.75,.25,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{background:var(--bg);color:var(--ivory);font-family:'Manrope',sans-serif;line-height:1.8;overflow-x:hidden}
+::selection{background:var(--gold);color:#0a1512}
+::-webkit-scrollbar{width:10px}
+::-webkit-scrollbar-track{background:#08120f}
+::-webkit-scrollbar-thumb{background:#1d3a30;border-radius:8px}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{width:min(880px,92vw);margin-inline:auto}
+.g{color:var(--gold)}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));z-index:90}
+.noise{position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E")}
+
+header{position:sticky;top:0;z-index:80;background:rgba(8,19,16,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--hair-soft)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0}
+.brand{display:flex;align-items:center;gap:.7rem;font-family:'Marcellus',serif;letter-spacing:.2em;font-size:.78rem;color:var(--gold2);white-space:nowrap}
+.brand svg{width:24px;height:24px;flex:none}
+nav{display:flex;gap:1.6rem;font-size:.68rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+nav a:hover{color:var(--gold2)}
+@media (max-width:720px){nav{display:none}}
+
+.hero-bab{position:relative;padding:4.5rem 0 3.5rem;background:linear-gradient(180deg,var(--bg2),var(--bg));border-bottom:1px solid var(--hair-soft);overflow:hidden}
+.hero-bab .pattern{position:absolute;inset:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cg fill='none' stroke='%23C9A24B' stroke-opacity='0.14'%3E%3Crect x='40' y='40' width='60' height='60'/%3E%3Crect x='40' y='40' width='60' height='60' transform='rotate(45 70 70)'/%3E%3Ccircle cx='70' cy='70' r='14'/%3E%3C/g%3E%3C/svg%3E");mask-image:radial-gradient(ellipse at 50% 0%,#000,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 50% 0%,#000,transparent 75%)}
+.crumb{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-bottom:1.6rem;display:flex;flex-wrap:wrap;gap:.6rem}
+.crumb a:hover{color:var(--gold2)}
+.crumb .sep{color:var(--gold)}
+.bab-label{display:inline-flex;align-items:center;gap:.9rem;font-size:.72rem;font-weight:800;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-bottom:1.1rem}
+.bab-label::before,.bab-label::after{content:'';width:38px;height:1px;background:var(--gold)}
+.hero-bab h1{font-family:'Marcellus',serif;font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.18;margin-bottom:1rem}
+.hero-bab .desc{color:var(--muted);max-width:64ch;font-size:1.02rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2.2rem}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.85rem 1.5rem;font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;transition:transform .35s var(--ease),background .3s,color .3s,border-color .3s;cursor:pointer;border:none}
+.btn svg{width:14px;height:14px;transition:transform .35s var(--ease)}
+.btn:hover svg{transform:translateX(4px)}
+.btn-gold{background:var(--gold);color:#0a1512}
+.btn-gold:hover{background:var(--gold2);transform:translateY(-3px)}
+.btn-line{border:1px solid var(--hair);color:var(--gold2);background:transparent}
+.btn-line:hover{border-color:var(--gold);background:rgba(201,162,75,.08);transform:translateY(-3px)}
+
+.content{padding:4rem 0 2rem}
+.bab-meta{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:3rem}
+.meta-chip{border:1px solid var(--hair-soft);padding:.45rem .95rem;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.meta-chip b{color:var(--gold2)}
+section.blok{margin-bottom:3.6rem;opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+section.blok.in{opacity:1;transform:none}
+h2.judul-blok{font-family:'Marcellus',serif;font-size:clamp(1.3rem,2.6vw,1.7rem);display:flex;gap:1rem;align-items:baseline;margin-bottom:1.3rem;line-height:1.35}
+h2.judul-blok .huruf{color:var(--gold);font-size:1.9rem;flex:none}
+h3.sub{font-family:'Marcellus',serif;font-size:1.12rem;color:var(--gold2);margin:1.8rem 0 .7rem;font-weight:400}
+.content p{color:#c9d4cd;margin-bottom:1rem;font-size:1rem}
+.content p strong,.content li strong{color:var(--ivory)}
+.content ul,.content ol{margin:0 0 1.2rem 1.3rem;color:#c9d4cd}
+.content li{margin-bottom:.55rem}
+.content li::marker{color:var(--gold)}
+.kotak-def{border-left:2px solid var(--gold);background:var(--panel);padding:1.2rem 1.5rem;margin:1.4rem 0;font-size:.97rem}
+.kotak-def .label{font-size:.64rem;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:.5rem}
+.kotak-def p{margin:0;color:var(--ivory)}
+.ayat{font-family:'Amiri',serif;font-size:1.5rem;color:var(--gold2);text-align:center;line-height:2;margin:1.4rem 0 .4rem}
+.ayat-tr{font-family:'Cormorant Garamond',serif;font-style:italic;color:#c9d4cd;text-align:center;font-size:1.05rem;margin-bottom:1.2rem}
+table{width:100%;border-collapse:collapse;margin:1.4rem 0;font-size:.92rem}
+th{font-family:'Marcellus',serif;font-weight:400;text-align:left;color:var(--gold2);padding:.8rem .9rem;border-bottom:1px solid var(--gold);letter-spacing:.06em}
+td{padding:.8rem .9rem;border-bottom:1px solid var(--hair-soft);color:#c9d4cd;vertical-align:top}
+tr:hover td{background:rgba(201,162,75,.04)}
+.tabel-wrap{overflow-x:auto}
+.poin-ujian{border:1px solid var(--hair);background:linear-gradient(135deg,var(--panel),var(--panel2));padding:1.8rem 1.9rem;margin:3.4rem 0}
+.poin-ujian .p-title{display:flex;align-items:center;gap:.8rem;font-family:'Marcellus',serif;font-size:1.2rem;color:var(--gold2);margin-bottom:1.1rem}
+.poin-ujian svg{width:20px;height:20px;color:var(--gold)}
+.poin-ujian ol{margin-left:1.3rem;color:#c9d4cd}
+.poin-ujian li{margin-bottom:.5rem}
+.bab-nav{display:flex;flex-wrap:wrap;gap:.9rem;justify-content:space-between;padding:2rem 0 3.5rem;border-top:1px solid var(--hair-soft);margin-top:1rem}
+.nav-chip{display:flex;align-items:center;gap:.7rem;border:1px solid var(--hair);padding:.9rem 1.4rem;font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold2);transition:background .3s,transform .3s}
+.nav-chip:hover{background:rgba(201,162,75,.09);transform:translateY(-3px)}
+
+footer{background:#060f0c;border-top:1px solid var(--hair-soft);padding:3.4rem 0 2rem}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:2.4rem;margin-bottom:2.4rem}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:540px){.foot-grid{grid-template-columns:1fr}}
+.f-brand{display:flex;align-items:center;gap:.7rem;font-family:'Marcellus',serif;letter-spacing:.2em;font-size:.78rem;color:var(--gold2);margin-bottom:1rem}
+.foot-grid h4{font-size:.68rem;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem}
+.foot-grid p,.foot-grid li{font-size:.88rem;color:var(--muted)}
+.foot-grid ul{list-style:none}
+.foot-grid li{margin-bottom:.55rem}
+.foot-grid a:hover{color:var(--gold2)}
+.foot-bottom{border-top:1px solid var(--hair-soft);padding-top:1.4rem;text-align:center;font-size:.75rem;color:var(--muted);letter-spacing:.08em}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  section.blok{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<div id="progress" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 40 40" fill="none" stroke="#C9A24B" stroke-width="1.4"><rect x="11" y="11" width="18" height="18"/><rect x="11" y="11" width="18" height="18" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="4.5"/></svg>
+      HES INTERNASIONAL
+    </a>
+    <nav aria-label="Navigasi buku">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#daftarisi">Daftar Bab</a>
+      <a href="index.html#penulis">Penulis</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero-bab">
+  <div class="pattern" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="crumb"><a href="index.html">Beranda</a><span class="sep">✦</span><a href="index.html#daftarisi">Daftar Bab</a><span class="sep">✦</span><span>Bab 4</span></p>
+    <p class="bab-label">Bab 4</p>
+    <h1>Akad-Akad dalam Ekonomi Syariah</h1>
+    <p class="desc">Anatomi kontrak syariah: rukun dan syarat, klasifikasi, hingga penguasaan akad komersial — murabahah, salam, istishna', ijarah, musyarakah, mudharabah — serta akad jasa, jaminan, dan tabarru' dalam praktik modern.</p>
+    <div class="btn-row">
+      <a class="btn btn-line" href="3.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Bab Sebelumnya</a>
+      <a class="btn btn-gold" href="uji-formatif-4.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg> Uji Formatif Bab 4</a>
+      <a class="btn btn-line" href="5.html">Bab Selanjutnya <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<main class="content">
+  <div class="wrap">
+    <div class="bab-meta">
+      <span class="meta-chip">Pertemuan <b>Ke-4</b></span>
+      <span class="meta-chip">Capaian: <b>Menguasai anatomi &amp; jenis akad syariah</b></span>
+      <span class="meta-chip">Evaluasi: <b>Uji Formatif Bab 4</b></span>
+    </div>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">A.</span> Pengertian, Dasar Hukum, dan Rukun Akad</h2>
+      <div class="kotak-def">
+        <span class="label">Definisi Akad</span>
+        <p>Akad secara bahasa berarti ikatan atau simpulan. Dalam istilah fiqh muamalah: pertautan antara ijab dan kabul yang dibenarkan syariah dan menimbulkan akibat hukum terhadap objeknya — lahirnya hak, berpindahnya kepemilikan, atau timbulnya kewajiban.</p>
+      </div>
+      <div class="ayat">يَا أَيُّهَا الَّذِينَ آمَنُوا أَوْفُوا بِالْعُقُودِ</div>
+      <p class="ayat-tr">“Wahai orang-orang yang beriman, penuhilah akad-akad itu.” (QS. Al-Maidah: 1)</p>
+      <p>Ayat ini menjadi landasan utama <strong>kekuatan mengikat akad (binding force of contract)</strong> dalam hukum ekonomi syariah: setiap akad yang sah wajib dipenuhi, dan pengkhianatan atasnya adalah kezaliman.</p>
+      <h3 class="sub">Rukun Akad dan Syaratnya</h3>
+      <ul>
+        <li><strong>Aqidani (dua pihak yang berakad)</strong> — syaratnya: cakap hukum (baligh, berakal, mampu mengelola harta/rushd), atas kehendak sendiri tanpa paksaan.</li>
+        <li><strong>Ma'qud 'alaih (objek akad)</strong> — syaratnya: ada atau dapat diadakan, halal, jelas spesifikasi dan ukurannya, dapat diserahterimakan, milik atau berada dalam kewenangan pihak yang berakad.</li>
+        <li><strong>Sighat (ijab dan kabul)</strong> — syaratnya: berkesesuaian antara ijab dan kabul, dilakukan dalam satu majelis, dan tidak diselingi pernyataan yang membatalkan.</li>
+      </ul>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">B.</span> Keabsahan dan Klasifikasi Akad</h2>
+      <p>Berdasarkan keabsahannya, akad terbagi menjadi <strong>sahih</strong> (memenuhi seluruh rukun dan syarat), <strong>fasid</strong> (cacat pada sebagian syarat, misalnya harga belum jelas), dan <strong>batil</strong> (cacat pada rukun atau objeknya, misalnya memperdagangkan barang haram).</p>
+      <p>Adapun klasifikasi akad yang paling penting dikuasai:</p>
+      <div class="tabel-wrap">
+      <table>
+        <thead><tr><th>Pembedaan</th><th>Jenis</th><th>Keterangan &amp; Contoh</th></tr></thead>
+        <tbody>
+          <tr><td>Tujuan utama</td><td><strong>Mu'awadhah</strong> vs <strong>Tabarru'</strong></td><td>Mu'awadhah mencari pertukaran manfaat ekonomi (jual beli, ijarah); tabarru' adalah kebajikan tanpa imbalan (qard, hibah, wakaf).</td></tr>
+          <tr><td>Daya ikat</td><td><strong>Lazim</strong> vs <strong>Jaiz</strong></td><td>Lazim mengikat kedua pihak dan tidak dapat dibatalkan sepihak (jual beli, ijarah); jaiz dapat dibatalkan (wakalah, sebagian syirkah sebelum berjalan).</td></tr>
+          <tr><td>Waktu serah terima</td><td><strong>Tunai (naqdan)</strong> vs <strong>Tangguh (muajjal)</strong></td><td>Tunai: objek dan harga diserahterimakan seketika; tangguh: salah satunya ditangguhkan (salam, murabahah cicilan).</td></tr>
+          <tr><td>Nomenklatur</td><td><strong>Musamma</strong> vs <strong>Ghairu musamma</strong></td><td>Musamma telah dikenal nama dan hukumnya dalam fiqh; ghairu musamma berkembang dari kebutuhan praktik selama tidak melanggar larangan.</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">C.</span> Akad Komersial (Mu'awadhah)</h2>
+      <h3 class="sub">1. Murabahah — Jual Beli dengan Margin</h3>
+      <p>Penjualan barang sebesar harga perolehan ditambah <strong>margin yang disepakati dan diungkapkan secara transparan</strong>. Bank syariah membeli barang yang dibutuhkan nasabah, lalu menjualnya kepada nasabah dengan margin, pembayarannya dapat dicicil. Ini adalah akad pembiayaan paling dominan di perbankan syariah dunia.</p>
+      <h3 class="sub">2. Salam — Pesan dengan Pembayaran di Muka</h3>
+      <p>Pembelian barang yang <strong>diserahkan kemudian</strong> dengan pembayaran <strong>lunas di muka</strong>. Syaratnya: spesifikasi, jumlah, dan waktu penyerahan harus jelas. Salam populer untuk pembiayaan pertanian: bank membayar hasil panen di muka, petani menyerahkan hasil pada musim panen.</p>
+      <h3 class="sub">3. Istishna' — Pesanan Produksi</h3>
+      <p>Akad pemesanan barang yang <strong>harus diproduksi/dibangun terlebih dahulu</strong> dengan kriteria tertentu; harga dan cara pembayaran disepakati. Berbeda dengan salam, istishna' tidak mensyaratkan pembayaran lunas di muka. Aplikasinya: pembiayaan konstruksi, manufaktur, dan pembuatan mesin.</p>
+      <h3 class="sub">4. Ijarah — Sewa-Menyewa Manfaat</h3>
+      <p>Pemindahan <strong>hak guna (manfaat)</strong> atas barang atau jasa dengan upah (ujrah), tanpa perpindahan kepemilikan. Variannya, <strong>ijarah muntahiya bittamlik (IMBT)</strong>, berakhir dengan pemindahan kepemilikan kepada penyewa — banyak dipakai untuk pembiayaan kendaraan dan mesin.</p>
+      <h3 class="sub">5. Musyarakah — Kongsi Modal</h3>
+      <p>Kerja sama dua pihak atau lebih yang masing-masing menyetor modal; <strong>keuntungan dibagi sesuai kesepakatan, kerugian dibagi proporsional menurut porsi modal</strong>. Variannya, <strong>musyarakah mutanaqisah</strong> (kongsi menurun): porsi salah satu pihak berkurang bertahap karena dibeli pihak lain — lazim pada pembiayaan kepemilikan rumah.</p>
+      <h3 class="sub">6. Mudharabah — Kongsi Modal dan Kerja</h3>
+      <p>Seluruh modal (100%) dari <strong>shahibul mal</strong> dan pengelolaan oleh <strong>mudharib</strong>. Keuntungan dibagi sesuai nisbah yang disepakati. Jika terjadi kerugian bukan karena kelalaian mudharib: <strong>kerugian finansial ditanggung pemilik modal, mudharib menanggung kerugian tenaganya</strong>. Jenisnya: <strong>mutlaqah</strong> (bebas tanpa pembatasan) dan <strong>muqayyadah</strong> (dengan pembatasan bidang/waktu/tempat).</p>
+      <div class="tabel-wrap">
+      <table>
+        <thead><tr><th>Akad</th><th>Sifat</th><th>Mekanisme Keuntungan</th><th>Penanggung Risiko Rugi</th></tr></thead>
+        <tbody>
+          <tr><td>Murabahah</td><td>Jual beli</td><td>Margin tetap yang disepakati</td><td>Penjual hingga serah terima</td></tr>
+          <tr><td>Ijarah</td><td>Sewa</td><td>Ujrah (upah sewa)</td><td>Pemilik barang atas kerusakan non-wanprestasi</td></tr>
+          <tr><td>Musyarakah</td><td>Kongsi modal</td><td>Nisbah kesepakatan</td><td>Semua pihak, proporsional modal</td></tr>
+          <tr><td>Mudharabah</td><td>Kongsi modal–kerja</td><td>Nisbah kesepakatan</td><td>Pemilik modal (finansial), mudharib (tenaga)</td></tr>
+          <tr><td>Salam / Istishna'</td><td>Pesanan</td><td>Harga pesanan</td><td>Produsen/penjual atas kegagalan serah terima</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">D.</span> Akad Jasa, Penjaminan, dan Titipan</h2>
+      <ul>
+        <li><strong>Wakalah</strong> — pelimpahan kekuasaan/representasi: satu pihak mewakilkan urusan kepada pihak lain. Aplikasi: transfer dana, L/C impor, agen asuransi syariah.</li>
+        <li><strong>Kafalah</strong> — jaminan/tanggungan atas kewajiban pihak lain. Aplikasi: bank guarantee, penjaminan pembiayaan.</li>
+        <li><strong>Hawalah</strong> — pengalihan utang dari satu pihak kepada pihak lain yang menanggungnya. Aplikasi: anjak piutang (factoring) syariah, supply chain financing.</li>
+        <li><strong>Rahn</strong> — menjadikan barang sebagai jaminan utang. Aplikasi: gadai syariah (gadai emas), jaminan pembiayaan.</li>
+        <li><strong>Wadi'ah</strong> — titipan: <em>yad amanah</em> (barang titipan tidak boleh dimanfaatkan) dan <em>yad dhamanah</em> (boleh dimanfaatkan, penitip mendapat bonus sukarela). Aplikasi: giro dan tabungan syariah.</li>
+      </ul>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">E.</span> Akad Tabarru' (Kebajikan Sosial)</h2>
+      <p>Akad tabarru' bertujuan <strong>tolong-menolong, bukan mencari keuntungan</strong>: <strong>qard</strong> (pinjaman kebajikan tanpa imbalan), <strong>hibah</strong> (pemberian), <strong>sedekah/wakaf</strong>, dan dalam dimensi penjaminan — kafalah. Prinsip penting: <strong>akad tabarru' tidak boleh digunakan untuk mencari laba</strong>, dan pemberian kelebihan pada pelunasan qard hanya boleh jika tidak diperjanjikan di muka.</p>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">F.</span> Multi-Akad dan Kepatuhan Syariah Produk Modern</h2>
+      <p>Produk keuangan syariah modern umumnya merupakan <strong>gabungan beberapa akad (multi-akad/hybrid contracts)</strong>. Contoh:</p>
+      <ul>
+        <li><strong>Murabahah + wakalah</strong>: nasabah membeli sendiri barang sebagai wakil bank, lalu bank menjualnya kembali secara murabahah.</li>
+        <li><strong>IMBT</strong>: ijarah yang diakhiri janji (wa'ad) pemindahan kepemilikan.</li>
+        <li><strong>MMQ (musyarakah mutanaqisah)</strong>: musyarakah + jual beli bertahap + ijarah atas porsi yang belum terbeli.</li>
+      </ul>
+      <p>Syarat keabsahan multi-akad: tidak mengandung riba, gharar, dan maysir; akad-akad yang digabungkan tidak saling bertentangan; serta tidak menjadi <em>hilah</em> (rekayasa) untuk menghalalkan yang haram. Di sinilah peran <strong>fatwa DSN-MUI</strong> dan <strong>standar AAOIFI</strong> menjadi rujukan tata kelola akad — topik yang akan diperdalam pada Bab 6.</p>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">G.</span> Khiyar, Wanprestasi, dan Berakhirnya Akad</h2>
+      <p><strong>Khiyar</strong> adalah hak memilih untuk meneruskan atau membatalkan akad: <em>khiyar majlis</em> (selama masih di tempat akad), <em>khiyar syarat</em> (jangka waktu tertentu), <em>khiyar 'aib</em> (karena cacat objek), dan <em>khiyar ru'yah</em> (setelah melihat barang). Khiyar melindungi para pihak dari keputusan tergesa dan penipuan.</p>
+      <p>Akad berakhir karena: pemenuhan prestasi, berakhirnya jangka waktu, pembatalan (fasakh) akibat cacat, <strong>iqalah</strong> (pembatalan atas kesepakatan bersama), atau wanprestasi. Atas wanprestasi dikenal <strong>ta'widh</strong> (ganti rugi nyata yang diderita) dan <strong>ta'zir/denda</strong> yang dananya — menurut fatwa DSN-MUI — disalurkan untuk dana sosial, bukan pendapatan lembaga, agar tidak menyerupai riba.</p>
+    </section>
+
+    <section class="blok">
+      <h2 class="judul-blok"><span class="huruf">H.</span> Penutup: Akad sebagai Kosakata Hukum Ekonomi Syariah</h2>
+      <p>Akad adalah <strong>kosakata dasar</strong> hukum ekonomi syariah. Tanpa menguasainya, mahasiswa tidak akan mampu membaca struktur sukuk (Bab 9), pembiayaan lintas negara (Bab 10), takaful (Bab 11), maupun kontrak bisnis internasional (Bab 7). Setiap produk syariah pada hakikatnya adalah satu atau beberapa akad yang dikemas sesuai kebutuhan — maka ketepatan memilih dan menyusun akad menentukan kehalalan seluruh bangunan transaksi.</p>
+      <div class="poin-ujian">
+        <p class="p-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg> Poin Penting untuk Ujian</p>
+        <ol>
+          <li>Kuasai pengertian akad, dalil QS. Al-Maidah: 1, serta tiga rukun beserta syarat-syaratnya.</li>
+          <li>Bedakan mu'awadhah dan tabarru', lazim dan jaiz, sahih–fasid–batil.</li>
+          <li>Kuasai mekanisme enam akad komersial: murabahah, salam, istishna', ijarah, musyarakah, mudharabah — lengkap dengan contoh aplikasinya.</li>
+          <li>Ingat aturan kerugian mudharabah: kerugian finansial ditanggung pemilik modal selama bukan kelalaian mudharib.</li>
+          <li>Pahami fungsi wakalah, kafalah, hawalah, rahn, dan wadi'ah dalam produk modern.</li>
+          <li>Kenali contoh multi-akad dan syarat keabsahannya.</li>
+        </ol>
+      </div>
+    </section>
+
+    <div class="bab-nav">
+      <a class="nav-chip" href="3.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Bab 3</a>
+      <a class="nav-chip" href="uji-formatif-4.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg> Uji Formatif Bab 4</a>
+      <a class="nav-chip" href="5.html">Bab Selanjutnya <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="f-brand"><svg width="22" height="22" viewBox="0 0 40 40" fill="none" stroke="#C9A24B" stroke-width="1.4"><rect x="11" y="11" width="18" height="18"/><rect x="11" y="11" width="18" height="18" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="4.5"/></svg> HES INTERNASIONAL</div>
+        <p>Hukum Ekonomi Syariah Internasional — buku daras untuk mahasiswa dan praktisi: teori, praktik, dan aplikasi muamalah di tingkat global.</p>
+      </div>
+      <div>
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="index.html#tentang">Tentang Buku</a></li>
+          <li><a href="index.html#daftarisi">Daftar Bab</a></li>
+          <li><a href="index.html#penulis">Penulis</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Buku</h4>
+        <ul>
+          <li><a href="#">Cetak — Rp 149.000</a></li>
+          <li><a href="#">E-Book — Rp 89.000</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontak</h4>
+        <ul>
+          <li><a href="mailto:hendrianto@iaincurup.ac.id">hendrianto@iaincurup.ac.id</a></li>
+          <li>Prodi Hukum Ekonomi Syariah</li>
+          <li>IAIN Curup</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">© <span id="tahun">2026</span> Dr. Hendrianto, M.A. Hak cipta dilindungi.</div>
+  </div>
+</footer>
+
+<script>
+const io = new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }
+}),{threshold:.08});
+document.querySelectorAll("section.blok").forEach(el=>io.observe(el));
+addEventListener("scroll", ()=>requestAnimationFrame(()=>{
+  const h = document.documentElement.scrollHeight - innerHeight;
+  document.getElementById("progress").style.width = (h>0 ? scrollY/h*100 : 0) + "%";
+}), {passive:true});
+document.getElementById("tahun").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
